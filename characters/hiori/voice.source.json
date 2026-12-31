@@ -1,0 +1,43 @@
+{
+  "provider": "fish_audio",
+  "reference_id": "df43849d16ae48fe87f5670b6a2b81b3",
+  "page": "https://fish.audio/m/df43849d16ae48fe87f5670b6a2b81b3",
+  "metadata_endpoint": "https://api.fish.audio/model/df43849d16ae48fe87f5670b6a2b81b3",
+  "weights": {
+    "status": "not_downloaded",
+    "reason": "This public metadata response is not a downloadable checkpoint."
+  },
+  "training_audio": {
+    "status": "not_downloaded",
+    "reason": "Quality filenames/durations are metadata, not training file URLs."
+  },
+  "samples": [
+    {
+      "index": 0,
+      "title": "Default Sample",
+      "text": "プロデューサー、今日の仕事は必ず成功させます！念のため、もっと早めの到着を目指します。そういえば、あの時の二人の衣装、本当に可愛かったな。私も頑張って、皆を笑顔にしたいです！",
+      "kind": "provider_public_preview_not_training_reference",
+      "synthesis_engine": "not_asserted_by_metadata",
+      "path": "characters/library/captures/20261102T031749186737Z/fish-audio/df43849d16ae48fe87f5670b6a2b81b3/sample-01.mp3",
+      "sha256": "76777436027d94aaf0009fc8a7c3c355e93d6f3c262c8f230a7534f878a235a8",
+      "bytes": 259551,
+      "status": "downloaded"
+    }
+  ],
+  "status": "captured",
+  "state": "trained",
+  "visibility": "public",
+  "title": "Kazano Hiori",
+  "provider_author": {
+    "_id": "23ae023cf62a454198b29a2ddcf6c6ae",
+    "nickname": "jn8msr8dyi",
+    "avatar": ""
+  },
+  "licensed": false,
+  "dmca_taken_down": false,
+  "metadata": {
+    "path": "characters/library/captures/20261102T031749186737Z/fish-audio/df43849d16ae48fe87f5670b6a2b81b3/metadata.json",
+    "sha256": "35fddafe96e7233cb17e1b4b4f161faa17af7dcd64a073659b845e97e5d2893f",
+    "bytes": 3304
+  }
+}

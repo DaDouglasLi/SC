@@ -1,0 +1,21 @@
+*{box-sizing:border-box}
+html,body{margin:0;background:#211f2b;color:#55485b;font-family:"Microsoft YaHei","Yu Gothic",sans-serif}
+body{overflow:hidden}
+#viewport{position:relative;width:100vw;height:calc(100vh - 58px);display:grid;place-items:center;overflow:hidden}
+#stage{position:relative;width:1920px;height:1080px;transform-origin:center;flex:none;overflow:hidden;background:#f7edf0}
+#background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.actor{position:absolute;width:800px;height:1080px;transform-origin:50% 80%}
+.actor canvas{width:100%;height:100%}
+#dialog-layer{position:absolute;inset:0;pointer-events:none}
+#dialog-layer canvas{width:1920px!important;height:1080px!important;display:block}
+#rec{position:absolute;right:65px;top:52px;display:flex;gap:12px;align-items:center;font:600 22px "Yu Gothic",sans-serif;letter-spacing:3px;color:#a6717d}
+#rec i{width:12px;height:12px;background:#ed748a;border-radius:50%}
+#draft{position:absolute;left:58px;bottom:14px;color:#917a8d;font-size:17px;letter-spacing:1.5px}
+#controls{height:58px;display:flex;align-items:center;gap:14px;padding:8px 24px;color:#ede1ef;background:#292533;font-size:13px}
+button,select{background:#4c4057;color:white;border:1px solid #665371;border-radius:7px;padding:8px 12px}
+#seek{flex:1;accent-color:#db8dbd}
+#status{max-width:330px;font-size:12px;color:#c3adc4}
+a{color:#dfb8d7}
+.export #controls{display:none}
+.export #viewport{height:100vh}
+.export #stage{transform:none!important}

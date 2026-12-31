@@ -1,0 +1,43 @@
+{
+  "provider": "fish_audio",
+  "reference_id": "db8fb218614745f6b854e24620c33445",
+  "page": "https://fish.audio/m/db8fb218614745f6b854e24620c33445",
+  "metadata_endpoint": "https://api.fish.audio/model/db8fb218614745f6b854e24620c33445",
+  "weights": {
+    "status": "not_downloaded",
+    "reason": "This public metadata response is not a downloadable checkpoint."
+  },
+  "training_audio": {
+    "status": "not_downloaded",
+    "reason": "Quality filenames/durations are metadata, not training file URLs."
+  },
+  "samples": [
+    {
+      "index": 0,
+      "title": "Default Sample",
+      "text": "あのね、このからあげがとっても美味しいんだ！友達と一緒に食べるのが好きなんだよ。みんなも試してみてね。楽しいお話もたくさん聞かせてあげるよ。",
+      "kind": "provider_public_preview_not_training_reference",
+      "synthesis_engine": "not_asserted_by_metadata",
+      "path": "characters/library/captures/20261102T031749186737Z/fish-audio/db8fb218614745f6b854e24620c33445/sample-01.mp3",
+      "sha256": "de2814e15c326a5a6c32628ba94c8601e1e48d4fe6ef687b48b1a1908d121aa9",
+      "bytes": 182229,
+      "status": "downloaded"
+    }
+  ],
+  "status": "captured",
+  "state": "trained",
+  "visibility": "public",
+  "title": "Asakura Toru",
+  "provider_author": {
+    "_id": "aaf4566adf9a4d549f60fa0282e0cea4",
+    "nickname": "djeud3423j",
+    "avatar": ""
+  },
+  "licensed": false,
+  "dmca_taken_down": false,
+  "metadata": {
+    "path": "characters/library/captures/20261102T031749186737Z/fish-audio/db8fb218614745f6b854e24620c33445/metadata.json",
+    "sha256": "5a31dad23888c6ea1746d45523440ffe0b1c580afb499ec8c1591caa347bedde",
+    "bytes": 2984
+  }
+}

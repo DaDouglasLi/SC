@@ -1,0 +1,8 @@
+{
+  "schema": "scvideo.character-voice.v1",
+  "provider": "fish_audio",
+  "reference_id": "ccfce7160c664853813988cea175d1ab",
+  "source": "https://fish.audio/m/ccfce7160c664853813988cea175d1ab",
+  "model_selection": "episode voices.json",
+  "credentials": "never included in character data"
+}

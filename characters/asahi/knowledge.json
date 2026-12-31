@@ -1,0 +1,200 @@
+{
+  "schema": "scvideo.character-knowledge-index.v1",
+  "id": "asahi",
+  "facts": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/asahi.md",
+    "sha256": "000e03cd3dc7955356a541ba7b580e7e59486ed4427b53cda58a7376039a345f",
+    "bytes": 29086,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/asahi.md",
+    "upstream_path": "characters/facts/asahi.md",
+    "git_blob_sha1": "bf61fe8e77f0f74efb37b9729de3f7294f89c3cf",
+    "kind": "upstream_reference"
+  },
+  "citations": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/asahi.sources.md",
+    "sha256": "8f962cfd65c16d34a5e6418aec0a12968aaee18df20f819f0e60dc26487b85eb",
+    "bytes": 33633,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/asahi.sources.md",
+    "upstream_path": "characters/facts/asahi.sources.md",
+    "git_blob_sha1": "f204b776e54efc9a4d2c8cdeb031f4d25ba28631",
+    "kind": "upstream_reference"
+  },
+  "topics": [
+    {
+      "heading": "基本信息",
+      "line": 2,
+      "sha256": "8ee813ddcf0bd87715e59096a440130f1b953ef305d4357249722f7c1ef45222"
+    },
+    {
+      "heading": "兴趣与特技",
+      "line": 4,
+      "sha256": "a10ee064238e93f500fdf8803d5d3ffd788e9ee463b7255d85fb8b5e8db7b656"
+    },
+    {
+      "heading": "自称与说话方式",
+      "line": 6,
+      "sha256": "a3229291a578e8ea40a44291fc9fc8a629351d2a3787370d349272076e747eb1"
+    },
+    {
+      "heading": "学校",
+      "line": 8,
+      "sha256": "8f28c756249f41c0e27f7d79629c48730b391986fe15daf266c5005986d539e1"
+    },
+    {
+      "heading": "好奇心与「ひとり」",
+      "line": 10,
+      "sha256": "f896fa31eca696a6844fe7a5b7c1aadb00bb14a52a1f66106ff4b7b30e5ca81e"
+    },
+    {
+      "heading": "Straylight",
+      "line": 14,
+      "sha256": "a0073331d23a91994c869ec3a78e445052c65e86f3fd0bf016fc08b2b3f896b2"
+    },
+    {
+      "heading": "组合成立（Straylight.run()）",
+      "line": 16,
+      "sha256": "e662a965328b0fbfe8712c35409489397daeac1c30b58e5444e31bb0b7eb86f0"
+    },
+    {
+      "heading": "感謝祭と冬優子リーダー（黛冬優子 感謝祭編）",
+      "line": 18,
+      "sha256": "9c8b0a33717744e5691e6172c5e0ea2e970e7bd120e6364ee55abe69693fd026"
+    },
+    {
+      "heading": "投票と「Rival」（WorldEndBreakDown）",
+      "line": 20,
+      "sha256": "87832bb613ebee561744647341736daab81cd8a25d559c132f7aa32fd4a4a42c"
+    },
+    {
+      "heading": "完璧なストレイライト（The Straylight）",
+      "line": 22,
+      "sha256": "b747288b03a7933b51bd10dd788d9c6ad1ca7ac8fe016ffb618bfa9ccd54bb81"
+    },
+    {
+      "heading": "大運動会（Run 4 ？？？）",
+      "line": 24,
+      "sha256": "b810349709b33f6eca09cfa6eeddadb118cad60283c2af75290b66310c539cc9"
+    },
+    {
+      "heading": "舞台劇〈IF〉（if(!Straylight)）",
+      "line": 26,
+      "sha256": "cb5371385c73a7655476c8634ccd652b5bedb83a7cb8f1f57abed74cd275bdfd"
+    },
+    {
+      "heading": "Stray Versus（VS．）",
+      "line": 28,
+      "sha256": "463a5f24288e5b467758b0cb8723c37263c5886ba6946eeb4b16dd7bbeb9b16f"
+    },
+    {
+      "heading": "何もないステージ（Wintermute,dawn）",
+      "line": 30,
+      "sha256": "b801736a02555da54eea6fb6ba50bc2b1fb322dc9a825822b9bdf42501e54423"
+    },
+    {
+      "heading": "トップの先（En Route）",
+      "line": 32,
+      "sha256": "377ebbcb84c8a0464bc39dc15bd52630ba3ef5a5411d2aa710e7b46960e6bc20"
+    },
+    {
+      "heading": "愛依と飾（活动072）",
+      "line": 34,
+      "sha256": "4f569ad0e2166d622b78732481d65ef28495cd5fd360f2c7665f88180951d9b3"
+    },
+    {
+      "heading": "S/Sディーバ（活动091）",
+      "line": 36,
+      "sha256": "ef92bd8759764680ea1667cc815d07ec750f76f27ea1ce1585aaaedad0bce9dc"
+    },
+    {
+      "heading": "ファンレター（活动096）",
+      "line": 38,
+      "sha256": "a1dbf0060a2c34a968ed546f99d7bd5d7ef8a7adfe21c0d91fa163e2e9f931c4"
+    },
+    {
+      "heading": "制作人",
+      "line": 42,
+      "sha256": "5cf03de286f768ceb6aeefda3e735e2dbbf1cf6617dfb6c40a50eecaa46f0100"
+    },
+    {
+      "heading": "黛冬優子",
+      "line": 44,
+      "sha256": "02e6b3706e7ba41e62aee92284a289266e64e43da763457a45b163f9d36890a5"
+    },
+    {
+      "heading": "和泉愛依",
+      "line": 46,
+      "sha256": "97ab98662346aa7318e929c0fcb97a9b5b290fe3d7a6fe86e6116f9f827e420f"
+    },
+    {
+      "heading": "其他偶像",
+      "line": 48,
+      "sha256": "ad60b47373c216ba8b3940d2365fa42234a51cd57f0a00361d9689f34eb9002c"
+    },
+    {
+      "heading": "七草はづき、社长",
+      "line": 50,
+      "sha256": "89c91de47192254799e0df562ce655105cae940b2b06fea1e8dea3ce1a445828"
+    },
+    {
+      "heading": "家人",
+      "line": 52,
+      "sha256": "eef879f840b4855d7521b762baf224056a3b85e503fe620c3be2549f09754d2d"
+    },
+    {
+      "heading": "W.I.N.G.",
+      "line": 56,
+      "sha256": "9aeecf41660048b610e5dfe1563ba5b6c27ea503ee8bfa38b41a07d3b2e2eff0"
+    },
+    {
+      "heading": "S.T.E.P.",
+      "line": 58,
+      "sha256": "9582f052357dd98460fa4d4c8ac6e9a1da8215ed25fc2e5e69345056d48dbff2"
+    },
+    {
+      "heading": "感謝祭（芹沢あさひ 感謝祭編）",
+      "line": 60,
+      "sha256": "d12499bbeba28d9bf6cb2665ebebb03f7cdab01d6c48956f00edb7e92e197531"
+    },
+    {
+      "heading": "G.R.A.D.",
+      "line": 62,
+      "sha256": "0e14ec7dd6fa2ba06eb928190c711e1f746e85f3ca28f324502effee483a130a"
+    },
+    {
+      "heading": "Landing Point",
+      "line": 64,
+      "sha256": "29c679f0caca6432693d360814de5f45c3e5c45b1c185c29c5858042f0a9f3fd"
+    },
+    {
+      "heading": "舞台与演技",
+      "line": 66,
+      "sha256": "8f7391c6f18b7f939d6519cf54fb14ef3ff116a8d04e67f26d8f491401586c85"
+    },
+    {
+      "heading": "其他工作",
+      "line": 72,
+      "sha256": "a29ef9a20e8c18c10174e400778ea273dc5f3ef5a1f9d0c3e6fd8bc5e14068ce"
+    },
+    {
+      "heading": "喜欢的东西",
+      "line": 76,
+      "sha256": "e170f847306cf8497a10195df18650870fe6c533834f5bece18152267aa7f975"
+    },
+    {
+      "heading": "吃的东西",
+      "line": 78,
+      "sha256": "f40a52f854bce939e72c3abb7a04d485c0d28cdaeeec3a2b0688d80c9b12e49a"
+    },
+    {
+      "heading": "不喜欢的东西",
+      "line": 80,
+      "sha256": "395318b70d8916b76c03d903aa290d47323fc31c3af53244ded3c01195a5887d"
+    },
+    {
+      "heading": "生日",
+      "line": 82,
+      "sha256": "c19bf00813d42e344f67e6468ba94515cae5f4524faa503d57f1828bb5f4fb15"
+    }
+  ],
+  "canon_review": "Upstream citations retained; independent official-story verification not claimed."
+}

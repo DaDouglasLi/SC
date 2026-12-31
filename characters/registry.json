@@ -1,0 +1,179 @@
+{
+  "schema": "scvideo.character-registry.v1",
+  "characters": {
+    "amana": {
+      "profile": "characters/amana/profile.json",
+      "speech": "characters/amana/speech.json",
+      "voice": "characters/amana/voice.json",
+      "capabilities": "characters/amana/visuals/1030140010.json"
+    },
+    "tenka": {
+      "profile": "characters/tenka/profile.json",
+      "speech": "characters/tenka/speech.json",
+      "voice": "characters/tenka/voice.json",
+      "capabilities": "characters/tenka/visuals/1030150010.json"
+    },
+    "mano": {
+      "profile": "characters/mano/profile.json",
+      "speech": "characters/mano/speech.json",
+      "voice": "characters/mano/voice.json",
+      "capabilities": "characters/mano/visuals/1030010010.json"
+    },
+    "hiori": {
+      "profile": "characters/hiori/profile.json",
+      "speech": "characters/hiori/speech.json",
+      "voice": "characters/hiori/voice.json",
+      "capabilities": "characters/hiori/visuals/1030020010.json"
+    },
+    "meguru": {
+      "profile": "characters/meguru/profile.json",
+      "speech": "characters/meguru/speech.json",
+      "voice": "characters/meguru/voice.json",
+      "capabilities": "characters/meguru/visuals/1030030010.json"
+    },
+    "kogane": {
+      "profile": "characters/kogane/profile.json",
+      "speech": "characters/kogane/speech.json",
+      "voice": "characters/kogane/voice.json",
+      "capabilities": "characters/kogane/visuals/1030040010.json"
+    },
+    "mamimi": {
+      "profile": "characters/mamimi/profile.json",
+      "speech": "characters/mamimi/speech.json",
+      "voice": "characters/mamimi/voice.json",
+      "capabilities": "characters/mamimi/visuals/1030050010.json"
+    },
+    "sakuya": {
+      "profile": "characters/sakuya/profile.json",
+      "speech": "characters/sakuya/speech.json",
+      "voice": "characters/sakuya/voice.json",
+      "capabilities": "characters/sakuya/visuals/1030060010.json"
+    },
+    "yuika": {
+      "profile": "characters/yuika/profile.json",
+      "speech": "characters/yuika/speech.json",
+      "voice": "characters/yuika/voice.json",
+      "capabilities": "characters/yuika/visuals/1030070010.json"
+    },
+    "kiriko": {
+      "profile": "characters/kiriko/profile.json",
+      "speech": "characters/kiriko/speech.json",
+      "voice": "characters/kiriko/voice.json",
+      "capabilities": "characters/kiriko/visuals/1030080010.json"
+    },
+    "toru": {
+      "profile": "characters/toru/profile.json",
+      "speech": "characters/toru/speech.json",
+      "voice": "characters/toru/voice.json",
+      "capabilities": "characters/toru/visuals/1030200010.json"
+    },
+    "madoka": {
+      "profile": "characters/madoka/profile.json",
+      "speech": "characters/madoka/speech.json",
+      "voice": "characters/madoka/voice.json",
+      "capabilities": "characters/madoka/visuals/1940210010.json"
+    },
+    "koito": {
+      "profile": "characters/koito/profile.json",
+      "speech": "characters/koito/speech.json",
+      "voice": "characters/koito/voice.json",
+      "capabilities": "characters/koito/visuals/1030220010.json"
+    },
+    "hinana": {
+      "profile": "characters/hinana/profile.json",
+      "speech": "characters/hinana/speech.json",
+      "voice": "characters/hinana/voice.json",
+      "capabilities": "characters/hinana/visuals/1030230010.json"
+    },
+    "nichika": {
+      "profile": "characters/nichika/profile.json",
+      "speech": "characters/nichika/speech.json",
+      "voice": "characters/nichika/voice.json",
+      "capabilities": "characters/nichika/visuals/1030240010.json"
+    },
+    "mikoto": {
+      "profile": "characters/mikoto/profile.json",
+      "speech": "characters/mikoto/speech.json",
+      "voice": "characters/mikoto/voice.json",
+      "capabilities": "characters/mikoto/visuals/1030250010.json"
+    },
+    "asahi": {
+      "profile": "characters/asahi/profile.json",
+      "speech": "characters/asahi/speech.json",
+      "voice": "characters/asahi/voice.json",
+      "capabilities": "characters/asahi/visuals/1030170010.json"
+    },
+    "fuyuko": {
+      "profile": "characters/fuyuko/profile.json",
+      "speech": "characters/fuyuko/speech.json",
+      "voice": "characters/fuyuko/voice.json",
+      "capabilities": "characters/fuyuko/visuals/1030180010.json"
+    },
+    "mei": {
+      "profile": "characters/mei/profile.json",
+      "speech": "characters/mei/speech.json",
+      "voice": "characters/mei/voice.json",
+      "capabilities": "characters/mei/visuals/1030190010.json"
+    },
+    "kaho": {
+      "profile": "characters/kaho/profile.json",
+      "speech": "characters/kaho/speech.json",
+      "voice": "characters/kaho/voice.json",
+      "capabilities": "characters/kaho/visuals/1030090010.json"
+    },
+    "chiyoko": {
+      "profile": "characters/chiyoko/profile.json",
+      "speech": "characters/chiyoko/speech.json",
+      "voice": "characters/chiyoko/voice.json",
+      "capabilities": "characters/chiyoko/visuals/1030100010.json"
+    },
+    "juri": {
+      "profile": "characters/juri/profile.json",
+      "speech": "characters/juri/speech.json",
+      "voice": "characters/juri/voice.json",
+      "capabilities": "characters/juri/visuals/1030110010.json"
+    },
+    "rinze": {
+      "profile": "characters/rinze/profile.json",
+      "speech": "characters/rinze/speech.json",
+      "voice": "characters/rinze/voice.json",
+      "capabilities": "characters/rinze/visuals/1030120010.json"
+    },
+    "natsuha": {
+      "profile": "characters/natsuha/profile.json",
+      "speech": "characters/natsuha/speech.json",
+      "voice": "characters/natsuha/voice.json",
+      "capabilities": "characters/natsuha/visuals/1030130010.json"
+    },
+    "chiyuki": {
+      "profile": "characters/chiyuki/profile.json",
+      "speech": "characters/chiyuki/speech.json",
+      "voice": "characters/chiyuki/voice.json",
+      "capabilities": "characters/chiyuki/visuals/1030160010.json"
+    },
+    "luca": {
+      "profile": "characters/luca/profile.json",
+      "speech": "characters/luca/speech.json",
+      "voice": "characters/luca/voice.json",
+      "capabilities": "characters/luca/visuals/1030260010.json"
+    },
+    "hana": {
+      "profile": "characters/hana/profile.json",
+      "speech": "characters/hana/speech.json",
+      "voice": "characters/hana/voice.json",
+      "capabilities": "characters/hana/visuals/1030270010.json"
+    },
+    "haruki": {
+      "profile": "characters/haruki/profile.json",
+      "speech": "characters/haruki/speech.json",
+      "voice": "characters/haruki/voice.json",
+      "capabilities": "characters/haruki/visuals/1030280010.json"
+    },
+    "hazuki": {
+      "profile": "characters/hazuki/profile.json",
+      "speech": "characters/hazuki/speech.json",
+      "voice": "characters/hazuki/voice.json",
+      "capabilities": "characters/hazuki/visuals/2040910010.json"
+    }
+  }
+}

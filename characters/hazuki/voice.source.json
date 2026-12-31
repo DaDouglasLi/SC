@@ -1,0 +1,43 @@
+{
+  "provider": "fish_audio",
+  "reference_id": "a061289170654e1a9dda177a28764651",
+  "page": "https://fish.audio/m/a061289170654e1a9dda177a28764651",
+  "metadata_endpoint": "https://api.fish.audio/model/a061289170654e1a9dda177a28764651",
+  "weights": {
+    "status": "not_downloaded",
+    "reason": "This public metadata response is not a downloadable checkpoint."
+  },
+  "training_audio": {
+    "status": "not_downloaded",
+    "reason": "Quality filenames/durations are metadata, not training file URLs."
+  },
+  "samples": [
+    {
+      "index": 0,
+      "title": "Default Sample",
+      "text": "お疲れ様です。今日は早めに用事が済んだので、少しゆっくりしていこうかなと思います。あ、そのお菓子、皆さんでいただいたものなので、遠慮なく食べてくださいね。いつもありがとうございます。",
+      "kind": "provider_public_preview_not_training_reference",
+      "synthesis_engine": "not_asserted_by_metadata",
+      "path": "characters/library/captures/20261102T031749186737Z/fish-audio/a061289170654e1a9dda177a28764651/sample-01.mp3",
+      "sha256": "ab0814896d7f2a0e4eef1dce3cc8cc73c16bdef5513ff0791c6425ce6d1a7763",
+      "bytes": 273762,
+      "status": "downloaded"
+    }
+  ],
+  "status": "captured",
+  "state": "trained",
+  "visibility": "public",
+  "title": "Nanakusa Hazuki",
+  "provider_author": {
+    "_id": "b239c9d87b0046e6aee0cf8d322a9b05",
+    "nickname": "uu74356dd",
+    "avatar": ""
+  },
+  "licensed": false,
+  "dmca_taken_down": false,
+  "metadata": {
+    "path": "characters/library/captures/20261102T031749186737Z/fish-audio/a061289170654e1a9dda177a28764651/metadata.json",
+    "sha256": "59ff33a905d84eea78f1582cc384b961552ff673e75586c5a15542ddd1bd3c3a",
+    "bytes": 3058
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "schema": "scvideo.character-knowledge-index.v1",
+  "id": "toru",
+  "facts": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/toru.md",
+    "sha256": "6ecba9083210e7bba99b5cddde6e07113de4b4e7afb0d387e4085777f623f47c",
+    "bytes": 19450,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/toru.md",
+    "upstream_path": "characters/facts/toru.md",
+    "git_blob_sha1": "fdca0f0a02544fdbca3a43ff15e44a6b03d7b93e",
+    "kind": "upstream_reference"
+  },
+  "citations": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/toru.sources.md",
+    "sha256": "1584d2642347ff0073b2b1807cf23b8c6d6227b41745614069461587825e9c6a",
+    "bytes": 36265,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/toru.sources.md",
+    "upstream_path": "characters/facts/toru.sources.md",
+    "git_blob_sha1": "63d52a47d4436e283d090e8433c2216680386d65",
+    "kind": "upstream_reference"
+  },
+  "topics": [
+    {
+      "heading": "基本信息",
+      "line": 2,
+      "sha256": "ae74745c127ee76f57f0525b0e00fc17989d16082146c14cbcb1c60330c7dde5"
+    },
+    {
+      "heading": "兴趣与特技",
+      "line": 4,
+      "sha256": "6bf7153013f17a9ac713ad9ad81dfd9b3629530754c4d808dcc2e4750b01199b"
+    },
+    {
+      "heading": "自称与说话方式",
+      "line": 6,
+      "sha256": "e73fe844f063602623fb4446fcad443148acb9b0d147a3784d2695b76945a5a4"
+    },
+    {
+      "heading": "小时候的称呼",
+      "line": 8,
+      "sha256": "8796bc87112ea5c07fe36edf424ed157c11a03ce4267e7d00b1b0008ec56fcc2"
+    },
+    {
+      "heading": "学校",
+      "line": 10,
+      "sha256": "4ef07d4b8ce1e3860bb854c48cbe66bc2686d6ca46d04161713e12d32181e20c"
+    },
+    {
+      "heading": "家庭",
+      "line": 12,
+      "sha256": "ba11a268685772972606f53cead4135c42b47b827ecd5f451c60f289ac783642"
+    },
+    {
+      "heading": "成为偶像的经过",
+      "line": 14,
+      "sha256": "fe7f83641794548fd9e75ab7a139ee8c7b4071bc7ce5941c27aecbd9d78e8dac"
+    },
+    {
+      "heading": "ジャングルジムの夢",
+      "line": 16,
+      "sha256": "c670e22d3590754a0f8bd22a3f4bbd6056688dc268f07759518a1e2102f7922e"
+    },
+    {
+      "heading": "日誌",
+      "line": 18,
+      "sha256": "17b987023933f4241ab753ca1d0e6f2792f388b3e69a5bafaef5a8172b84a38f"
+    },
+    {
+      "heading": "noctchill",
+      "line": 22,
+      "sha256": "0422bbddc9453be9aed7b8fe7555b7a1ea63560844621a198a3857f9b414ca6d"
+    },
+    {
+      "heading": "初仕事と花火大会",
+      "line": 24,
+      "sha256": "67569e6af6c60fb1e7b5863d4f761f3485cc3f74fdb1126797c53c30b49ba7a5"
+    },
+    {
+      "heading": "小时候的约定",
+      "line": 26,
+      "sha256": "fbfe2b2998c3f381095acc4c4bc7724bfe5b3e58c44d319f800e9ef21886f8ce"
+    },
+    {
+      "heading": "パーティーとプール",
+      "line": 28,
+      "sha256": "44916b1826f23bea2609ea4578c16fc67ebdddb763d2180c9b51e14d9d44f9b4"
+    },
+    {
+      "heading": "制作人",
+      "line": 32,
+      "sha256": "c1053590ac12b1bf7ec725289febc9c0c45c85a271b2e1a91a346d3bc1bcc097"
+    },
+    {
+      "heading": "樋口円香",
+      "line": 34,
+      "sha256": "aa007004bbac1103286bcc7c2c8b3a627aa03510fe9a5a9cd60ae82408aa7859"
+    },
+    {
+      "heading": "福丸小糸",
+      "line": 36,
+      "sha256": "68a5bd77262de7d4080a4e840ab881b38225c5d9793de3f39b916f84b349c9b2"
+    },
+    {
+      "heading": "市川雛菜",
+      "line": 38,
+      "sha256": "b06f960875c9b4b54db9058b1cceec3d00609d70d91ff56a80b5d3c14e7b7452"
+    },
+    {
+      "heading": "母亲",
+      "line": 40,
+      "sha256": "3a051fdfe57ba26d7ee05ca5b9896e8a80532548490615baba88d07f7caee8e0"
+    },
+    {
+      "heading": "父亲与亲戚",
+      "line": 42,
+      "sha256": "136bef08a88809386268deaf992097a480fec54a5e188658949b3efe17f54d2b"
+    },
+    {
+      "heading": "委員長",
+      "line": 44,
+      "sha256": "f4e4359248e613307cf98e58dc7c06c16fb2c494fadf21cc2f3650adaaf91301"
+    },
+    {
+      "heading": "其他偶像",
+      "line": 46,
+      "sha256": "372d0ce4e055ffef1ce52bddf589d453f0f1270aed5813a47658b6db53c0c51d"
+    },
+    {
+      "heading": "G.R.A.D. と湿地",
+      "line": 50,
+      "sha256": "cd614b97a07ea81cf733e0e4c9b3b27c4215c1a56330c943ba328e17c05f3dc9"
+    },
+    {
+      "heading": "Landing Point と大型CM",
+      "line": 52,
+      "sha256": "3636ae621a720b434b48e80bae9bb24b57dbd608a1433be947c7d7e3272f5564"
+    },
+    {
+      "heading": "立花雪のCM",
+      "line": 54,
+      "sha256": "f0a44881a82af8fca1fd1c4f0122f3478b786a79aa30612906cdc5d26c71dfc1"
+    },
+    {
+      "heading": "吃的东西",
+      "line": 58,
+      "sha256": "5a4b56633d05f30fe12001dc85fe784cb8cc57cc4edf7cbf2f5b708f13743728"
+    },
+    {
+      "heading": "宇宙人とUFO",
+      "line": 60,
+      "sha256": "b65a382dda09c05c56ddddb71b06b3812373a3ff859d3177dfa6c1eaa37423c9"
+    },
+    {
+      "heading": "风と空と海",
+      "line": 62,
+      "sha256": "d670f67727e6fc4c3f866c6118cd5a1e8d45275bca48ccaba57b2c2dac29eaaf"
+    },
+    {
+      "heading": "苦手なもの",
+      "line": 64,
+      "sha256": "d8e5584a6c5bb42068e8ff2fe67be670862e2738e99151e885b1cdc15bb789d0"
+    }
+  ],
+  "canon_review": "Upstream citations retained; independent official-story verification not claimed."
+}

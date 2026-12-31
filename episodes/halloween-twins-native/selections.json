@@ -1,0 +1,187 @@
+{
+  "A01": {
+    "path": "audio/selected/A01.wav",
+    "sha256": "8af66f20def53e7b2ede1f8b4141b682261d3050cb391f88c3696776f387b862",
+    "approved": false,
+    "review_status": "technical_demo_selection",
+    "model": "drama-3"
+  },
+  "T01": {
+    "path": "audio/selected/T01.wav",
+    "sha256": "7baa5be7c5dcac5aa07b745bdbaff1945eb01d57bba01d8e845e38ba64a0699b",
+    "approved": false,
+    "review_status": "technical_demo_selection",
+    "model": "drama-3"
+  },
+  "A02": {
+    "path": "audio/selected/A02.wav",
+    "sha256": "a995a29c731ddeaca4ce74fdd25ab933edda3405ec6e0d7179c9c7047d100c9f",
+    "approved": false,
+    "review_status": "technical_demo_selection",
+    "model": "drama-3"
+  },
+  "T02": {
+    "path": "audio/selected/T02.wav",
+    "sha256": "cf469859034902c35dab8d601bb5bf39104013cc938911a7cce8e76b9aa22f41",
+    "approved": false,
+    "review_status": "technical_demo_selection",
+    "model": "drama-3"
+  },
+  "A03": {
+    "path": "audio/selected/A03.wav",
+    "sha256": "80e2c3a7566b3a24d195efdb6beea7f6a2bad29ab9a98308e01652b323ea6f3e",
+    "approved": false,
+    "review_status": "technical_demo_selection",
+    "model": "drama-3"
+  },
+  "T03": {
+    "path": "audio/selected/T03.wav",
+    "sha256": "3426cb3f9804521d65bca6d4b62d7b132bb2b1ab11d7255597191cb6a98c1b4f",
+    "approved": false,
+    "review_status": "technical_demo_selection",
+    "model": "drama-3"
+  },
+  "A04": {
+    "path": "audio/selected/A04.wav",
+    "sha256": "f68c39af439f78e187782cf0a9993a4f625ea3c5796db84ecb08b3421715051f",
+    "approved": false,
+    "review_status": "technical_demo_selection",
+    "model": "drama-3"
+  },
+  "T04": {
+    "path": "audio/selected/T04.wav",
+    "sha256": "871dd459a01b1074fafedc9be377b684604303063b2e7b0084503f84fab990fe",
+    "approved": false,
+    "review_status": "technical_demo_selection",
+    "model": "drama-3"
+  },
+  "A05": {
+    "path": "audio/selected/A05.wav",
+    "sha256": "e440dfcbe2db7d0b44b51b0d4a52ff7657274a0734eb4462366ee10762ad77e4",
+    "approved": false,
+    "review_status": "technical_demo_selection",
+    "model": "drama-3"
+  },
+  "R01": {
+    "path": "audio/selected/R01.wav",
+    "approved": false,
+    "review_status": "technical_demo_selection",
+    "sha256": "1275a7957bd60c5bc6a132f0a2189e7e557d62c3779ab13996b168f81a312a90",
+    "performance_source": "audio/takes/G_b_opening_98d6d7af0c855fe2f50c.wav",
+    "source_sha256": "872d5306352093792a63e0e50a17f51b42fe72277e0001ba1b000ce319ecc34e",
+    "source_samples": [
+      0,
+      363200
+    ]
+  },
+  "R02": {
+    "path": "audio/selected/R02.wav",
+    "approved": false,
+    "review_status": "technical_demo_selection",
+    "sha256": "8a80e79a3fd98103dd6b81da4e9d5065529e9247d3e9c5d6ccd705fb192c8a6b",
+    "performance_source": "audio/takes/G_b_opening_98d6d7af0c855fe2f50c.wav",
+    "source_sha256": "872d5306352093792a63e0e50a17f51b42fe72277e0001ba1b000ce319ecc34e",
+    "source_samples": [
+      363200,
+      829232
+    ]
+  },
+  "R03": {
+    "path": "audio/selected/R03.wav",
+    "approved": true,
+    "review_status": "technical_demo_selection",
+    "sha256": "c9af9bc7a1f1ed8f1725289b034d9caa54060a43091618be8b9a9ae4ba126164",
+    "performance_source": "audio/takes/G_identity_retained_d4518d4d28847307c9da.wav",
+    "source_sha256": "277c9c894f6d2911d45f755d5929332fda42145fea28ec3254fe080860224889",
+    "source_samples": [
+      0,
+      225600
+    ],
+    "approval_source": "User selected sample B; lossless derived segment of that exact WAV"
+  },
+  "R04": {
+    "path": "audio/selected/R04.wav",
+    "approved": true,
+    "review_status": "technical_demo_selection",
+    "sha256": "46d7ed03319da22b23ba3d366e7eb78a56b7099350ae093c699a42d518ca6622",
+    "performance_source": "audio/takes/G_identity_retained_d4518d4d28847307c9da.wav",
+    "source_sha256": "277c9c894f6d2911d45f755d5929332fda42145fea28ec3254fe080860224889",
+    "source_samples": [
+      225600,
+      461427
+    ],
+    "approval_source": "User selected sample B; lossless derived segment of that exact WAV"
+  },
+  "T_read_resume": {
+    "path": "audio/selected/T_read_resume.wav",
+    "approved": false,
+    "review_status": "technical_demo_selection",
+    "sha256": "b474d336fed47521eab3fff10bfd7a83c4d5a814ad5c2ecb6b62b038057ceaee",
+    "performance_source": "audio/takes/G_b_finish_094d69e8f3e0a8585c60.wav",
+    "source_sha256": "728564f80737f9ceb9620b6431b4563d43c5aca7c448afdceeab896bbb7c1fd1",
+    "source_samples": [
+      0,
+      76800
+    ]
+  },
+  "R05": {
+    "path": "audio/selected/R05.wav",
+    "approved": false,
+    "review_status": "technical_demo_selection",
+    "sha256": "bed8bcdbe59c2e1e47008f2645649a5eba529357ee73175ee649f530db0e09c3",
+    "performance_source": "audio/takes/G_b_finish_094d69e8f3e0a8585c60.wav",
+    "source_sha256": "728564f80737f9ceb9620b6431b4563d43c5aca7c448afdceeab896bbb7c1fd1",
+    "source_samples": [
+      76800,
+      331200
+    ]
+  },
+  "R06": {
+    "path": "audio/selected/R06.wav",
+    "approved": false,
+    "review_status": "technical_demo_selection",
+    "sha256": "bad53bb9c0dbcd262e38078ba38d8a8ef0ff99e9a357284ccd6e8070d9dae847",
+    "performance_source": "audio/takes/G_b_finish_094d69e8f3e0a8585c60.wav",
+    "source_sha256": "728564f80737f9ceb9620b6431b4563d43c5aca7c448afdceeab896bbb7c1fd1",
+    "source_samples": [
+      331200,
+      739200
+    ]
+  },
+  "R07": {
+    "path": "audio/selected/R07.wav",
+    "approved": false,
+    "review_status": "technical_demo_selection",
+    "sha256": "acb4f6de34ab843575e0cb961f54a4ab5b7bf488e8aa19d26e8d82c233442264",
+    "performance_source": "audio/takes/G_b_finish_094d69e8f3e0a8585c60.wav",
+    "source_sha256": "728564f80737f9ceb9620b6431b4563d43c5aca7c448afdceeab896bbb7c1fd1",
+    "source_samples": [
+      739200,
+      1080000
+    ]
+  },
+  "R08": {
+    "path": "audio/selected/R08.wav",
+    "approved": false,
+    "review_status": "technical_demo_selection",
+    "sha256": "7097f4c49a1a8a5dfea3e5c465dca8a6c05d18a6fd9fd863689839e442d4363b",
+    "performance_source": "audio/takes/G_b_finish_094d69e8f3e0a8585c60.wav",
+    "source_sha256": "728564f80737f9ceb9620b6431b4563d43c5aca7c448afdceeab896bbb7c1fd1",
+    "source_samples": [
+      1080000,
+      1305600
+    ]
+  },
+  "T_read_end": {
+    "path": "audio/selected/T_read_end.wav",
+    "approved": false,
+    "review_status": "technical_demo_selection",
+    "sha256": "64a6c81ab0df28fe93d3b5e72e4fbe8fe1fed0cb00c45aa6dc72356c05d05519",
+    "performance_source": "audio/takes/G_b_finish_094d69e8f3e0a8585c60.wav",
+    "source_sha256": "728564f80737f9ceb9620b6431b4563d43c5aca7c448afdceeab896bbb7c1fd1",
+    "source_samples": [
+      1305600,
+      1377594
+    ]
+  }
+}

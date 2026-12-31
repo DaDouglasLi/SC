@@ -1,0 +1,1885 @@
+{
+  "schema": "scvideo.character-production-status.v1",
+  "characters": {
+    "mano": {
+      "name": "櫻木真乃",
+      "admission": "source_normalized_and_native_smoke_tested",
+      "writing_context_ready": true,
+      "original_asset_version": "3.6.53",
+      "capabilities": "characters/mano/visuals/1030010010.json",
+      "stage_template": "characters/mano/visuals/1030010010.preset.json",
+      "tested_scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits.",
+      "native_checks": 12,
+      "builtin_diagnostics_compatible": false,
+      "diagnostic_limitation": "Existing optional diagnostics assumes hip/mouth names; use this rig-aware inspection. Production drawing does not call it.",
+      "export_diagnostics": "independent_read_only_rig_aware_adapter_tested",
+      "voice_metadata": {
+        "reference_id": "a1150f3d14ac46fb8ea59c7803cd8357",
+        "state": "trained",
+        "visibility": "public",
+        "sample_source": "characters/mano/voice.source.json"
+      },
+      "new_voice_performance_review": "pending; no new TTS generated",
+      "historical_completed_video": null,
+      "canon_fact_review": "Upstream citations preserved; not independently verified against every original story.",
+      "files": [
+        {
+          "path": "characters/mano/profile.json",
+          "sha256": "f0c1e0168a48df052810797da3daa74e47e2ae6bacaf18c19c142c2a90cc54ab",
+          "bytes": 2625
+        },
+        {
+          "path": "characters/mano/speech.json",
+          "sha256": "c7040610ba0e544ed4404e6ea8552ed82b38c31b65006ad95a6c70459a31ad97",
+          "bytes": 1654
+        },
+        {
+          "path": "characters/mano/voice.json",
+          "sha256": "e54c7a022c31665cd4b71162b0724bc5274c255fcf47b71188f3a3a1718f7106",
+          "bytes": 293
+        },
+        {
+          "path": "characters/mano/writing.json",
+          "sha256": "8485567d0bea56dce0b4234cd3b354e0e035fe1dd1cf832e4220f9605f3d09c6",
+          "bytes": 6132
+        },
+        {
+          "path": "characters/mano/knowledge.json",
+          "sha256": "ae70bdd6a9e2a5e4f20272af2b3b9803c83b4dc57744e1e226ae6c66e4b6d588",
+          "bytes": 5914
+        },
+        {
+          "path": "characters/mano/voice.source.json",
+          "sha256": "9edce58aacc23c7a268c71ad4f841bfe3ff331d1115a27ab6e89532b6293a917",
+          "bytes": 1886
+        },
+        {
+          "path": "characters/mano/visuals/1030010010.json",
+          "sha256": "82ed2a9be6a4b2349b98868207322a995914fde0b535bfc6df5db9b69bc60125",
+          "bytes": 1517
+        },
+        {
+          "path": "characters/mano/visuals/1030010010.preset.json",
+          "sha256": "52382173ed077b4867e0a77f7b288ad9d2643238b9e584daebee46392fdd58fb",
+          "bytes": 934
+        }
+      ]
+    },
+    "hiori": {
+      "name": "風野灯織",
+      "admission": "source_normalized_and_native_smoke_tested",
+      "writing_context_ready": true,
+      "original_asset_version": "3.6.53",
+      "capabilities": "characters/hiori/visuals/1030020010.json",
+      "stage_template": "characters/hiori/visuals/1030020010.preset.json",
+      "tested_scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits.",
+      "native_checks": 11,
+      "builtin_diagnostics_compatible": true,
+      "diagnostic_limitation": null,
+      "export_diagnostics": "unchanged_legacy",
+      "voice_metadata": {
+        "reference_id": "df43849d16ae48fe87f5670b6a2b81b3",
+        "state": "trained",
+        "visibility": "public",
+        "sample_source": "characters/hiori/voice.source.json"
+      },
+      "new_voice_performance_review": "pending; no new TTS generated",
+      "historical_completed_video": null,
+      "canon_fact_review": "Upstream citations preserved; not independently verified against every original story.",
+      "files": [
+        {
+          "path": "characters/hiori/profile.json",
+          "sha256": "0b8608c28eb929d5560058797376bafe505e046fb962be7e7b60c57a9ba4fbaa",
+          "bytes": 3485
+        },
+        {
+          "path": "characters/hiori/speech.json",
+          "sha256": "05d4d2be0d982946f8d4089142d8f0b651b82f322076427ba26b856f5be74684",
+          "bytes": 2266
+        },
+        {
+          "path": "characters/hiori/voice.json",
+          "sha256": "eacc51f080cc087cf8dec8fe4deeba8a4be3367a20a7f938c7bd39d6db3214c7",
+          "bytes": 293
+        },
+        {
+          "path": "characters/hiori/writing.json",
+          "sha256": "a86878eda1544f2911a8269ea51b09fdfffeeca27cd54b5c066b63dbd76e44ae",
+          "bytes": 7705
+        },
+        {
+          "path": "characters/hiori/knowledge.json",
+          "sha256": "c8895cf6d11464399c4bd0c94ab5f04d4c55d3cb29e72024adc9911401acce2f",
+          "bytes": 4918
+        },
+        {
+          "path": "characters/hiori/voice.source.json",
+          "sha256": "a5e4a92d2798a9208e13101ec0b24ef7c943f839724c7230a55be237c05c6fee",
+          "bytes": 1770
+        },
+        {
+          "path": "characters/hiori/visuals/1030020010.json",
+          "sha256": "cfb1ed8d549880358db4c40254965cf05ade6b803eb53b5634dcde17fd2eafbe",
+          "bytes": 1446
+        },
+        {
+          "path": "characters/hiori/visuals/1030020010.preset.json",
+          "sha256": "7fb510f6ef0e6d0f13f8fd3d44473d00cedee86934166baf4cc0efbbc02750d5",
+          "bytes": 915
+        }
+      ]
+    },
+    "meguru": {
+      "name": "八宮めぐる",
+      "admission": "source_normalized_and_native_smoke_tested",
+      "writing_context_ready": true,
+      "original_asset_version": "3.6.53",
+      "capabilities": "characters/meguru/visuals/1030030010.json",
+      "stage_template": "characters/meguru/visuals/1030030010.preset.json",
+      "tested_scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits.",
+      "native_checks": 11,
+      "builtin_diagnostics_compatible": true,
+      "diagnostic_limitation": null,
+      "export_diagnostics": "unchanged_legacy",
+      "voice_metadata": {
+        "reference_id": "17ce7b6d4ccb43a2bedac1fdb4a219cb",
+        "state": "trained",
+        "visibility": "public",
+        "sample_source": "characters/meguru/voice.source.json"
+      },
+      "new_voice_performance_review": "pending; no new TTS generated",
+      "historical_completed_video": null,
+      "canon_fact_review": "Upstream citations preserved; not independently verified against every original story.",
+      "files": [
+        {
+          "path": "characters/meguru/profile.json",
+          "sha256": "15dd1230cd884e469f51346533f1cf3072a0757ef95bad93a2a6158cfc280558",
+          "bytes": 3226
+        },
+        {
+          "path": "characters/meguru/speech.json",
+          "sha256": "69e2f080cf7b24c781165feed3388e4e15d9c2eb01883787b46989a01e22a921",
+          "bytes": 2135
+        },
+        {
+          "path": "characters/meguru/voice.json",
+          "sha256": "a087920a493285c93a228eb9306761a13cb742af750b476bbb3dd9dde3e67ffc",
+          "bytes": 293
+        },
+        {
+          "path": "characters/meguru/writing.json",
+          "sha256": "a4d3455e0778ff21b827e9f1539e86e31cb43fad45aa719cad68966218e2debe",
+          "bytes": 7306
+        },
+        {
+          "path": "characters/meguru/knowledge.json",
+          "sha256": "e3d1a62e4a6bb8b9c7de1123ff1f3180c0b33812c4ad7ab8dd73229bd6630b1b",
+          "bytes": 5293
+        },
+        {
+          "path": "characters/meguru/voice.source.json",
+          "sha256": "23746a8388049709e2d10a08a1f9699d485cf3abfe8bf3f9e65d18aee7d19018",
+          "bytes": 1843
+        },
+        {
+          "path": "characters/meguru/visuals/1030030010.json",
+          "sha256": "331107f933945003f83d75730525c850ec625982075378a32f0e5abfc6a65ff2",
+          "bytes": 1428
+        },
+        {
+          "path": "characters/meguru/visuals/1030030010.preset.json",
+          "sha256": "85985240e5e3810f7b9ba33c311ce733af2f530355bfa6369b9f8a9dd2bd537a",
+          "bytes": 919
+        }
+      ]
+    },
+    "kogane": {
+      "name": "月岡恋鐘",
+      "admission": "source_normalized_and_native_smoke_tested",
+      "writing_context_ready": true,
+      "original_asset_version": "3.6.53",
+      "capabilities": "characters/kogane/visuals/1030040010.json",
+      "stage_template": "characters/kogane/visuals/1030040010.preset.json",
+      "tested_scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits.",
+      "native_checks": 10,
+      "builtin_diagnostics_compatible": true,
+      "diagnostic_limitation": null,
+      "export_diagnostics": "unchanged_legacy",
+      "voice_metadata": {
+        "reference_id": "a11bfd046e924099a84f989fb4049e95",
+        "state": "trained",
+        "visibility": "public",
+        "sample_source": "characters/kogane/voice.source.json"
+      },
+      "new_voice_performance_review": "pending; no new TTS generated",
+      "historical_completed_video": null,
+      "canon_fact_review": "Upstream citations preserved; not independently verified against every original story.",
+      "files": [
+        {
+          "path": "characters/kogane/profile.json",
+          "sha256": "b004073a8e4b7f4b7be48a4c803f643c0f7ebf4e64046843aeabbe3ea8064199",
+          "bytes": 3060
+        },
+        {
+          "path": "characters/kogane/speech.json",
+          "sha256": "13b7902851d3ec6d82c4469743eed75aa563333fd87f7f9730e1c5e219fe8e74",
+          "bytes": 1773
+        },
+        {
+          "path": "characters/kogane/voice.json",
+          "sha256": "a54ea352c989e9d9ac82a88f9b08ae0602efac8678d0cb873edd307c9bb2a987",
+          "bytes": 293
+        },
+        {
+          "path": "characters/kogane/writing.json",
+          "sha256": "c4b348ae640c5b41933bbb2497f2df82deebf1e47eca55673d18563a69eca3da",
+          "bytes": 6814
+        },
+        {
+          "path": "characters/kogane/knowledge.json",
+          "sha256": "eca2fe474a38d19a90b5a2854191954395caab9e852728a0e9f218c0fd328d53",
+          "bytes": 4815
+        },
+        {
+          "path": "characters/kogane/voice.source.json",
+          "sha256": "ae1d061c138ef5d22aac16e88a0ecc340665b9c98484ed06660b0828dca01ee5",
+          "bytes": 2059
+        },
+        {
+          "path": "characters/kogane/visuals/1030040010.json",
+          "sha256": "e0812ee5d674ee1ec1c2b2dd919b10b1882fa04b592d7349d488236b0351cdbb",
+          "bytes": 1353
+        },
+        {
+          "path": "characters/kogane/visuals/1030040010.preset.json",
+          "sha256": "253dbe8dc4bbb745a76b03ebccc626173fba19d45c91ce2651392939214d1cfd",
+          "bytes": 761
+        }
+      ]
+    },
+    "mamimi": {
+      "name": "田中摩美々",
+      "admission": "source_normalized_and_native_smoke_tested",
+      "writing_context_ready": true,
+      "original_asset_version": "3.6.53",
+      "capabilities": "characters/mamimi/visuals/1030050010.json",
+      "stage_template": "characters/mamimi/visuals/1030050010.preset.json",
+      "tested_scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits.",
+      "native_checks": 10,
+      "builtin_diagnostics_compatible": true,
+      "diagnostic_limitation": null,
+      "export_diagnostics": "unchanged_legacy",
+      "voice_metadata": {
+        "reference_id": "1cbb1ba24d094810a6cada880dd8dec0",
+        "state": "trained",
+        "visibility": "public",
+        "sample_source": "characters/mamimi/voice.source.json"
+      },
+      "new_voice_performance_review": "pending; no new TTS generated",
+      "historical_completed_video": null,
+      "canon_fact_review": "Upstream citations preserved; not independently verified against every original story.",
+      "files": [
+        {
+          "path": "characters/mamimi/profile.json",
+          "sha256": "e5cc2a79ff9238ad686f12d6b342c995bcca4ff140fa0e4f68cc840c802b12f9",
+          "bytes": 4855
+        },
+        {
+          "path": "characters/mamimi/speech.json",
+          "sha256": "34e2b931ad8099f64ab856b14fc025052c83155043ee610008d9cfd5f86ac151",
+          "bytes": 3291
+        },
+        {
+          "path": "characters/mamimi/voice.json",
+          "sha256": "739faa11bdf705a9ebc5b627f0f3200cced112887e7f0279168eb0c227b59cbb",
+          "bytes": 293
+        },
+        {
+          "path": "characters/mamimi/writing.json",
+          "sha256": "f93c5184c7d092312631c58935c4ebb63b500084adc0b85b4be83a08f9bda854",
+          "bytes": 10248
+        },
+        {
+          "path": "characters/mamimi/knowledge.json",
+          "sha256": "591034785ca654bbc7d6683647792d51cfedc6ef8389b1cc9822d4222b9ed94c",
+          "bytes": 5351
+        },
+        {
+          "path": "characters/mamimi/voice.source.json",
+          "sha256": "e4dcdc42aa21ffd845f165a40d923e12337853a8a1e5ece0ff51b5ae3b07f1ad",
+          "bytes": 1738
+        },
+        {
+          "path": "characters/mamimi/visuals/1030050010.json",
+          "sha256": "48dd4b2a1bc43eec7ac384ad1e4d1fc48c92a7b0917279983de5d65bf0345d2c",
+          "bytes": 1260
+        },
+        {
+          "path": "characters/mamimi/visuals/1030050010.preset.json",
+          "sha256": "f60d7673970cf7657c1de6e7b118fbf3ece4454bf4bbf5b23103936997e7c5ed",
+          "bytes": 764
+        }
+      ]
+    },
+    "sakuya": {
+      "name": "白瀬咲耶",
+      "admission": "source_normalized_and_native_smoke_tested",
+      "writing_context_ready": true,
+      "original_asset_version": "3.6.53",
+      "capabilities": "characters/sakuya/visuals/1030060010.json",
+      "stage_template": "characters/sakuya/visuals/1030060010.preset.json",
+      "tested_scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits.",
+      "native_checks": 11,
+      "builtin_diagnostics_compatible": true,
+      "diagnostic_limitation": null,
+      "export_diagnostics": "unchanged_legacy",
+      "voice_metadata": {
+        "reference_id": "3543f8d3e498439794f14be23dafbe89",
+        "state": "trained",
+        "visibility": "public",
+        "sample_source": "characters/sakuya/voice.source.json"
+      },
+      "new_voice_performance_review": "pending; no new TTS generated",
+      "historical_completed_video": null,
+      "canon_fact_review": "Upstream citations preserved; not independently verified against every original story.",
+      "files": [
+        {
+          "path": "characters/sakuya/profile.json",
+          "sha256": "9bb8e2290a414790412d64bc06a046bf76dfb6ea89c1515cbc4f231f155951d2",
+          "bytes": 4134
+        },
+        {
+          "path": "characters/sakuya/speech.json",
+          "sha256": "048d3174f6660b19ce872d4a201c4442d2802ac386b10c56a712d49492051f9d",
+          "bytes": 2080
+        },
+        {
+          "path": "characters/sakuya/voice.json",
+          "sha256": "7b3bfce9195233b97bc8a301a98037f39a4a2edd2b8df9607f3a304c50c8c706",
+          "bytes": 293
+        },
+        {
+          "path": "characters/sakuya/writing.json",
+          "sha256": "fa8775626e4fa61dfefe75f6a209da7c345e613bcf71e83d9d3b4431cd9fe12a",
+          "bytes": 8280
+        },
+        {
+          "path": "characters/sakuya/knowledge.json",
+          "sha256": "32006a3db7b5006a1f0643506dbb7f948eedc0be61c1d4cc16b8f5b29b8ba792",
+          "bytes": 5483
+        },
+        {
+          "path": "characters/sakuya/voice.source.json",
+          "sha256": "2bd7df7dd038c3d6f30220871e6021f7adae3e38f2219bcd8aed7877655af82f",
+          "bytes": 1703
+        },
+        {
+          "path": "characters/sakuya/visuals/1030060010.json",
+          "sha256": "e2c3fd8478e9a5eb8736fad0739c67a2a8e35494390b9966d9f981ae0d4d9b04",
+          "bytes": 1338
+        },
+        {
+          "path": "characters/sakuya/visuals/1030060010.preset.json",
+          "sha256": "f0a0b8f19d0dad9c8030e65e9aec96e74ac66e6d8da34e03fbcc763be1006bc6",
+          "bytes": 916
+        }
+      ]
+    },
+    "yuika": {
+      "name": "三峰結華",
+      "admission": "source_normalized_and_native_smoke_tested",
+      "writing_context_ready": true,
+      "original_asset_version": "3.6.53",
+      "capabilities": "characters/yuika/visuals/1030070010.json",
+      "stage_template": "characters/yuika/visuals/1030070010.preset.json",
+      "tested_scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits.",
+      "native_checks": 11,
+      "builtin_diagnostics_compatible": true,
+      "diagnostic_limitation": null,
+      "export_diagnostics": "unchanged_legacy",
+      "voice_metadata": {
+        "reference_id": "e6b09fdf01874e63adf5f8aa45c0d2ea",
+        "state": "trained",
+        "visibility": "public",
+        "sample_source": "characters/yuika/voice.source.json"
+      },
+      "new_voice_performance_review": "pending; no new TTS generated",
+      "historical_completed_video": null,
+      "canon_fact_review": "Upstream citations preserved; not independently verified against every original story.",
+      "files": [
+        {
+          "path": "characters/yuika/profile.json",
+          "sha256": "b7b5de6d547a23addc5b58615d257eadd2ebb5f8a0ef86cf1cffbd49b529bba2",
+          "bytes": 4874
+        },
+        {
+          "path": "characters/yuika/speech.json",
+          "sha256": "e445d4f239a8ce45656fa8aa8cf25b6610b6968f1001cd639d2023fef96bcca0",
+          "bytes": 3687
+        },
+        {
+          "path": "characters/yuika/voice.json",
+          "sha256": "ff9b497d58410a2132cc32a4b738f04694e04cfccc064b94be66e5f627259389",
+          "bytes": 293
+        },
+        {
+          "path": "characters/yuika/writing.json",
+          "sha256": "777d222057891db7f30785678b2d0edec22989d36e6049d45d8182ef14675d53",
+          "bytes": 10908
+        },
+        {
+          "path": "characters/yuika/knowledge.json",
+          "sha256": "c37e8324aec43985b04c3f57a02f916b20d3064d81fe1f44d1c2675b3fe4fa04",
+          "bytes": 5829
+        },
+        {
+          "path": "characters/yuika/voice.source.json",
+          "sha256": "f3e0ddca19bacb221444d4203b1b5286861c108a3acc4fca96c6ed7a71bc12a2",
+          "bytes": 1722
+        },
+        {
+          "path": "characters/yuika/visuals/1030070010.json",
+          "sha256": "af83ecd7046a42c221e73caf28c986ff680e7ad3f06b7e5f4f44feeaa44271f1",
+          "bytes": 1650
+        },
+        {
+          "path": "characters/yuika/visuals/1030070010.preset.json",
+          "sha256": "b1ea6c4a5424bea2c04d3b7e8624be32fd873fe1346a2ed9974c05d1ace6963a",
+          "bytes": 776
+        }
+      ]
+    },
+    "kiriko": {
+      "name": "幽谷霧子",
+      "admission": "source_normalized_and_native_smoke_tested",
+      "writing_context_ready": true,
+      "original_asset_version": "3.6.53",
+      "capabilities": "characters/kiriko/visuals/1030080010.json",
+      "stage_template": "characters/kiriko/visuals/1030080010.preset.json",
+      "tested_scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits.",
+      "native_checks": 11,
+      "builtin_diagnostics_compatible": true,
+      "diagnostic_limitation": null,
+      "export_diagnostics": "unchanged_legacy",
+      "voice_metadata": {
+        "reference_id": "115e921e1b4740b08f3ec723666b2b40",
+        "state": "trained",
+        "visibility": "public",
+        "sample_source": "characters/kiriko/voice.source.json"
+      },
+      "new_voice_performance_review": "pending; no new TTS generated",
+      "historical_completed_video": null,
+      "canon_fact_review": "Upstream citations preserved; not independently verified against every original story.",
+      "files": [
+        {
+          "path": "characters/kiriko/profile.json",
+          "sha256": "b65dc5b7f1a79552cee39a29f3100a0de64ca1af8712d9592a0b1940b95dc507",
+          "bytes": 4058
+        },
+        {
+          "path": "characters/kiriko/speech.json",
+          "sha256": "82161e5e524dda32f852900d67383447a16aba6db608e06389bff3c09060ff6a",
+          "bytes": 3135
+        },
+        {
+          "path": "characters/kiriko/voice.json",
+          "sha256": "a698cfd661654c1e860ed5b810b5cd919c59789db74ab3f2908a16ecf304f6e1",
+          "bytes": 293
+        },
+        {
+          "path": "characters/kiriko/writing.json",
+          "sha256": "a3bcb369e4dffd7ac24332588e89a54f31d7e85be7c6ad67b6f724a4bedb0c37",
+          "bytes": 9402
+        },
+        {
+          "path": "characters/kiriko/knowledge.json",
+          "sha256": "0ad548e0551373dfa19fb15fab2be96bccbd2d327edb62b759e62a59d5fbcf88",
+          "bytes": 5557
+        },
+        {
+          "path": "characters/kiriko/voice.source.json",
+          "sha256": "d9cc5a9344488c73afa0e079cfb90fa0c23db3c7b812f85ed95f5421e5063388",
+          "bytes": 1675
+        },
+        {
+          "path": "characters/kiriko/visuals/1030080010.json",
+          "sha256": "ffa01cab7874bb0759ce599f5f84e9d8b2af787b070447c4fe0ccf22c78a4b22",
+          "bytes": 1261
+        },
+        {
+          "path": "characters/kiriko/visuals/1030080010.preset.json",
+          "sha256": "42b1f38e8d5ecc022d07805965084bccc3f12f147d8a796d26efd5990eecd01b",
+          "bytes": 916
+        }
+      ]
+    },
+    "toru": {
+      "name": "浅倉透",
+      "admission": "source_normalized_and_native_smoke_tested",
+      "writing_context_ready": true,
+      "original_asset_version": "3.6.53",
+      "capabilities": "characters/toru/visuals/1030200010.json",
+      "stage_template": "characters/toru/visuals/1030200010.preset.json",
+      "tested_scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits.",
+      "native_checks": 10,
+      "builtin_diagnostics_compatible": true,
+      "diagnostic_limitation": null,
+      "export_diagnostics": "unchanged_legacy",
+      "voice_metadata": {
+        "reference_id": "db8fb218614745f6b854e24620c33445",
+        "state": "trained",
+        "visibility": "public",
+        "sample_source": "characters/toru/voice.source.json"
+      },
+      "new_voice_performance_review": "pending; no new TTS generated",
+      "historical_completed_video": null,
+      "canon_fact_review": "Upstream citations preserved; not independently verified against every original story.",
+      "files": [
+        {
+          "path": "characters/toru/profile.json",
+          "sha256": "c9fe5ad4e4149daafaa49c609043f0135488b7f331127f2062dd638502f8cb61",
+          "bytes": 5411
+        },
+        {
+          "path": "characters/toru/speech.json",
+          "sha256": "9c5e6bf770aee36987f9954939476b4fc5b49f6543d2045d87086d53da4ab83e",
+          "bytes": 3154
+        },
+        {
+          "path": "characters/toru/voice.json",
+          "sha256": "43e162b684c88d7fe1c53d409875262951d5b91b891c3632e65e60dcffe4128d",
+          "bytes": 293
+        },
+        {
+          "path": "characters/toru/writing.json",
+          "sha256": "1adbfa64bdb7d15aaf38d911fa4e82f83284d627f4bff0b59fd0f196c3991f6c",
+          "bytes": 10734
+        },
+        {
+          "path": "characters/toru/knowledge.json",
+          "sha256": "ec3a21dce4f86df6846494e60100bcec9ebca2de1c625af89f79986065f670d5",
+          "bytes": 5451
+        },
+        {
+          "path": "characters/toru/voice.source.json",
+          "sha256": "4b30829fccc65d31d0f1f16ea35e5cf8fd463e354b3de7affde49bdbf3bffce2",
+          "bytes": 1719
+        },
+        {
+          "path": "characters/toru/visuals/1030200010.json",
+          "sha256": "e221c302779d123f63d06680bf696a1fdc962aa7a1c6222d6f23ed2b94bba0ac",
+          "bytes": 1359
+        },
+        {
+          "path": "characters/toru/visuals/1030200010.preset.json",
+          "sha256": "f1522fa1dc8dc2d3f81d44c35f5079874abd4496e880fb1eabe914f70bafb1ea",
+          "bytes": 756
+        }
+      ]
+    },
+    "madoka": {
+      "name": "樋口円香",
+      "admission": "source_normalized_and_native_smoke_tested",
+      "writing_context_ready": true,
+      "original_asset_version": "3.6.53",
+      "capabilities": "characters/madoka/visuals/1940210010.json",
+      "stage_template": "characters/madoka/visuals/1940210010.preset.json",
+      "tested_scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits.",
+      "native_checks": 10,
+      "builtin_diagnostics_compatible": true,
+      "diagnostic_limitation": null,
+      "export_diagnostics": "unchanged_legacy",
+      "voice_metadata": {
+        "reference_id": "9fa98a656a0d4242b6073fd955f5179b",
+        "state": "trained",
+        "visibility": "public",
+        "sample_source": "characters/madoka/voice.source.json"
+      },
+      "new_voice_performance_review": "pending; no new TTS generated",
+      "historical_completed_video": null,
+      "canon_fact_review": "Upstream citations preserved; not independently verified against every original story.",
+      "files": [
+        {
+          "path": "characters/madoka/profile.json",
+          "sha256": "fab93e82b461d92f76a725fa9f9ee3e281a25fbece4a390aeadcc9a99ae8dc45",
+          "bytes": 4501
+        },
+        {
+          "path": "characters/madoka/speech.json",
+          "sha256": "ff3a5f7e75577da7e907cabfb43e65c0c385bd4a0802b5b99ba9462558917b7b",
+          "bytes": 3100
+        },
+        {
+          "path": "characters/madoka/voice.json",
+          "sha256": "37ce580924adae2fc37ccd1160a15fffd487e6afff33239aca5723c7d42d7571",
+          "bytes": 293
+        },
+        {
+          "path": "characters/madoka/writing.json",
+          "sha256": "d5a0917e73cd9f383e5430626b55977dad3c0214a5a9d1d0dec0735e2866bafb",
+          "bytes": 9910
+        },
+        {
+          "path": "characters/madoka/knowledge.json",
+          "sha256": "67086b978b93c78e642b4550390731e22f5eafbb7be2e31c943dbc3c1a79a707",
+          "bytes": 5314
+        },
+        {
+          "path": "characters/madoka/voice.source.json",
+          "sha256": "d6b4391fa8513041ffca80d0bf206f41d36176684c6aba9b22439c785e786335",
+          "bytes": 1733
+        },
+        {
+          "path": "characters/madoka/visuals/1940210010.json",
+          "sha256": "98845ae0eb5cf36de3e75d8967a5248d5c2c47845e314e563ed43c98ea3d47e9",
+          "bytes": 1427
+        },
+        {
+          "path": "characters/madoka/visuals/1940210010.preset.json",
+          "sha256": "a9e15949f37d17b9cfc1d075989744c482d4de9777b3b7c253a245b709b6aed7",
+          "bytes": 761
+        }
+      ]
+    },
+    "koito": {
+      "name": "福丸小糸",
+      "admission": "source_normalized_and_native_smoke_tested",
+      "writing_context_ready": true,
+      "original_asset_version": "3.6.53",
+      "capabilities": "characters/koito/visuals/1030220010.json",
+      "stage_template": "characters/koito/visuals/1030220010.preset.json",
+      "tested_scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits.",
+      "native_checks": 11,
+      "builtin_diagnostics_compatible": true,
+      "diagnostic_limitation": null,
+      "export_diagnostics": "unchanged_legacy",
+      "voice_metadata": {
+        "reference_id": "8ee2e17bbead4610a17f324fe540be49",
+        "state": "trained",
+        "visibility": "public",
+        "sample_source": "characters/koito/voice.source.json"
+      },
+      "new_voice_performance_review": "pending; no new TTS generated",
+      "historical_completed_video": null,
+      "canon_fact_review": "Upstream citations preserved; not independently verified against every original story.",
+      "files": [
+        {
+          "path": "characters/koito/profile.json",
+          "sha256": "e7c584204647d36df0693e3efb4a6fa9b85517b0d62f62c6a8a48b7e5cf59c6d",
+          "bytes": 5567
+        },
+        {
+          "path": "characters/koito/speech.json",
+          "sha256": "4e5e8cce58965208a3b08d1975d98631546452b6a69774e94da145779780b33f",
+          "bytes": 3433
+        },
+        {
+          "path": "characters/koito/voice.json",
+          "sha256": "305c4b9b3bf1c9a5ae37cba54a2e665d6ac5edb266d74de2cd07fff061f39c59",
+          "bytes": 293
+        },
+        {
+          "path": "characters/koito/writing.json",
+          "sha256": "fc865d3142ebe863c0944d1ec792c96d2d0e0eb88a7074e9cc8e4ba2c4a25ec1",
+          "bytes": 11430
+        },
+        {
+          "path": "characters/koito/knowledge.json",
+          "sha256": "f5f442ae884838e6e54181b54109308c887a5d6fa07472444788c2c8e3053e35",
+          "bytes": 5596
+        },
+        {
+          "path": "characters/koito/voice.source.json",
+          "sha256": "b5eeb48a3846613275fbc5af5811286a3be081897ec736dad03f0dc7b162ccdd",
+          "bytes": 1682
+        },
+        {
+          "path": "characters/koito/visuals/1030220010.json",
+          "sha256": "7192c2b73dc80b9c1ceb2e0ca3900c85b7b2b94a869c971e9fe7febdd3a19d0e",
+          "bytes": 1307
+        },
+        {
+          "path": "characters/koito/visuals/1030220010.preset.json",
+          "sha256": "5646263f0b48af682459e54c3c25db84dd5ad0299fd518e97bd428ead423f50d",
+          "bytes": 776
+        }
+      ]
+    },
+    "hinana": {
+      "name": "市川雛菜",
+      "admission": "source_normalized_and_native_smoke_tested",
+      "writing_context_ready": true,
+      "original_asset_version": "3.6.53",
+      "capabilities": "characters/hinana/visuals/1030230010.json",
+      "stage_template": "characters/hinana/visuals/1030230010.preset.json",
+      "tested_scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits.",
+      "native_checks": 10,
+      "builtin_diagnostics_compatible": false,
+      "diagnostic_limitation": "Existing optional diagnostics assumes hip/mouth names; use this rig-aware inspection. Production drawing does not call it.",
+      "export_diagnostics": "independent_read_only_rig_aware_adapter_tested",
+      "voice_metadata": {
+        "reference_id": "565ffd381fbc427ebfa1cc4c689ac12d",
+        "state": "trained",
+        "visibility": "public",
+        "sample_source": "characters/hinana/voice.source.json"
+      },
+      "new_voice_performance_review": "pending; no new TTS generated",
+      "historical_completed_video": null,
+      "canon_fact_review": "Upstream citations preserved; not independently verified against every original story.",
+      "files": [
+        {
+          "path": "characters/hinana/profile.json",
+          "sha256": "ab46aea648f4a1dfe78b447064efaeadc5a25d22fa773ef588b7586c853e884a",
+          "bytes": 4783
+        },
+        {
+          "path": "characters/hinana/speech.json",
+          "sha256": "8a4285c13030b4274915cbcf16a57c0f397001e51206fbdf444be6f3d5f62541",
+          "bytes": 2892
+        },
+        {
+          "path": "characters/hinana/voice.json",
+          "sha256": "667162d78439b5152c6bc4bf1ebf0a6e668abdef3cb0e9799c85b652d693bed4",
+          "bytes": 293
+        },
+        {
+          "path": "characters/hinana/writing.json",
+          "sha256": "cecf247918f23f8aed7cd44bccd4a4befcf3e3c99f5bd82b91a4120a3569adb7",
+          "bytes": 9798
+        },
+        {
+          "path": "characters/hinana/knowledge.json",
+          "sha256": "a6a83e0b03e13939ece21292a2897c0d06b149f06319018dc74c680d3be65727",
+          "bytes": 5909
+        },
+        {
+          "path": "characters/hinana/voice.source.json",
+          "sha256": "4412f38ff3e6284a540c6b448c83ead146734801a3f4de1ffadf9cf16e9022d8",
+          "bytes": 1722
+        },
+        {
+          "path": "characters/hinana/visuals/1030230010.json",
+          "sha256": "fa23a75edf7303be615996e3445be173227be673fb016d777f297d028208038f",
+          "bytes": 1196
+        },
+        {
+          "path": "characters/hinana/visuals/1030230010.preset.json",
+          "sha256": "56dc7f23b0ade4f3c95d822b32b0705c013b00e8fae4d742f53c2882ee997e93",
+          "bytes": 754
+        }
+      ]
+    },
+    "nichika": {
+      "name": "七草にちか",
+      "admission": "source_normalized_and_native_smoke_tested",
+      "writing_context_ready": true,
+      "original_asset_version": "3.6.53",
+      "capabilities": "characters/nichika/visuals/1030240010.json",
+      "stage_template": "characters/nichika/visuals/1030240010.preset.json",
+      "tested_scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits.",
+      "native_checks": 10,
+      "builtin_diagnostics_compatible": false,
+      "diagnostic_limitation": "Existing optional diagnostics assumes hip/mouth names; use this rig-aware inspection. Production drawing does not call it.",
+      "export_diagnostics": "independent_read_only_rig_aware_adapter_tested",
+      "voice_metadata": {
+        "reference_id": "b3757a5a71ba4078be1e25b446190975",
+        "state": "trained",
+        "visibility": "public",
+        "sample_source": "characters/nichika/voice.source.json"
+      },
+      "new_voice_performance_review": "pending; no new TTS generated",
+      "historical_completed_video": null,
+      "canon_fact_review": "Upstream citations preserved; not independently verified against every original story.",
+      "files": [
+        {
+          "path": "characters/nichika/profile.json",
+          "sha256": "4835284087a9bbe1f5a2c443ad3f3b86f8ef17e70ad85f41b612bb363f97ea51",
+          "bytes": 4340
+        },
+        {
+          "path": "characters/nichika/speech.json",
+          "sha256": "a1a1775ef4d0b4a84ff84d5c9d08f6aa650bc3bdf9af62d6143ac5096fd8350c",
+          "bytes": 3135
+        },
+        {
+          "path": "characters/nichika/voice.json",
+          "sha256": "7925f72984069f51f19e755ac61d54cf6e614bb029b4ed5641810a7348df06be",
+          "bytes": 293
+        },
+        {
+          "path": "characters/nichika/writing.json",
+          "sha256": "329465f0e0baab18ca51322f7ce5c87d786d6317318bf35eafdac60603aa9a6e",
+          "bytes": 10061
+        },
+        {
+          "path": "characters/nichika/knowledge.json",
+          "sha256": "d57610dbaa81ab0ea56598ff3ee4f5b1a13fbaf0852e01fee6962dad41aea525",
+          "bytes": 5532
+        },
+        {
+          "path": "characters/nichika/voice.source.json",
+          "sha256": "35045c531cd9c393e1d076462766bb3e03319dbdb2525e6fcb9d633f5d3cc20f",
+          "bytes": 1967
+        },
+        {
+          "path": "characters/nichika/visuals/1030240010.json",
+          "sha256": "20d78343ce6f3e15e204fa645e10e60ac4eb80633a768376d090e6bd0d064ad1",
+          "bytes": 1541
+        },
+        {
+          "path": "characters/nichika/visuals/1030240010.preset.json",
+          "sha256": "e5d9562cd8efa0d63a26802e7bf9ca572366cf3a113ea64ccb5eda29a1a4dc9e",
+          "bytes": 766
+        }
+      ]
+    },
+    "mikoto": {
+      "name": "緋田美琴",
+      "admission": "source_normalized_and_native_smoke_tested",
+      "writing_context_ready": true,
+      "original_asset_version": "3.6.53",
+      "capabilities": "characters/mikoto/visuals/1030250010.json",
+      "stage_template": "characters/mikoto/visuals/1030250010.preset.json",
+      "tested_scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits.",
+      "native_checks": 11,
+      "builtin_diagnostics_compatible": false,
+      "diagnostic_limitation": "Existing optional diagnostics assumes hip/mouth names; use this rig-aware inspection. Production drawing does not call it.",
+      "export_diagnostics": "independent_read_only_rig_aware_adapter_tested",
+      "voice_metadata": {
+        "reference_id": "bf578eec18ca49daaf9216f5df3fabd4",
+        "state": "trained",
+        "visibility": "public",
+        "sample_source": "characters/mikoto/voice.source.json"
+      },
+      "new_voice_performance_review": "pending; no new TTS generated",
+      "historical_completed_video": null,
+      "canon_fact_review": "Upstream citations preserved; not independently verified against every original story.",
+      "files": [
+        {
+          "path": "characters/mikoto/profile.json",
+          "sha256": "1db4a7421c0e0347c8089d5988da508c830b2e5e9ddefae1fdd1e7b2c77d4285",
+          "bytes": 5590
+        },
+        {
+          "path": "characters/mikoto/speech.json",
+          "sha256": "d46e4407b9b09ff4002a6d3dc6ebc48b0435e0a1270cea25173bfb52bdd88e3c",
+          "bytes": 3690
+        },
+        {
+          "path": "characters/mikoto/voice.json",
+          "sha256": "c5f749e93767c22477486763bd72a20c5700ba8a2b9f4f2d50b9d90b25ee6010",
+          "bytes": 293
+        },
+        {
+          "path": "characters/mikoto/writing.json",
+          "sha256": "25a64f1bffcedcb8c14eaeb7ec4a89a72f46de9d12fd6010c458e1c95cc6228f",
+          "bytes": 11460
+        },
+        {
+          "path": "characters/mikoto/knowledge.json",
+          "sha256": "73dd9759fd4aeccb38b8b6190b10819d2b3df52972fbbb6472c55123b6dd637e",
+          "bytes": 5820
+        },
+        {
+          "path": "characters/mikoto/voice.source.json",
+          "sha256": "d7a3c20d72e3601677d9d4482bc76e8a70cc378eacbf47fc1cf079a41e68a81f",
+          "bytes": 1803
+        },
+        {
+          "path": "characters/mikoto/visuals/1030250010.json",
+          "sha256": "8baebfe14da7b8dd721e93978284f77010f422baff5bfab556dcc2f558a5cfef",
+          "bytes": 1401
+        },
+        {
+          "path": "characters/mikoto/visuals/1030250010.preset.json",
+          "sha256": "c108cb3eb977c12f2a43a285e1b77afcdeed52b621914d652efa40013997d6f8",
+          "bytes": 784
+        }
+      ]
+    },
+    "asahi": {
+      "name": "芹沢あさひ",
+      "admission": "source_normalized_and_native_smoke_tested",
+      "writing_context_ready": true,
+      "original_asset_version": "3.6.53",
+      "capabilities": "characters/asahi/visuals/1030170010.json",
+      "stage_template": "characters/asahi/visuals/1030170010.preset.json",
+      "tested_scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits.",
+      "native_checks": 10,
+      "builtin_diagnostics_compatible": true,
+      "diagnostic_limitation": null,
+      "export_diagnostics": "unchanged_legacy",
+      "voice_metadata": {
+        "reference_id": "2dcc8351008f4714b33506d7d45a861e",
+        "state": "trained",
+        "visibility": "public",
+        "sample_source": "characters/asahi/voice.source.json"
+      },
+      "new_voice_performance_review": "pending; no new TTS generated",
+      "historical_completed_video": null,
+      "canon_fact_review": "Upstream citations preserved; not independently verified against every original story.",
+      "files": [
+        {
+          "path": "characters/asahi/profile.json",
+          "sha256": "e782f2e1604c25c95a3b3ca10fa3e99ceaf7c59efb81675b090854901ed25fe9",
+          "bytes": 5416
+        },
+        {
+          "path": "characters/asahi/speech.json",
+          "sha256": "a950e8bdd16cb2cdef66476fc4ca51da5f191f68b5daa6253a0f9357e74199f8",
+          "bytes": 3631
+        },
+        {
+          "path": "characters/asahi/voice.json",
+          "sha256": "3b3a697bca282cb959ff429f78720e5a4606126ec0597ac50d3461a1accc55cf",
+          "bytes": 293
+        },
+        {
+          "path": "characters/asahi/writing.json",
+          "sha256": "7829c727cb7c7abdc18023291cc19de32476e899120c4535d517d794332b9743",
+          "bytes": 11367
+        },
+        {
+          "path": "characters/asahi/knowledge.json",
+          "sha256": "a833cd78fcfd3810bf3e46d82275a4e1dba213a07c7a7fbc54617fe3762eec36",
+          "bytes": 6765
+        },
+        {
+          "path": "characters/asahi/voice.source.json",
+          "sha256": "0e3a1bec10f69e4081682059d4d67d7c88ed42089b2324f643a2f7cd269251ab",
+          "bytes": 1712
+        },
+        {
+          "path": "characters/asahi/visuals/1030170010.json",
+          "sha256": "39de8bed4f8975b2ba4cfee0b4c18a77845ee7fa6d46d06ddfa5fd1ff6064ab7",
+          "bytes": 1492
+        },
+        {
+          "path": "characters/asahi/visuals/1030170010.preset.json",
+          "sha256": "f9c711c111465cb58f68e328f69e43f872086c9483757176229726a5cecbfb48",
+          "bytes": 763
+        }
+      ]
+    },
+    "fuyuko": {
+      "name": "黛冬優子",
+      "admission": "source_normalized_and_native_smoke_tested",
+      "writing_context_ready": true,
+      "original_asset_version": "3.6.53",
+      "capabilities": "characters/fuyuko/visuals/1030180010.json",
+      "stage_template": "characters/fuyuko/visuals/1030180010.preset.json",
+      "tested_scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits.",
+      "native_checks": 12,
+      "builtin_diagnostics_compatible": true,
+      "diagnostic_limitation": null,
+      "export_diagnostics": "unchanged_legacy",
+      "voice_metadata": {
+        "reference_id": "105efba2160a40119d6d21e5445b889e",
+        "state": "trained",
+        "visibility": "public",
+        "sample_source": "characters/fuyuko/voice.source.json"
+      },
+      "new_voice_performance_review": "pending; no new TTS generated",
+      "historical_completed_video": null,
+      "canon_fact_review": "Upstream citations preserved; not independently verified against every original story.",
+      "files": [
+        {
+          "path": "characters/fuyuko/profile.json",
+          "sha256": "01e0c6285d68db587328b7066418128af549b173d0e96694431fcfa94f40692b",
+          "bytes": 6320
+        },
+        {
+          "path": "characters/fuyuko/speech.json",
+          "sha256": "c60b68e212b747d31dfadc1f8a3f0636aa4fb0ee1751606befb2a54ccc7d18da",
+          "bytes": 6422
+        },
+        {
+          "path": "characters/fuyuko/voice.json",
+          "sha256": "e5d59f5a56932cbadc0dd607afb3d6c794c5ad9a4680dd87ca385e2479d7cd68",
+          "bytes": 293
+        },
+        {
+          "path": "characters/fuyuko/writing.json",
+          "sha256": "f05859886b951973d15bb1ac4705a4bbaae6f38d430f9bdaac730fe1cc908507",
+          "bytes": 15587
+        },
+        {
+          "path": "characters/fuyuko/knowledge.json",
+          "sha256": "e0f2a0d8c9d24ddfa3bd40bf7f685cb5d017e8cf47d2bc1370eef96d61e5e94a",
+          "bytes": 6669
+        },
+        {
+          "path": "characters/fuyuko/voice.source.json",
+          "sha256": "5835cc0ff657ad38346df206cf29e52d0234f840cdf9efcf968bc8075e6a5fda",
+          "bytes": 1763
+        },
+        {
+          "path": "characters/fuyuko/visuals/1030180010.json",
+          "sha256": "c9d5176ffaf56177a39e077fb26ccf21095b7076eddd69a0b562f22020ca8372",
+          "bytes": 1853
+        },
+        {
+          "path": "characters/fuyuko/visuals/1030180010.preset.json",
+          "sha256": "c39cc803b177f3f4cd08debf9f1c342845bc8a74b97e9406fa9e211569b1b849",
+          "bytes": 935
+        }
+      ]
+    },
+    "mei": {
+      "name": "和泉愛依",
+      "admission": "source_normalized_and_native_smoke_tested",
+      "writing_context_ready": true,
+      "original_asset_version": "3.6.53",
+      "capabilities": "characters/mei/visuals/1030190010.json",
+      "stage_template": "characters/mei/visuals/1030190010.preset.json",
+      "tested_scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits.",
+      "native_checks": 10,
+      "builtin_diagnostics_compatible": true,
+      "diagnostic_limitation": null,
+      "export_diagnostics": "unchanged_legacy",
+      "voice_metadata": {
+        "reference_id": "1f0033aac5b34d478ec975114c845bf9",
+        "state": "trained",
+        "visibility": "public",
+        "sample_source": "characters/mei/voice.source.json"
+      },
+      "new_voice_performance_review": "pending; no new TTS generated",
+      "historical_completed_video": null,
+      "canon_fact_review": "Upstream citations preserved; not independently verified against every original story.",
+      "files": [
+        {
+          "path": "characters/mei/profile.json",
+          "sha256": "22776f114207b1d52a0edb243eec8087ff7166bcc29b82463115502a4960391e",
+          "bytes": 5690
+        },
+        {
+          "path": "characters/mei/speech.json",
+          "sha256": "439b1b8daf00fbc1606ad251144e4e02237ab01fc4296aa828a73e617c8b5e70",
+          "bytes": 4707
+        },
+        {
+          "path": "characters/mei/voice.json",
+          "sha256": "ed8f5468fd4ff0daa06e9f52a45beedc7f3031a405da5e0a4751110fe60e62a6",
+          "bytes": 293
+        },
+        {
+          "path": "characters/mei/writing.json",
+          "sha256": "bd9c0ee382f81fe5f7661f208c02abb04e06048b029d7a7beaeaa2b53d4b5e9b",
+          "bytes": 12752
+        },
+        {
+          "path": "characters/mei/knowledge.json",
+          "sha256": "3da7d868962a286d1d1e596d44b70f282bbc119d2dd1ffecbcb1c22c83a4008d",
+          "bytes": 7051
+        },
+        {
+          "path": "characters/mei/voice.source.json",
+          "sha256": "f632403f48d3085bc262198691fc46c3cc7a400d80db80a958f128eacb82ff74",
+          "bytes": 1809
+        },
+        {
+          "path": "characters/mei/visuals/1030190010.json",
+          "sha256": "2dab00d8c128f9fe5ab3896bbc3008c66e8d0859500637b46c4c1e72161ef66d",
+          "bytes": 1347
+        },
+        {
+          "path": "characters/mei/visuals/1030190010.preset.json",
+          "sha256": "bd6268e1fd8862027fea84e45720bc4c0a1ec574d5a363007691f92c76ba8fd4",
+          "bytes": 750
+        }
+      ]
+    },
+    "kaho": {
+      "name": "小宮果穂",
+      "admission": "source_normalized_and_native_smoke_tested",
+      "writing_context_ready": true,
+      "original_asset_version": "3.6.53",
+      "capabilities": "characters/kaho/visuals/1030090010.json",
+      "stage_template": "characters/kaho/visuals/1030090010.preset.json",
+      "tested_scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits.",
+      "native_checks": 10,
+      "builtin_diagnostics_compatible": true,
+      "diagnostic_limitation": null,
+      "export_diagnostics": "unchanged_legacy",
+      "voice_metadata": {
+        "reference_id": "d9e61a6914dd47669a9bbae71a78ab38",
+        "state": "trained",
+        "visibility": "public",
+        "sample_source": "characters/kaho/voice.source.json"
+      },
+      "new_voice_performance_review": "pending; no new TTS generated",
+      "historical_completed_video": null,
+      "canon_fact_review": "Upstream citations preserved; not independently verified against every original story.",
+      "files": [
+        {
+          "path": "characters/kaho/profile.json",
+          "sha256": "cb5186bdb4388e82725f281f02641a95429c2b0e0220c3febc8e0e82ab547460",
+          "bytes": 5294
+        },
+        {
+          "path": "characters/kaho/speech.json",
+          "sha256": "1b63d20d3c6ebb5c3017245bebcfba5b28011d0792bdbadd9346ff35575749c1",
+          "bytes": 3522
+        },
+        {
+          "path": "characters/kaho/voice.json",
+          "sha256": "9a2d0dcd2a0c4e9abeae0b19a734d850c01e0933e35d14b1b812c4d897a86887",
+          "bytes": 293
+        },
+        {
+          "path": "characters/kaho/writing.json",
+          "sha256": "ee833de718efae2d647078a6231f6713e79582fd5d0ff367acc734ec9d0bddb4",
+          "bytes": 11552
+        },
+        {
+          "path": "characters/kaho/knowledge.json",
+          "sha256": "656dc95a05d75dd0bdb4c489e603a78363156cc08fe2dc1d15a5f952aa973bcd",
+          "bytes": 5977
+        },
+        {
+          "path": "characters/kaho/voice.source.json",
+          "sha256": "91d299efc7ebdc56976c0908df5851de770c7aeb8d6df71c2fa2737c46572d92",
+          "bytes": 1834
+        },
+        {
+          "path": "characters/kaho/visuals/1030090010.json",
+          "sha256": "9610b46e63bde4f01683c898b23f719a6c32ceecdbb42b32f7986b4e2660f932",
+          "bytes": 1398
+        },
+        {
+          "path": "characters/kaho/visuals/1030090010.preset.json",
+          "sha256": "9e23b779f9385ee422d3a23fce2a6f731f36df20f803b7220dae479a33db654c",
+          "bytes": 759
+        }
+      ]
+    },
+    "chiyoko": {
+      "name": "園田智代子",
+      "admission": "source_normalized_and_native_smoke_tested",
+      "writing_context_ready": true,
+      "original_asset_version": "3.6.53",
+      "capabilities": "characters/chiyoko/visuals/1030100010.json",
+      "stage_template": "characters/chiyoko/visuals/1030100010.preset.json",
+      "tested_scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits.",
+      "native_checks": 11,
+      "builtin_diagnostics_compatible": true,
+      "diagnostic_limitation": null,
+      "export_diagnostics": "unchanged_legacy",
+      "voice_metadata": {
+        "reference_id": "a48ea1f5d81a478ba528b49188bf4ccc",
+        "state": "trained",
+        "visibility": "public",
+        "sample_source": "characters/chiyoko/voice.source.json"
+      },
+      "new_voice_performance_review": "pending; no new TTS generated",
+      "historical_completed_video": null,
+      "canon_fact_review": "Upstream citations preserved; not independently verified against every original story.",
+      "files": [
+        {
+          "path": "characters/chiyoko/profile.json",
+          "sha256": "9e44a2c1bb1764387469488a086e705970c3a65ad1d5550626cd8de1c8f21b02",
+          "bytes": 5744
+        },
+        {
+          "path": "characters/chiyoko/speech.json",
+          "sha256": "7367c3bfc9458d26d48cc64d402c0b3d0e193596e2eeda48583be59cdb725e00",
+          "bytes": 4069
+        },
+        {
+          "path": "characters/chiyoko/voice.json",
+          "sha256": "e2e45971f598afdb3fa268a999a9bdd84d9324f6a1bb314ee32df639fc0b8e16",
+          "bytes": 293
+        },
+        {
+          "path": "characters/chiyoko/writing.json",
+          "sha256": "8aa728b9a1a8c0c9f23cf8b77bf5819b6100e32c8a481602fd008ddd873ac915",
+          "bytes": 12409
+        },
+        {
+          "path": "characters/chiyoko/knowledge.json",
+          "sha256": "9c8bf1d9dd16ee4524cd18d32c1749a1c2012d4587f3ce37e64a139154c4dab0",
+          "bytes": 7152
+        },
+        {
+          "path": "characters/chiyoko/voice.source.json",
+          "sha256": "207b97e62c068de00416a75f47723c1baf1b73d09a493e4e44dcc1921af1ceed",
+          "bytes": 1736
+        },
+        {
+          "path": "characters/chiyoko/visuals/1030100010.json",
+          "sha256": "bd4e4e3e3cd670f617c9e1f38f1a33d3d2bb9fcc2a4cd683469345961dd76a3f",
+          "bytes": 1876
+        },
+        {
+          "path": "characters/chiyoko/visuals/1030100010.preset.json",
+          "sha256": "39713dc3729291471acc6dce832ff8e623fd3cec89be6c2ef89f67f9996131fb",
+          "bytes": 920
+        }
+      ]
+    },
+    "juri": {
+      "name": "西城樹里",
+      "admission": "source_normalized_and_native_smoke_tested",
+      "writing_context_ready": true,
+      "original_asset_version": "3.6.53",
+      "capabilities": "characters/juri/visuals/1030110010.json",
+      "stage_template": "characters/juri/visuals/1030110010.preset.json",
+      "tested_scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits.",
+      "native_checks": 11,
+      "builtin_diagnostics_compatible": true,
+      "diagnostic_limitation": null,
+      "export_diagnostics": "unchanged_legacy",
+      "voice_metadata": {
+        "reference_id": "8875da3542374b18a29b85fbf48f0de2",
+        "state": "trained",
+        "visibility": "public",
+        "sample_source": "characters/juri/voice.source.json"
+      },
+      "new_voice_performance_review": "pending; no new TTS generated",
+      "historical_completed_video": null,
+      "canon_fact_review": "Upstream citations preserved; not independently verified against every original story.",
+      "files": [
+        {
+          "path": "characters/juri/profile.json",
+          "sha256": "95cb1959f1b5ffae9cf0680be24dc46e1a905c57619c26ad72ddeebbe72fbd5b",
+          "bytes": 5267
+        },
+        {
+          "path": "characters/juri/speech.json",
+          "sha256": "bae14d82a9dc2dfd2d548ec72e115688a2c7a6638c77f77822c12e9b2e062769",
+          "bytes": 3311
+        },
+        {
+          "path": "characters/juri/voice.json",
+          "sha256": "0743c98bbb5c1c633d52d71e461271d821a88de9f0348f668b19acb230e95def",
+          "bytes": 293
+        },
+        {
+          "path": "characters/juri/writing.json",
+          "sha256": "745c680b1175772c25cc07fa2ad5fbe25a02337078a68c0a86e11b9dad009bca",
+          "bytes": 10875
+        },
+        {
+          "path": "characters/juri/knowledge.json",
+          "sha256": "51cef966fa940394a9d2f354ce53a95deae365edbe0e81b0fd0b5cb17a357562",
+          "bytes": 5819
+        },
+        {
+          "path": "characters/juri/voice.source.json",
+          "sha256": "c9943ba0eebb388f2c63912154c32ab2f6622af2809f7e1f393698b9791694a4",
+          "bytes": 1705
+        },
+        {
+          "path": "characters/juri/visuals/1030110010.json",
+          "sha256": "1cc12dcb1b4b0cdff2db10e176605138e443f2c600dd56c2a2a61bd78dee8e6e",
+          "bytes": 1422
+        },
+        {
+          "path": "characters/juri/visuals/1030110010.preset.json",
+          "sha256": "865115e3f70fd608cdb8e1216d345bf230fa9e364cefbcb1f661795cb265cf95",
+          "bytes": 914
+        }
+      ]
+    },
+    "rinze": {
+      "name": "杜野凛世",
+      "admission": "source_normalized_and_native_smoke_tested",
+      "writing_context_ready": true,
+      "original_asset_version": "3.6.53",
+      "capabilities": "characters/rinze/visuals/1030120010.json",
+      "stage_template": "characters/rinze/visuals/1030120010.preset.json",
+      "tested_scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits.",
+      "native_checks": 11,
+      "builtin_diagnostics_compatible": true,
+      "diagnostic_limitation": null,
+      "export_diagnostics": "unchanged_legacy",
+      "voice_metadata": {
+        "reference_id": "dd73b57d509b436b90ef9263d2e6c5d1",
+        "state": "trained",
+        "visibility": "public",
+        "sample_source": "characters/rinze/voice.source.json"
+      },
+      "new_voice_performance_review": "pending; no new TTS generated",
+      "historical_completed_video": null,
+      "canon_fact_review": "Upstream citations preserved; not independently verified against every original story.",
+      "files": [
+        {
+          "path": "characters/rinze/profile.json",
+          "sha256": "28428c27fda4f3057354f7a5dcf577698fa4f94d48e2f0ea456a674b2ee5afc6",
+          "bytes": 6053
+        },
+        {
+          "path": "characters/rinze/speech.json",
+          "sha256": "35ee777d6b3076acca24c2a89f284fb09ed90f1cbc8c3a673eaab1c34cfa6283",
+          "bytes": 3333
+        },
+        {
+          "path": "characters/rinze/voice.json",
+          "sha256": "7d5f70145179d13e63879c44118652dea6a352d8d7088d2805b8ad4f1dc31a9f",
+          "bytes": 293
+        },
+        {
+          "path": "characters/rinze/writing.json",
+          "sha256": "49fe515eccda2f77fde244428db1f8b1b1c20ad8a04a25c2ca717dca2eec31a9",
+          "bytes": 11864
+        },
+        {
+          "path": "characters/rinze/knowledge.json",
+          "sha256": "903ae60b5f94aeec016cff3d1ea394310646ee26aad9bf8ad5364e2ee52cf087",
+          "bytes": 6869
+        },
+        {
+          "path": "characters/rinze/voice.source.json",
+          "sha256": "67c71033b972a4895984f1a709136adf0d28a2e7ae0f35b2c1970fd4a94ff78e",
+          "bytes": 1725
+        },
+        {
+          "path": "characters/rinze/visuals/1030120010.json",
+          "sha256": "10661d076d2d93083a53b36f18a025f595faa67b1cd3e7d1a6a8edd8669487c3",
+          "bytes": 1361
+        },
+        {
+          "path": "characters/rinze/visuals/1030120010.preset.json",
+          "sha256": "88c2fa7c1f4ee07fefdc106b563e1518bedf3db33a20df6b3dc27ab335ee8015",
+          "bytes": 915
+        }
+      ]
+    },
+    "natsuha": {
+      "name": "有栖川夏葉",
+      "admission": "source_normalized_and_native_smoke_tested",
+      "writing_context_ready": true,
+      "original_asset_version": "3.6.53",
+      "capabilities": "characters/natsuha/visuals/1030130010.json",
+      "stage_template": "characters/natsuha/visuals/1030130010.preset.json",
+      "tested_scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits.",
+      "native_checks": 11,
+      "builtin_diagnostics_compatible": true,
+      "diagnostic_limitation": null,
+      "export_diagnostics": "unchanged_legacy",
+      "voice_metadata": {
+        "reference_id": "70e8160d2cf34c5892b9002e42cbafdb",
+        "state": "trained",
+        "visibility": "public",
+        "sample_source": "characters/natsuha/voice.source.json"
+      },
+      "new_voice_performance_review": "pending; no new TTS generated",
+      "historical_completed_video": null,
+      "canon_fact_review": "Upstream citations preserved; not independently verified against every original story.",
+      "files": [
+        {
+          "path": "characters/natsuha/profile.json",
+          "sha256": "6948cdd93d9e667e5b09493b0e6a9bc4578e00205ce8ac84d8e10272753ecaba",
+          "bytes": 5799
+        },
+        {
+          "path": "characters/natsuha/speech.json",
+          "sha256": "ade7f43db6054dc62514b50c07fe30e12f48985604a983756c91dc27c86665c1",
+          "bytes": 3660
+        },
+        {
+          "path": "characters/natsuha/voice.json",
+          "sha256": "2b696089439d5ea65aaa258c5f825fe8e47442a94ae1f62b052aaa159e2520a7",
+          "bytes": 293
+        },
+        {
+          "path": "characters/natsuha/writing.json",
+          "sha256": "23fb05548d6b19c5c42247de64acfe5226fae8700c579518be90d4468b50a3f2",
+          "bytes": 11853
+        },
+        {
+          "path": "characters/natsuha/knowledge.json",
+          "sha256": "722f9eb56365e7190a9326fbaae6e4b145c24c6fa4e610168777fc76dbe95675",
+          "bytes": 5586
+        },
+        {
+          "path": "characters/natsuha/voice.source.json",
+          "sha256": "5a349acf7794c23b9f3085557d77eb21e46f6a41295dfae1d8689473c877fd02",
+          "bytes": 1691
+        },
+        {
+          "path": "characters/natsuha/visuals/1030130010.json",
+          "sha256": "ad5afd36d0cc344691ba3af1caffb8f571bee8c66c28a5d0b12be6f44bd9bdcd",
+          "bytes": 1380
+        },
+        {
+          "path": "characters/natsuha/visuals/1030130010.preset.json",
+          "sha256": "b7ee83850d0863a53cebe392fce6fefb7fabb79b53b301170ddae5c4dadab56f",
+          "bytes": 920
+        }
+      ]
+    },
+    "amana": {
+      "name": "大崎甘奈",
+      "admission": "source_normalized_and_native_smoke_tested",
+      "writing_context_ready": true,
+      "original_asset_version": "3.6.53",
+      "capabilities": "characters/amana/visuals/1030140010.json",
+      "stage_template": "characters/amana/visuals/1030140010.preset.json",
+      "tested_scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits.",
+      "native_checks": 12,
+      "builtin_diagnostics_compatible": true,
+      "diagnostic_limitation": null,
+      "export_diagnostics": "unchanged_legacy",
+      "voice_metadata": {
+        "reference_id": "d5a68fc022604b23b94e2a0b9f823b59",
+        "state": "trained",
+        "visibility": "public",
+        "sample_source": "characters/amana/voice.source.json"
+      },
+      "new_voice_performance_review": "pending; no new TTS generated",
+      "historical_completed_video": "episodes/halloween-twins-native/FINAL.json",
+      "canon_fact_review": "Upstream citations preserved; not independently verified against every original story.",
+      "files": [
+        {
+          "path": "characters/amana/profile.json",
+          "sha256": "e8697b4aa6dd1c83ea1a75759d4e11ffbb9699ddbf8ebf4df8cd2c86d3ea67cb",
+          "bytes": 832
+        },
+        {
+          "path": "characters/amana/speech.json",
+          "sha256": "f450d5018269c39aae8dd93bccfa2a721f85881c3f306308bd6ce2d5d8ea38ee",
+          "bytes": 511
+        },
+        {
+          "path": "characters/amana/voice.json",
+          "sha256": "5674437eebf365a1b4d88aba83faa25917999b6c8d6c4cdf8e3187b2352567f2",
+          "bytes": 274
+        },
+        {
+          "path": "characters/amana/writing.json",
+          "sha256": "af0e770e4d11445ec3db02568aa80273671c594a33a88b15aec79238e598de4a",
+          "bytes": 12519
+        },
+        {
+          "path": "characters/amana/knowledge.json",
+          "sha256": "6da561766eb4fe77dbdffbe956fc6448bc889c3b96cf0919ca58d72954b081e6",
+          "bytes": 6024
+        },
+        {
+          "path": "characters/amana/voice.source.json",
+          "sha256": "0f8a5baef1eaa823960b8260acb8113896c15931f7dcecba3a5cac83b6260176",
+          "bytes": 1787
+        },
+        {
+          "path": "characters/amana/visuals/1030140010.json",
+          "sha256": "eae747247c49d3a9adb9f04f5e6e6b53805ce89a2f8eeb23f2d4201c25fd061e",
+          "bytes": 1743
+        },
+        {
+          "path": "characters/amana/visuals/1030140010.preset.json",
+          "sha256": "20fcd75998013692a085445adbcc605978bc9fa3b99be4f4d0c27a6c6d3a6965",
+          "bytes": 934
+        }
+      ]
+    },
+    "tenka": {
+      "name": "大崎甜花",
+      "admission": "source_normalized_and_native_smoke_tested",
+      "writing_context_ready": true,
+      "original_asset_version": "3.6.53",
+      "capabilities": "characters/tenka/visuals/1030150010.json",
+      "stage_template": "characters/tenka/visuals/1030150010.preset.json",
+      "tested_scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits.",
+      "native_checks": 11,
+      "builtin_diagnostics_compatible": true,
+      "diagnostic_limitation": null,
+      "export_diagnostics": "unchanged_legacy",
+      "voice_metadata": {
+        "reference_id": "7f50c8ef897c402fa7967a11aa94261e",
+        "state": "trained",
+        "visibility": "public",
+        "sample_source": "characters/tenka/voice.source.json"
+      },
+      "new_voice_performance_review": "pending; no new TTS generated",
+      "historical_completed_video": "episodes/halloween-twins-native/FINAL.json",
+      "canon_fact_review": "Upstream citations preserved; not independently verified against every original story.",
+      "files": [
+        {
+          "path": "characters/tenka/profile.json",
+          "sha256": "4e3618e2d6d50362cd16d31e75be658c3f9f307df314f95a65b9fa7e1111e03b",
+          "bytes": 830
+        },
+        {
+          "path": "characters/tenka/speech.json",
+          "sha256": "15095091809b03c28ea55243f7a3badbe576100be117bdc970ccc706094e7422",
+          "bytes": 501
+        },
+        {
+          "path": "characters/tenka/voice.json",
+          "sha256": "23dc3573d04072c09f6df2bdbfc0fd35506e657bfe2edf24ac943c0d467b8a0f",
+          "bytes": 274
+        },
+        {
+          "path": "characters/tenka/writing.json",
+          "sha256": "8f6d84162ed8b001088e38e1206b47059e829dfdefc6f3ee16837417bafaf885",
+          "bytes": 12262
+        },
+        {
+          "path": "characters/tenka/knowledge.json",
+          "sha256": "0fa32ddc52840189630d341a26ad22d9d7c0a80dab2b1b91ff09e23e9120c795",
+          "bytes": 6937
+        },
+        {
+          "path": "characters/tenka/voice.source.json",
+          "sha256": "40bb1e014e081b08f443c20b8c9807c42a2089b6f9a9b1b123f6012799bdabcd",
+          "bytes": 1715
+        },
+        {
+          "path": "characters/tenka/visuals/1030150010.json",
+          "sha256": "0b0058115f55d6ced991ecac03c214a1c3837085e9473a2204c8875329adb009",
+          "bytes": 1506
+        },
+        {
+          "path": "characters/tenka/visuals/1030150010.preset.json",
+          "sha256": "6c7b22146dd9c6bbd774ff2b515b7a4fc3cbfcb5f77ad7da5ca0629845326042",
+          "bytes": 915
+        }
+      ]
+    },
+    "chiyuki": {
+      "name": "桑山千雪",
+      "admission": "source_normalized_and_native_smoke_tested",
+      "writing_context_ready": true,
+      "original_asset_version": "3.6.53",
+      "capabilities": "characters/chiyuki/visuals/1030160010.json",
+      "stage_template": "characters/chiyuki/visuals/1030160010.preset.json",
+      "tested_scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits.",
+      "native_checks": 11,
+      "builtin_diagnostics_compatible": true,
+      "diagnostic_limitation": null,
+      "export_diagnostics": "unchanged_legacy",
+      "voice_metadata": {
+        "reference_id": "7de8d70dc5e04759be11c01f69c8c863",
+        "state": "trained",
+        "visibility": "public",
+        "sample_source": "characters/chiyuki/voice.source.json"
+      },
+      "new_voice_performance_review": "pending; no new TTS generated",
+      "historical_completed_video": null,
+      "canon_fact_review": "Upstream citations preserved; not independently verified against every original story.",
+      "files": [
+        {
+          "path": "characters/chiyuki/profile.json",
+          "sha256": "5ec4a6c0267c6d15813a6682a00e65609f9a9d3cc9f53f50bce5a4ea883bb926",
+          "bytes": 5571
+        },
+        {
+          "path": "characters/chiyuki/speech.json",
+          "sha256": "1b15d05510c8ff89ab56e109b2e9c5b2c88b551993eee65062668407ffb1fcf5",
+          "bytes": 3856
+        },
+        {
+          "path": "characters/chiyuki/voice.json",
+          "sha256": "9b942afc7b07ef34ab2eff14eacaf166544304750664a771531912d42c0d43b5",
+          "bytes": 293
+        },
+        {
+          "path": "characters/chiyuki/writing.json",
+          "sha256": "9844f2feb922cf6eb7dbc782268024c3d10990c40ee8334b4c8f984331f151f9",
+          "bytes": 11899
+        },
+        {
+          "path": "characters/chiyuki/knowledge.json",
+          "sha256": "1a121cca16b731efaa4883cb049b80ac7c786fe9b5edf7ecf02e9dc55e1a1f55",
+          "bytes": 5505
+        },
+        {
+          "path": "characters/chiyuki/voice.source.json",
+          "sha256": "f799bccc6af54d1c5f8fcd88b51643326c9b8217daeaba52dca25db410f260b8",
+          "bytes": 1705
+        },
+        {
+          "path": "characters/chiyuki/visuals/1030160010.json",
+          "sha256": "9ed666ddc351fd5606a6c390565e6517187625f74aeacb88133c9b639717d811",
+          "bytes": 1339
+        },
+        {
+          "path": "characters/chiyuki/visuals/1030160010.preset.json",
+          "sha256": "bf14698ae90d746be2135a4bbbe000f3cb1d29eed124ea067369ac2fc31dff7d",
+          "bytes": 917
+        }
+      ]
+    },
+    "luca": {
+      "name": "斑鳩ルカ",
+      "admission": "source_normalized_and_native_smoke_tested",
+      "writing_context_ready": true,
+      "original_asset_version": "3.6.53",
+      "capabilities": "characters/luca/visuals/1030260010.json",
+      "stage_template": "characters/luca/visuals/1030260010.preset.json",
+      "tested_scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits.",
+      "native_checks": 10,
+      "builtin_diagnostics_compatible": true,
+      "diagnostic_limitation": null,
+      "export_diagnostics": "unchanged_legacy",
+      "voice_metadata": {
+        "reference_id": "79e3dd87aa7649dab07350896ce995ae",
+        "state": "trained",
+        "visibility": "public",
+        "sample_source": "characters/luca/voice.source.json"
+      },
+      "new_voice_performance_review": "pending; no new TTS generated",
+      "historical_completed_video": null,
+      "canon_fact_review": "Upstream citations preserved; not independently verified against every original story.",
+      "files": [
+        {
+          "path": "characters/luca/profile.json",
+          "sha256": "9d10cb2421c48edd1d89556c418c3f0988efa9609c1aa69eaabddf8d1ed45ea9",
+          "bytes": 5558
+        },
+        {
+          "path": "characters/luca/speech.json",
+          "sha256": "636cb5a1d1954b3cce04028a74a8d1de79623e0556df2ec88cd984106fd04a2e",
+          "bytes": 3315
+        },
+        {
+          "path": "characters/luca/voice.json",
+          "sha256": "62a4cbc77a9a95b1cf7981d3d3b70c0cf4d815bd19a4fb0f32d42c2f9a3035c2",
+          "bytes": 293
+        },
+        {
+          "path": "characters/luca/writing.json",
+          "sha256": "9737e4e4e915a32efd88e33367239c1c79bd8e13b95b9c44c677351b2f2ef5e3",
+          "bytes": 11703
+        },
+        {
+          "path": "characters/luca/knowledge.json",
+          "sha256": "a26d002bb0ac10e4ea8012062787642663556d0c3996e0ae64af8cf943c170d8",
+          "bytes": 6167
+        },
+        {
+          "path": "characters/luca/voice.source.json",
+          "sha256": "062b93290a31bdf5a764deb7fa52e792cd30d905cb5e2fc877c5a78eeaa70b42",
+          "bytes": 1734
+        },
+        {
+          "path": "characters/luca/visuals/1030260010.json",
+          "sha256": "3e180d353e6b9345de7fe06d5ba96c9cfd97926d1a6d0a1eaf848559f09ef074",
+          "bytes": 1516
+        },
+        {
+          "path": "characters/luca/visuals/1030260010.preset.json",
+          "sha256": "91f0b07fc422afa0d0e8ffba09974d088e5cafaf32d50dfa516f764f0e3499dc",
+          "bytes": 759
+        }
+      ]
+    },
+    "hana": {
+      "name": "鈴木羽那",
+      "admission": "source_normalized_and_native_smoke_tested",
+      "writing_context_ready": true,
+      "original_asset_version": "3.6.53",
+      "capabilities": "characters/hana/visuals/1030270010.json",
+      "stage_template": "characters/hana/visuals/1030270010.preset.json",
+      "tested_scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits.",
+      "native_checks": 10,
+      "builtin_diagnostics_compatible": false,
+      "diagnostic_limitation": "Existing optional diagnostics assumes hip/mouth names; use this rig-aware inspection. Production drawing does not call it.",
+      "export_diagnostics": "independent_read_only_rig_aware_adapter_tested",
+      "voice_metadata": {
+        "reference_id": "ccfce7160c664853813988cea175d1ab",
+        "state": "trained",
+        "visibility": "public",
+        "sample_source": "characters/hana/voice.source.json"
+      },
+      "new_voice_performance_review": "pending; no new TTS generated",
+      "historical_completed_video": null,
+      "canon_fact_review": "Upstream citations preserved; not independently verified against every original story.",
+      "files": [
+        {
+          "path": "characters/hana/profile.json",
+          "sha256": "f246ef957bfb938b898b1837bebe7db0c80e543985cf59e36546dc6fe6a53521",
+          "bytes": 6013
+        },
+        {
+          "path": "characters/hana/speech.json",
+          "sha256": "8db187d17dc37801783de2d6f4e25d56e1d37bc16f51ea60503e0f8360b93663",
+          "bytes": 3260
+        },
+        {
+          "path": "characters/hana/voice.json",
+          "sha256": "7e884a1fcbf9c5e1a045e623e2aedf712456f8d7573a6d2f4de9440116e4a2e5",
+          "bytes": 293
+        },
+        {
+          "path": "characters/hana/writing.json",
+          "sha256": "de7e51f179958e8eb74b12e18a844f176bab1bbc55a1e49d357d29969c4bffa3",
+          "bytes": 11998
+        },
+        {
+          "path": "characters/hana/knowledge.json",
+          "sha256": "d8cca76108fd5e9a590c5fae15de5a41e93c899f32cc046d1a85de52630b1e42",
+          "bytes": 5386
+        },
+        {
+          "path": "characters/hana/voice.source.json",
+          "sha256": "59b59b3be1fe5ece43cb0a5429920e29f522b8fa85a9bd46d07abe994bd4197f",
+          "bytes": 1677
+        },
+        {
+          "path": "characters/hana/visuals/1030270010.json",
+          "sha256": "3e6bf8e1d361841aadecbf1e548df4860e8e83121a102986f36f57fdf296ab77",
+          "bytes": 1371
+        },
+        {
+          "path": "characters/hana/visuals/1030270010.preset.json",
+          "sha256": "6eefa40be828341b7c368cdfa6759fca698bbf7f1e4d9d2695a561cb850ef121",
+          "bytes": 760
+        }
+      ]
+    },
+    "haruki": {
+      "name": "郁田はるき",
+      "admission": "source_normalized_and_native_smoke_tested",
+      "writing_context_ready": true,
+      "original_asset_version": "3.6.53",
+      "capabilities": "characters/haruki/visuals/1030280010.json",
+      "stage_template": "characters/haruki/visuals/1030280010.preset.json",
+      "tested_scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits.",
+      "native_checks": 10,
+      "builtin_diagnostics_compatible": false,
+      "diagnostic_limitation": "Existing optional diagnostics assumes hip/mouth names; use this rig-aware inspection. Production drawing does not call it.",
+      "export_diagnostics": "independent_read_only_rig_aware_adapter_tested",
+      "voice_metadata": {
+        "reference_id": "5dd68541a9a04f50b9332572e0d266ff",
+        "state": "trained",
+        "visibility": "public",
+        "sample_source": "characters/haruki/voice.source.json"
+      },
+      "new_voice_performance_review": "pending; no new TTS generated",
+      "historical_completed_video": null,
+      "canon_fact_review": "Upstream citations preserved; not independently verified against every original story.",
+      "files": [
+        {
+          "path": "characters/haruki/profile.json",
+          "sha256": "23a6d400f4dee7cdd15a2bfcd453a5646125412cd1393da4c6051a81517b07cb",
+          "bytes": 5648
+        },
+        {
+          "path": "characters/haruki/speech.json",
+          "sha256": "7457672a93904a71a80be66d105201e743a1bd960ba6421b5b5c50e44990a653",
+          "bytes": 3807
+        },
+        {
+          "path": "characters/haruki/voice.json",
+          "sha256": "7a60dbe85e2227820c13a224d55ffbeec69d8eb5c4456c4b974546172c5b2871",
+          "bytes": 293
+        },
+        {
+          "path": "characters/haruki/writing.json",
+          "sha256": "3689e4d2683ebea68acdf14b8478e870e88b5a718ad12de5b60dc3dd48088313",
+          "bytes": 12121
+        },
+        {
+          "path": "characters/haruki/knowledge.json",
+          "sha256": "39b2bfee5dc390bef90953e39955a331922a3b06fde72f8eacbd05413789d4d8",
+          "bytes": 5558
+        },
+        {
+          "path": "characters/haruki/voice.source.json",
+          "sha256": "8db78d3578bdc803861bf7b8ba8f399c3c66bc80db22074835901e4f01298b64",
+          "bytes": 1722
+        },
+        {
+          "path": "characters/haruki/visuals/1030280010.json",
+          "sha256": "0eb65a0aa5dfb700468989da9c3ea56f3381d98b669005887fa32240181cbaba",
+          "bytes": 1271
+        },
+        {
+          "path": "characters/haruki/visuals/1030280010.preset.json",
+          "sha256": "13312212c4f8af1700def259f8c61bbc93c7d7d926c0e2e864805b6ca3b9d29e",
+          "bytes": 765
+        }
+      ]
+    },
+    "hazuki": {
+      "name": "七草はづき",
+      "admission": "source_normalized_and_native_smoke_tested",
+      "writing_context_ready": true,
+      "original_asset_version": "3.6.53",
+      "capabilities": "characters/hazuki/visuals/2040910010.json",
+      "stage_template": "characters/hazuki/visuals/2040910010.preset.json",
+      "tested_scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits.",
+      "native_checks": 12,
+      "builtin_diagnostics_compatible": true,
+      "diagnostic_limitation": null,
+      "export_diagnostics": "unchanged_legacy",
+      "voice_metadata": {
+        "reference_id": "a061289170654e1a9dda177a28764651",
+        "state": "trained",
+        "visibility": "public",
+        "sample_source": "characters/hazuki/voice.source.json"
+      },
+      "new_voice_performance_review": "pending; no new TTS generated",
+      "historical_completed_video": null,
+      "canon_fact_review": "Upstream citations preserved; not independently verified against every original story.",
+      "files": [
+        {
+          "path": "characters/hazuki/profile.json",
+          "sha256": "dcf29c9b90104133998dfa3c34fad3ad874fb545ac4358e0fffa649ffbdb6905",
+          "bytes": 5578
+        },
+        {
+          "path": "characters/hazuki/speech.json",
+          "sha256": "e57705854e720f97f5e95df405b27e89ca7064680ea7aa9b607ff0342ac08244",
+          "bytes": 3022
+        },
+        {
+          "path": "characters/hazuki/voice.json",
+          "sha256": "1a0123feeeb9721d064b0db6816ce52e01506554b96750ac111a3a19f7032c83",
+          "bytes": 293
+        },
+        {
+          "path": "characters/hazuki/writing.json",
+          "sha256": "4c34787066223ccaf0c03237807d9b278a0df4a4245fa6ec41a61380409860bb",
+          "bytes": 11302
+        },
+        {
+          "path": "characters/hazuki/knowledge.json",
+          "sha256": "b7e749e51d8d16d207a784c1db2001592d45262240ea9b8723a5f34eed607805",
+          "bytes": 3956
+        },
+        {
+          "path": "characters/hazuki/voice.source.json",
+          "sha256": "a259c1aa048324826dbf396b8c431b4d0d61b06d8d8120b197ac355a1a3f6790",
+          "bytes": 1784
+        },
+        {
+          "path": "characters/hazuki/visuals/2040910010.json",
+          "sha256": "7262c1a5bac94fd7cdd7a6c463b83d96956011ad3fbe54cc98a8c13201cf5b21",
+          "bytes": 1699
+        },
+        {
+          "path": "characters/hazuki/visuals/2040910010.preset.json",
+          "sha256": "735aeedae10e3d2e0b00715ce7dfe1d7b03a80ef05e1d182327687a979fc4cd0",
+          "bytes": 941
+        }
+      ]
+    }
+  },
+  "source_commit": "50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16",
+  "native_qa": {
+    "path": "characters/onboarding/native-qa.json",
+    "sha256": "9d28f349ec5a116c9917cbc80e71d8ae40af8967a65b3f22332aa8ab0aa6a11d",
+    "bytes": 128716
+  },
+  "export_qa": {
+    "path": "characters/onboarding/export-qa.json",
+    "sha256": "ba60b47178e0b62c4944067f62a7b2694a0c1dadbb77dc21d65a3865afe5bce7",
+    "bytes": 2324
+  },
+  "diagnostic_adapter": {
+    "path": "pipeline/renderer/inspect-native.mjs",
+    "sha256": "a33df13872e31e8a5b4206d7910013070ee28a94ab856d3c1e5ab208c9439d71",
+    "bytes": 1621
+  },
+  "limits": [
+    "All 29 have working writing data and tested original native action subsets.",
+    "Registration does not certify new dialogue, voice performance, all animations or other outfits.",
+    "Six rigs need the separately tested read-only export inspector. Direct calls to the old per-actor diagnostic method remain unsupported for those layouts.",
+    "Stage coordinates are a template, not approved scene composition."
+  ],
+  "preserved_baseline_files": 75,
+  "tts_calls": 0
+}

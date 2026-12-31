@@ -1,0 +1,165 @@
+{
+  "schema": "scvideo.character-knowledge-index.v1",
+  "id": "nichika",
+  "facts": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/nichika.md",
+    "sha256": "87479ca543f0af55a4d2c2250fc11ccae7c6ec55995211909c9f16eca45edead",
+    "bytes": 21949,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/nichika.md",
+    "upstream_path": "characters/facts/nichika.md",
+    "git_blob_sha1": "34b3b56fb9fff2f95f828bf59cd5fe206544702f",
+    "kind": "upstream_reference"
+  },
+  "citations": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/nichika.sources.md",
+    "sha256": "4f0a5ea50e8126c44f7c9a9543833975e16b29da7d698e8a7e1a3a5831a0490c",
+    "bytes": 42531,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/nichika.sources.md",
+    "upstream_path": "characters/facts/nichika.sources.md",
+    "git_blob_sha1": "6b0700539a93ed4709d51e0744a28bcb94893dca",
+    "kind": "upstream_reference"
+  },
+  "topics": [
+    {
+      "heading": "基本信息",
+      "line": 2,
+      "sha256": "226a704fd73de4658d99f8807249d28d633df392e5a56aba7da6b86c7fe50acc"
+    },
+    {
+      "heading": "兴趣与特技",
+      "line": 4,
+      "sha256": "23754bfe9cf934dc001a63b09125e897024012fd83288209a3e2736d7537caa4"
+    },
+    {
+      "heading": "自称与说话方式",
+      "line": 6,
+      "sha256": "2bd95f04d521662c4fa99840ef6893209e191e61bafa864001c93be929edf954"
+    },
+    {
+      "heading": "唱片店的打工",
+      "line": 8,
+      "sha256": "8238ca9b50c60e1aea055f60b7abdce9857e8d86f0a35fb5d1bb564c09b4602a"
+    },
+    {
+      "heading": "学校",
+      "line": 10,
+      "sha256": "9e92f58bffd15ca35749c3296864cb136d4a003e58615d5ec16dd2b83f0e422c"
+    },
+    {
+      "heading": "家庭",
+      "line": 12,
+      "sha256": "441502736a9bc552c8ec4214c10adc3c04072d3f9c022933ee0f4c0cba6da898"
+    },
+    {
+      "heading": "成为偶像的经过",
+      "line": 14,
+      "sha256": "8c7af37006a3e614011e96e8eaa576a6e2abf1cde3067c49918f9f86622255df"
+    },
+    {
+      "heading": "和姐姐的约定",
+      "line": 16,
+      "sha256": "05e1aae5521e2f79fce59dd27765c09255a7a00e091bc21a3cb3bc4026bb38a5"
+    },
+    {
+      "heading": "八雲なみ",
+      "line": 18,
+      "sha256": "f325f08cbfb1128b97c44555967f0eb90d73a69615411fa33a51ed1fce60ba61"
+    },
+    {
+      "heading": "SHHis",
+      "line": 22,
+      "sha256": "51dde680fd22bc6aba62ea45c3264d8a080bcb3f4687a8425a6ecdbeb8def47b"
+    },
+    {
+      "heading": "「ちょっと上手くない方」",
+      "line": 24,
+      "sha256": "00eff2bd9c8c8017b48fcdb3965526916ddffb34e2231097669848892dedf2c0"
+    },
+    {
+      "heading": "感謝祭とコンテンポラリー",
+      "line": 26,
+      "sha256": "e96a783890149d8a52630060407b88e9093e399939adfb9ff7ca06e247705396"
+    },
+    {
+      "heading": "トリビュートギグ",
+      "line": 28,
+      "sha256": "8c83cf5846192af9641e79ab2fef45301f7b3ba14139cb4fdc7253c093883f79"
+    },
+    {
+      "heading": "ふたり芝居",
+      "line": 30,
+      "sha256": "67e5106835af65d6d1f86dd7445a234056f180c0ac01d8ad4a024015fe7b4016"
+    },
+    {
+      "heading": "制作人",
+      "line": 34,
+      "sha256": "d0dd71ff0356a673ef03315aacc3767245d3342749097c5159ea573590d4791d"
+    },
+    {
+      "heading": "七草はづき",
+      "line": 36,
+      "sha256": "d54a1b5f667b8fbdacfd6402220e86403318952a7fcf1c64c08f6c303d8a3fc3"
+    },
+    {
+      "heading": "緋田美琴",
+      "line": 38,
+      "sha256": "041c58195fc6641c92bdbe5ac50506879d8ed64569fcc2e403cf322d54143caa"
+    },
+    {
+      "heading": "斑鳩ルカ",
+      "line": 40,
+      "sha256": "d22647bc75bcde74abf930e1d2f5b56ae777e2d3fb8761455f63c981fc274a5c"
+    },
+    {
+      "heading": "父母",
+      "line": 42,
+      "sha256": "7dbc75c4052207c92dd61843e34490a245e0ede2eb3640c04063061751e48bcc"
+    },
+    {
+      "heading": "唱片店的前辈与综艺共演者",
+      "line": 44,
+      "sha256": "e045f5610208b5a4a8a466a00a7baee44a360f285dee9c0af100cece1843b85e"
+    },
+    {
+      "heading": "其他偶像",
+      "line": 46,
+      "sha256": "6c62a3c9834feca0a5fa7d518052e47aa3c657b0c2842d5e3261fadbd4490c96"
+    },
+    {
+      "heading": "W.I.N.G.",
+      "line": 50,
+      "sha256": "219296d97f74a019e2cfd75f146b2ea48c28d774c81b6b7e3302e4279dd03132"
+    },
+    {
+      "heading": "G.R.A.D. と裸足",
+      "line": 52,
+      "sha256": "104eaf7ff58b8de2afaa43fc3de25f338fe05a7e6570b4f928f4a088e98866a0"
+    },
+    {
+      "heading": "Landing Point とワンマン",
+      "line": 54,
+      "sha256": "ee7b93ab92147cf165a1eb38074ce51604307e56f786cec1dbc1787a1fdc6450"
+    },
+    {
+      "heading": "道の駅とシライトソウ",
+      "line": 56,
+      "sha256": "4d227876c1f144fd279c62e416219838c1f23cff3c7d6f74e74f1945636c26f4"
+    },
+    {
+      "heading": "节约与家务",
+      "line": 60,
+      "sha256": "b52dd8685c15d94facf42f07556915ef2b1a7b48b967c0210f48a0656ee3ab08"
+    },
+    {
+      "heading": "偶像宅",
+      "line": 62,
+      "sha256": "ea911f921c3cc084dfee72be4ed9256d8e39ddf9a87849c8f73a53ec53a6b356"
+    },
+    {
+      "heading": "苦手なもの",
+      "line": 64,
+      "sha256": "a60a0bbacc902a3e493c480b82a12d791b5c9d473491aeb4d4edad32402be011"
+    }
+  ],
+  "canon_review": "Upstream citations retained; independent official-story verification not claimed."
+}

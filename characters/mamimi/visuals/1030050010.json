@@ -1,0 +1,70 @@
+{
+  "schema": "scvideo.character-capabilities.v1",
+  "id": "mamimi",
+  "outfit_id": "1030050010",
+  "spine_version": "3.6.53",
+  "files": [
+    {
+      "name": "data.json",
+      "sha256": "e5962e36980a4934b135c7d13d440f59967e0c4550a89ac5b207e7152220aa43"
+    },
+    {
+      "name": "data.atlas",
+      "sha256": "a4dca8ed56ee6f99c5dbe96ca6454d563e2bda9d66cb0344b47fff639bc0aece"
+    },
+    {
+      "name": "data.png",
+      "sha256": "8055ffd91a595e41de017eabc3b81d8fb31da416558a4c300a48af3564eb53d0"
+    }
+  ],
+  "animations": [
+    "anger1",
+    "anger2",
+    "arm_down",
+    "arm_down2",
+    "arm_down_L",
+    "arm_down_R",
+    "arm_down_R2",
+    "blank",
+    "face_anger",
+    "face_close",
+    "face_close2",
+    "face_cry",
+    "face_sad",
+    "face_serious",
+    "face_shy",
+    "face_smile",
+    "face_surp",
+    "face_wait",
+    "face_wait2",
+    "face_wait3",
+    "lip_a",
+    "lip_anger",
+    "lip_sad",
+    "lip_sad_s",
+    "lip_smile",
+    "lip_smile_s",
+    "lip_wait",
+    "lip_wait_s",
+    "no",
+    "play",
+    "sad1",
+    "sad2",
+    "shy1",
+    "shy2",
+    "skill1",
+    "sleep",
+    "smile1",
+    "smile2",
+    "surp1",
+    "surp2",
+    "think",
+    "touch",
+    "wait",
+    "wait1",
+    "wait2",
+    "wait3",
+    "wait4",
+    "yes"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "scvideo.voices.v1",
+  "provider": "fish_audio",
+  "model": "drama-3",
+  "temperature": 0.7,
+  "top_p": 0.7,
+  "cache_revision": 1,
+  "paid_usage": {
+    "enabled": false,
+    "authorization": "This revision reuses 19 selected WAVs; no new TTS requested",
+    "max_usd": 0,
+    "conservative_usd_per_million_bytes": 50
+  },
+  "actors": {
+    "amana": {
+      "reference_id": "d5a68fc022604b23b94e2a0b9f823b59",
+      "status": "public_trained_verified",
+      "source": "eidolon-sc characters.toml"
+    },
+    "tenka": {
+      "reference_id": "7f50c8ef897c402fa7967a11aa94261e",
+      "status": "public_trained_verified",
+      "source": "eidolon-sc characters.toml"
+    }
+  },
+  "line_cues": {
+    "A01": "[明るく自然に、親しい姉に撮影開始を伝える。軽快だが急がない]",
+    "T01": "[小さな柔らかい声。原稿の出どころを知っていて少し心配だが、笑わずに返事をする]",
+    "A02": "[姉が笑った理由がわからず、素直に不思議そうに尋ねる。穏やかな姉妹の会話]",
+    "T02": "[妹に知られたくなくて、目をそらしながら小声でごまかす。笑いをこらえている]",
+    "A03": "[姉に甘えながら、好奇心いっぱいにもう一度ねだる。責めずに親しげに]",
+    "T03": "[気まずくて話題を変える。柔らかく、言葉ははっきり。「プリン」を最後のンまで自然に発音する。妹におやつを勧める]",
+    "A04": "[優しく楽しそうに、それでも答えを聞きたくてねだる]",
+    "T04": "[少し照れて、いたずらっぽく小声で。短い返事の後に笑みがにじむ]",
+    "A05": "[親しい姉に軽くすねて、短くかわいらしく抗議する。怒鳴らない]"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "request": {
+    "id": "G_identity_retained",
+    "speaker": "tenka",
+    "provider": "fish_audio",
+    "model": "drama-3",
+    "reference_id": "7f50c8ef897c402fa7967a11aa94261e",
+    "text": "[Keep the reference voice small, close and shy, as in everyday conversation. Read an unfamiliar formal script with soft sentence endings. Only a tiny hesitant inhale at the start; do not project a narrator voice.]動物系においては、快感をもたらし、[A smile almost escapes; gently hold it back, keeping the same voice.]優先して行動するようプログラムされております。[one small breathy chuckle]",
+    "voice_status": "continuous_performance_unreviewed",
+    "source_lines": [
+      "R03",
+      "R04"
+    ],
+    "candidate": 1,
+    "temperature": 0.7,
+    "top_p": 0.7,
+    "cache_revision": 1,
+    "key": "d4518d4d28847307c9da",
+    "path": "audio/takes/G_identity_retained_d4518d4d28847307c9da.wav"
+  },
+  "model_header": "drama-3",
+  "reserved_usd": 0.0215,
+  "elapsed_seconds": 2.0336076999956276,
+  "duration_seconds": 9.6130625,
+  "peak_energy": 0.3098487854003906,
+  "review_status": "human_approved",
+  "warning": "Voice ID verified public/trained; this newly generated line still requires listening review.",
+  "approval_source": "User selected sample B and requested the video revision on 2026-10-31"
+}

@@ -1,0 +1,180 @@
+{
+  "schema": "scvideo.character-knowledge-index.v1",
+  "id": "kaho",
+  "facts": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/kaho.md",
+    "sha256": "d66569dd4660b813b0b1d4a5353d19e0554f33e03f83cd8d802cb2739e9b4108",
+    "bytes": 31949,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/kaho.md",
+    "upstream_path": "characters/facts/kaho.md",
+    "git_blob_sha1": "5e99c767fbb6c562b4a6049093d1c7e8bdcda05d",
+    "kind": "upstream_reference"
+  },
+  "citations": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/kaho.sources.md",
+    "sha256": "db8e99c6a5067e37df25c84381a1714074557a42fcb36e06a70b995d01cf70ef",
+    "bytes": 48719,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/kaho.sources.md",
+    "upstream_path": "characters/facts/kaho.sources.md",
+    "git_blob_sha1": "aaffa435cce21c9f925cfe1155b6d066f43c9412",
+    "kind": "upstream_reference"
+  },
+  "topics": [
+    {
+      "heading": "基本信息",
+      "line": 2,
+      "sha256": "a44c73bb78cdd57dd03e71234329d6a6a96e7f39a4e4be9bd82cbfd304e900f6"
+    },
+    {
+      "heading": "兴趣与特技",
+      "line": 4,
+      "sha256": "45a778fa99cc23e55539e959cf716fd630f26f5d4b66d1ba667c10a48de1429d"
+    },
+    {
+      "heading": "自称与说话方式",
+      "line": 6,
+      "sha256": "7d5515e4a5aac1fb200951925aac812c65f0e99a6b2d697d95f06f15b3cfcc0f"
+    },
+    {
+      "heading": "学校",
+      "line": 8,
+      "sha256": "f957c0ea3cedaa2de199c3d0a2436144238e3002671ba626b6bd7eb437358beb"
+    },
+    {
+      "heading": "家与家人",
+      "line": 10,
+      "sha256": "584cf0c78e42893bd15ceacf01fc3c8f096501babb55d0f404ce0c1299ca2e76"
+    },
+    {
+      "heading": "外表与「大人」",
+      "line": 12,
+      "sha256": "2d468f04d3e03a25101916fa92a8a4f85c8e3b7285cadaa4e1c448977b902216"
+    },
+    {
+      "heading": "放課後クライマックスガールズ",
+      "line": 16,
+      "sha256": "c02626e01b11262f2aad8f1341f9b87438287595edc391d81b60127e1189c19c"
+    },
+    {
+      "heading": "合宿（活动003）",
+      "line": 18,
+      "sha256": "c8d813f909aed095cc245c05644cb4407ff397d8c975ce504c6959a79c28332a"
+    },
+    {
+      "heading": "海の家（活动005）",
+      "line": 20,
+      "sha256": "5aeae6a6841a65c2a6f465d58746d1a07644c47c6d5b40bed639c04f07859969"
+    },
+    {
+      "heading": "ピクニックと五紋章（活动011・【無敵の証！五纹章！】）",
+      "line": 22,
+      "sha256": "10f123481083c446bd8f42dc65dab53727a8b50db8d8a3600c487c54e57e2900"
+    },
+    {
+      "heading": "「ちょこ先輩」（活动062）",
+      "line": 24,
+      "sha256": "f75065c17f0f75f581652858aa6b80bccdbd28b6afcf67c31cd2f066df07d6e3"
+    },
+    {
+      "heading": "节目与活动",
+      "line": 26,
+      "sha256": "09b7606eb09a8b47fe84077e6be80629dd33c80390f9969802de75d95ffe8b79"
+    },
+    {
+      "heading": "制作人",
+      "line": 36,
+      "sha256": "91527e9e2797e793b4d15edf94fc8fe26549e1a6cb87898d6d21dd8321ffa79c"
+    },
+    {
+      "heading": "園田智代子",
+      "line": 38,
+      "sha256": "854ae47dc937ba82e896eb75fe50be92d53e11c27c9c7964c1d904c6360dc0e3"
+    },
+    {
+      "heading": "西城樹里",
+      "line": 40,
+      "sha256": "65d51db2118287750d718c1377e5850e640178c452064f1c761b47230827acb6"
+    },
+    {
+      "heading": "杜野凛世",
+      "line": 42,
+      "sha256": "90a78275f82b8e3b97fa0a58c27543e073e4c220d6a45873a77e977c3f6760fd"
+    },
+    {
+      "heading": "有栖川夏葉",
+      "line": 44,
+      "sha256": "24423c64508610942d23f25f63396986e1060d109ee2edfe350e0a99de446932"
+    },
+    {
+      "heading": "其他偶像",
+      "line": 46,
+      "sha256": "9917953c2aa3502cdd65466a7d801ccea3d919fff01512da665dfc49991cff14"
+    },
+    {
+      "heading": "七草はづき、社长",
+      "line": 48,
+      "sha256": "822717c743ba0c87e3bb00bd2d50ea2df4b4e090e02c925fb449c92851cc5ab7"
+    },
+    {
+      "heading": "家人",
+      "line": 50,
+      "sha256": "3ff8505c673ab5af99d888dfcb34a50232a8fcbd8ee588651eeadba2e5a03c5e"
+    },
+    {
+      "heading": "学校的朋友",
+      "line": 56,
+      "sha256": "86ec1011e59ccdaba4e28e09f38bb100d26032e6facbe6430f935512ade8dff9"
+    },
+    {
+      "heading": "W.I.N.G.",
+      "line": 60,
+      "sha256": "250c6bf71bb9988a8d06bdd6fafba9d25f187df5dc1ad1703fdb847785de1c31"
+    },
+    {
+      "heading": "S.T.E.P.",
+      "line": 62,
+      "sha256": "83a234b1cfa2ed8e0e6cb4c9f47a859bcd695e04080b4aaed7e4f111747fa77a"
+    },
+    {
+      "heading": "感謝祭",
+      "line": 64,
+      "sha256": "893a7cd281ee0457c548a9ad85f35e3d2cc50827a1e3c0273e870fd0d3f38e13"
+    },
+    {
+      "heading": "G.R.A.D.",
+      "line": 66,
+      "sha256": "0fd527d5facd3c5018518f285d3dea1620bb88852fec53621b8a7f76da69a5cb"
+    },
+    {
+      "heading": "Landing Point",
+      "line": 68,
+      "sha256": "10e7d8fa94c64cba7261038af3fba9032bcecca5074deab9d38be4b6078781f1"
+    },
+    {
+      "heading": "其他工作",
+      "line": 70,
+      "sha256": "d4d5fea0ac4b7e2977ec84302559b1a57b290cda06e130fdf111a384ed14e943"
+    },
+    {
+      "heading": "喜欢的东西",
+      "line": 78,
+      "sha256": "d312b593dedcbc3d08718309e8b4ce3aa8c65714d66aeb67722aed0249caa3f4"
+    },
+    {
+      "heading": "吃的东西",
+      "line": 80,
+      "sha256": "8c6b5d290e0e5543a2d151ff072b9345947766232b593f1f8e7d70e06cb06362"
+    },
+    {
+      "heading": "不擅长的东西",
+      "line": 82,
+      "sha256": "a7ea19ffb66be25b67ccb237e3d0f6f64cdcd1d1b80265451c76cd8337e724d4"
+    },
+    {
+      "heading": "生日",
+      "line": 84,
+      "sha256": "304eb5e6af9ce17db7d25c1c80f2d20361ba1a3e9dbaa514568216dcba479988"
+    }
+  ],
+  "canon_review": "Upstream citations retained; independent official-story verification not claimed."
+}

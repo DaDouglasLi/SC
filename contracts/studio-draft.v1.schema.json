@@ -1,0 +1,35 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"Creative intermediate; converted before native execution",
+  "type":"object","additionalProperties":false,"required":["base_version","document"],
+  "properties":{
+    "base_version":{"type":"integer","minimum":1},
+    "document":{"type":"object","additionalProperties":false,"required":["lines"],"properties":{
+      "state_after":{"type":"string","maxLength":6000},
+      "lines":{"type":"array","minItems":1,"maxItems":200,"items":{
+        "type":"object","additionalProperties":false,"required":["id","speaker","text_ja","text_zh"],"properties":{
+          "id":{"type":"string","pattern":"^[A-Za-z0-9_-]{1,60}$"},
+          "speaker":{"type":"string"},
+          "status":{"const":"draft"},
+          "kind":{"enum":["dialogue","verbatim_reading"]},
+          "text_ja":{"type":"string","minLength":1,"maxLength":3000},
+          "text_zh":{"type":"string","minLength":1,"maxLength":3000},
+          "cue":{"type":"string","maxLength":240},
+          "pre_ms":{"type":"number","minimum":0,"maximum":3000},
+          "post_ms":{"type":"number","minimum":0,"maximum":3000},
+          "direction":{"type":"object","additionalProperties":false,"properties":{
+            "addressed_to":{"type":"string"},"audience":{"type":"array","items":{"type":"string"}},
+            "intent":{"type":"string","maxLength":1000},"importance":{"enum":["A","B","C"]}
+          }}
+        }
+      }},
+      "groups":{"type":"array","minItems":1,"maxItems":200,"items":{
+        "type":"object","additionalProperties":false,"required":["id","line_ids"],"properties":{
+          "id":{"type":"string","pattern":"^[A-Za-z0-9_-]{1,60}$"},
+          "line_ids":{"type":"array","minItems":1,"uniqueItems":true,"items":{"type":"string"}},
+          "text":{"type":"string","maxLength":50000}
+        }
+      }}
+    }}
+  }
+}

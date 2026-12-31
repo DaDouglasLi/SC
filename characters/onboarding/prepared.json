@@ -1,0 +1,1554 @@
+{
+  "schema": "scvideo.roster-preparation.v1",
+  "source_commit": "50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16",
+  "created_at": "2026-11-02T03:54:41.470241+00:00",
+  "characters": {
+    "mano": {
+      "id": "mano",
+      "display_name": "櫻木真乃",
+      "profile": "characters/mano/profile.json",
+      "speech": "characters/mano/speech.json",
+      "writing": "characters/mano/writing.json",
+      "knowledge": "characters/mano/knowledge.json",
+      "voice": "characters/mano/voice.json",
+      "upstream_outfit": "stand/1030010010",
+      "source_profile_sha256": "0a2509e59b8f273a8533a48bc45155662f1c0b079435c79d3e1bca4440479073",
+      "writing_status": "source_normalized",
+      "public_voice_metadata": "captured",
+      "new_tts_audition": "not_generated_or_approved",
+      "visual_status": "original_files_inspected_pending_browser_test",
+      "writing_path": "characters/mano/writing.json",
+      "capabilities": "characters/mano/visuals/1030010010.json",
+      "asset_dir": "characters/mano/visuals/1030010010",
+      "spine_version": "3.6.53",
+      "animation_count": 62,
+      "mouth_pairs": [
+        [
+          "lip_anger",
+          "lip_anger_s"
+        ],
+        [
+          "lip_sad",
+          "lip_sad_s"
+        ],
+        [
+          "lip_smile",
+          "lip_smile_s"
+        ],
+        [
+          "lip_trouble",
+          "lip_trouble_s"
+        ]
+      ],
+      "common_body_actions": [
+        "wait",
+        "wait1",
+        "hello",
+        "smile1",
+        "shy1",
+        "yes",
+        "no"
+      ],
+      "texture_size": [
+        1024,
+        1024
+      ],
+      "texture_codec": "png"
+    },
+    "hiori": {
+      "id": "hiori",
+      "display_name": "風野灯織",
+      "profile": "characters/hiori/profile.json",
+      "speech": "characters/hiori/speech.json",
+      "writing": "characters/hiori/writing.json",
+      "knowledge": "characters/hiori/knowledge.json",
+      "voice": "characters/hiori/voice.json",
+      "upstream_outfit": "stand/1030020010",
+      "source_profile_sha256": "d1b39f591eee0996bfeb0fed5788b4e435eea733c54f7d3671aaa0f78e449279",
+      "writing_status": "source_normalized",
+      "public_voice_metadata": "captured",
+      "new_tts_audition": "not_generated_or_approved",
+      "visual_status": "original_files_inspected_pending_browser_test",
+      "writing_path": "characters/hiori/writing.json",
+      "capabilities": "characters/hiori/visuals/1030020010.json",
+      "asset_dir": "characters/hiori/visuals/1030020010",
+      "spine_version": "3.6.53",
+      "animation_count": 60,
+      "mouth_pairs": [
+        [
+          "lip_angry",
+          "lip_angry_s"
+        ],
+        [
+          "lip_sad",
+          "lip_sad_s"
+        ],
+        [
+          "lip_shy",
+          "lip_shy_s"
+        ],
+        [
+          "lip_smile",
+          "lip_smile_s"
+        ],
+        [
+          "lip_wait",
+          "lip_wait_s"
+        ]
+      ],
+      "common_body_actions": [
+        "wait",
+        "wait1",
+        "hello",
+        "smile1",
+        "shy1",
+        "yes",
+        "no"
+      ],
+      "texture_size": [
+        1024,
+        1024
+      ],
+      "texture_codec": "webp"
+    },
+    "meguru": {
+      "id": "meguru",
+      "display_name": "八宮めぐる",
+      "profile": "characters/meguru/profile.json",
+      "speech": "characters/meguru/speech.json",
+      "writing": "characters/meguru/writing.json",
+      "knowledge": "characters/meguru/knowledge.json",
+      "voice": "characters/meguru/voice.json",
+      "upstream_outfit": "stand/1030030010",
+      "source_profile_sha256": "c4a18ad40355d4fb898504d8f1777341235605cd41f8d53dc10d66c3cf78c6e2",
+      "writing_status": "source_normalized",
+      "public_voice_metadata": "captured",
+      "new_tts_audition": "not_generated_or_approved",
+      "visual_status": "original_files_inspected_pending_browser_test",
+      "writing_path": "characters/meguru/writing.json",
+      "capabilities": "characters/meguru/visuals/1030030010.json",
+      "asset_dir": "characters/meguru/visuals/1030030010",
+      "spine_version": "3.6.53",
+      "animation_count": 58,
+      "mouth_pairs": [
+        [
+          "lip_anger",
+          "lip_anger_s"
+        ],
+        [
+          "lip_sad",
+          "lip_sad_s"
+        ],
+        [
+          "lip_shy",
+          "lip_shy_s"
+        ],
+        [
+          "lip_shy2",
+          "lip_shy2_s"
+        ],
+        [
+          "lip_smile",
+          "lip_smile_s"
+        ],
+        [
+          "lip_surp",
+          "lip_surp_s"
+        ],
+        [
+          "lip_wait",
+          "lip_wait_s"
+        ]
+      ],
+      "common_body_actions": [
+        "wait",
+        "wait1",
+        "hello",
+        "smile1",
+        "shy1",
+        "yes",
+        "no"
+      ],
+      "texture_size": [
+        1024,
+        1024
+      ],
+      "texture_codec": "webp"
+    },
+    "kogane": {
+      "id": "kogane",
+      "display_name": "月岡恋鐘",
+      "profile": "characters/kogane/profile.json",
+      "speech": "characters/kogane/speech.json",
+      "writing": "characters/kogane/writing.json",
+      "knowledge": "characters/kogane/knowledge.json",
+      "voice": "characters/kogane/voice.json",
+      "upstream_outfit": "stand/1030040010",
+      "source_profile_sha256": "b1f8d3ae56161ac95d3034ad32b538beba13e8cdf08eb907a8511f9ae8194c5b",
+      "writing_status": "source_normalized",
+      "public_voice_metadata": "captured",
+      "new_tts_audition": "not_generated_or_approved",
+      "visual_status": "original_files_inspected_pending_browser_test",
+      "writing_path": "characters/kogane/writing.json",
+      "capabilities": "characters/kogane/visuals/1030040010.json",
+      "asset_dir": "characters/kogane/visuals/1030040010",
+      "spine_version": "3.6.53",
+      "animation_count": 54,
+      "mouth_pairs": [
+        [
+          "lip_sad",
+          "lip_sad_s"
+        ],
+        [
+          "lip_smile",
+          "lip_smile_s"
+        ],
+        [
+          "lip_surp",
+          "lip_surp_s"
+        ],
+        [
+          "lip_wait",
+          "lip_wait_s"
+        ]
+      ],
+      "common_body_actions": [
+        "wait",
+        "wait1",
+        "smile1",
+        "shy1",
+        "yes",
+        "no"
+      ],
+      "texture_size": [
+        1024,
+        1024
+      ],
+      "texture_codec": "webp"
+    },
+    "mamimi": {
+      "id": "mamimi",
+      "display_name": "田中摩美々",
+      "profile": "characters/mamimi/profile.json",
+      "speech": "characters/mamimi/speech.json",
+      "writing": "characters/mamimi/writing.json",
+      "knowledge": "characters/mamimi/knowledge.json",
+      "voice": "characters/mamimi/voice.json",
+      "upstream_outfit": "stand/1030050010",
+      "source_profile_sha256": "68cef549941d85894214fd4d482b75df743d2d04f7944504088085b58b068220",
+      "writing_status": "source_normalized",
+      "public_voice_metadata": "captured",
+      "new_tts_audition": "not_generated_or_approved",
+      "visual_status": "original_files_inspected_pending_browser_test",
+      "writing_path": "characters/mamimi/writing.json",
+      "capabilities": "characters/mamimi/visuals/1030050010.json",
+      "asset_dir": "characters/mamimi/visuals/1030050010",
+      "spine_version": "3.6.53",
+      "animation_count": 48,
+      "mouth_pairs": [
+        [
+          "lip_sad",
+          "lip_sad_s"
+        ],
+        [
+          "lip_smile",
+          "lip_smile_s"
+        ],
+        [
+          "lip_wait",
+          "lip_wait_s"
+        ]
+      ],
+      "common_body_actions": [
+        "wait",
+        "wait1",
+        "smile1",
+        "shy1",
+        "yes",
+        "no"
+      ],
+      "texture_size": [
+        1024,
+        1024
+      ],
+      "texture_codec": "webp"
+    },
+    "sakuya": {
+      "id": "sakuya",
+      "display_name": "白瀬咲耶",
+      "profile": "characters/sakuya/profile.json",
+      "speech": "characters/sakuya/speech.json",
+      "writing": "characters/sakuya/writing.json",
+      "knowledge": "characters/sakuya/knowledge.json",
+      "voice": "characters/sakuya/voice.json",
+      "upstream_outfit": "stand/1030060010",
+      "source_profile_sha256": "1a35a2e52a10faf1ea97014752df13ecbdb7d8957fa1eacec3df65b51e283070",
+      "writing_status": "source_normalized",
+      "public_voice_metadata": "captured",
+      "new_tts_audition": "not_generated_or_approved",
+      "visual_status": "original_files_inspected_pending_browser_test",
+      "writing_path": "characters/sakuya/writing.json",
+      "capabilities": "characters/sakuya/visuals/1030060010.json",
+      "asset_dir": "characters/sakuya/visuals/1030060010",
+      "spine_version": "3.6.53",
+      "animation_count": 53,
+      "mouth_pairs": [
+        [
+          "lip_anger",
+          "lip_anger_s"
+        ],
+        [
+          "lip_wait",
+          "lip_wait_s"
+        ]
+      ],
+      "common_body_actions": [
+        "wait",
+        "wait1",
+        "hello",
+        "smile1",
+        "shy1",
+        "yes",
+        "no"
+      ],
+      "texture_size": [
+        1024,
+        1024
+      ],
+      "texture_codec": "webp"
+    },
+    "yuika": {
+      "id": "yuika",
+      "display_name": "三峰結華",
+      "profile": "characters/yuika/profile.json",
+      "speech": "characters/yuika/speech.json",
+      "writing": "characters/yuika/writing.json",
+      "knowledge": "characters/yuika/knowledge.json",
+      "voice": "characters/yuika/voice.json",
+      "upstream_outfit": "stand/1030070010",
+      "source_profile_sha256": "66042ad33fa11c11acd8d64f82eecafc52d1ababd6c68889d59e93d24ddfd9ff",
+      "writing_status": "source_normalized",
+      "public_voice_metadata": "captured",
+      "new_tts_audition": "not_generated_or_approved",
+      "visual_status": "original_files_inspected_pending_browser_test",
+      "writing_path": "characters/yuika/writing.json",
+      "capabilities": "characters/yuika/visuals/1030070010.json",
+      "asset_dir": "characters/yuika/visuals/1030070010",
+      "spine_version": "3.6.53",
+      "animation_count": 68,
+      "mouth_pairs": [
+        [
+          "lip_anger",
+          "lip_anger_s"
+        ],
+        [
+          "lip_anger_strong",
+          "lip_anger_strong_s"
+        ],
+        [
+          "lip_awkward",
+          "lip_awkward_s"
+        ],
+        [
+          "lip_bad",
+          "lip_bad_s"
+        ],
+        [
+          "lip_jito",
+          "lip_jito_s"
+        ],
+        [
+          "lip_shy",
+          "lip_shy_s"
+        ],
+        [
+          "lip_smile",
+          "lip_smile_s"
+        ]
+      ],
+      "common_body_actions": [
+        "wait",
+        "wait1",
+        "smile1",
+        "shy1",
+        "yes",
+        "no"
+      ],
+      "texture_size": [
+        1024,
+        1024
+      ],
+      "texture_codec": "webp"
+    },
+    "kiriko": {
+      "id": "kiriko",
+      "display_name": "幽谷霧子",
+      "profile": "characters/kiriko/profile.json",
+      "speech": "characters/kiriko/speech.json",
+      "writing": "characters/kiriko/writing.json",
+      "knowledge": "characters/kiriko/knowledge.json",
+      "voice": "characters/kiriko/voice.json",
+      "upstream_outfit": "stand/1030080010",
+      "source_profile_sha256": "394e84d4fcd01ac6c96527785a77ee4e53b6eb3dd76634b117cd92c54aa38721",
+      "writing_status": "source_normalized",
+      "public_voice_metadata": "captured",
+      "new_tts_audition": "not_generated_or_approved",
+      "visual_status": "original_files_inspected_pending_browser_test",
+      "writing_path": "characters/kiriko/writing.json",
+      "capabilities": "characters/kiriko/visuals/1030080010.json",
+      "asset_dir": "characters/kiriko/visuals/1030080010",
+      "spine_version": "3.6.53",
+      "animation_count": 48,
+      "mouth_pairs": [
+        [
+          "lip_anger",
+          "lip_anger_s"
+        ],
+        [
+          "lip_shy",
+          "lip_shy_s"
+        ],
+        [
+          "lip_surp",
+          "lip_surp_s"
+        ],
+        [
+          "lip_wait",
+          "lip_wait_s"
+        ]
+      ],
+      "common_body_actions": [
+        "wait",
+        "wait1",
+        "hello",
+        "smile1",
+        "shy1",
+        "yes",
+        "no"
+      ],
+      "texture_size": [
+        1024,
+        1024
+      ],
+      "texture_codec": "webp"
+    },
+    "toru": {
+      "id": "toru",
+      "display_name": "浅倉透",
+      "profile": "characters/toru/profile.json",
+      "speech": "characters/toru/speech.json",
+      "writing": "characters/toru/writing.json",
+      "knowledge": "characters/toru/knowledge.json",
+      "voice": "characters/toru/voice.json",
+      "upstream_outfit": "stand/1030200010",
+      "source_profile_sha256": "ceda0023793e89994236c576a56fb838266dd0a211e85b660f04bf7187c3c8e1",
+      "writing_status": "source_normalized",
+      "public_voice_metadata": "captured",
+      "new_tts_audition": "not_generated_or_approved",
+      "visual_status": "original_files_inspected_pending_browser_test",
+      "writing_path": "characters/toru/writing.json",
+      "capabilities": "characters/toru/visuals/1030200010.json",
+      "asset_dir": "characters/toru/visuals/1030200010",
+      "spine_version": "3.6.53",
+      "animation_count": 52,
+      "mouth_pairs": [
+        [
+          "lip_sad",
+          "lip_sad_s"
+        ],
+        [
+          "lip_smile",
+          "lip_smile_s"
+        ],
+        [
+          "lip_wait",
+          "lip_wait_s"
+        ]
+      ],
+      "common_body_actions": [
+        "wait",
+        "wait1",
+        "smile1",
+        "shy1",
+        "yes",
+        "no"
+      ],
+      "texture_size": [
+        1024,
+        1024
+      ],
+      "texture_codec": "webp"
+    },
+    "madoka": {
+      "id": "madoka",
+      "display_name": "樋口円香",
+      "profile": "characters/madoka/profile.json",
+      "speech": "characters/madoka/speech.json",
+      "writing": "characters/madoka/writing.json",
+      "knowledge": "characters/madoka/knowledge.json",
+      "voice": "characters/madoka/voice.json",
+      "upstream_outfit": "stand/1940210010",
+      "source_profile_sha256": "7738dc4b86ab8a7a6ba29af814e5372eb41713296188c7357a48b6215d019ac6",
+      "writing_status": "source_normalized",
+      "public_voice_metadata": "captured",
+      "new_tts_audition": "not_generated_or_approved",
+      "visual_status": "original_files_inspected_pending_browser_test",
+      "writing_path": "characters/madoka/writing.json",
+      "capabilities": "characters/madoka/visuals/1940210010.json",
+      "asset_dir": "characters/madoka/visuals/1940210010",
+      "spine_version": "3.6.53",
+      "animation_count": 57,
+      "mouth_pairs": [
+        [
+          "lip_anger",
+          "lip_anger_s"
+        ],
+        [
+          "lip_smile",
+          "lip_smile_s"
+        ],
+        [
+          "lip_wait",
+          "lip_wait_s"
+        ]
+      ],
+      "common_body_actions": [
+        "wait",
+        "wait1",
+        "smile1",
+        "shy1",
+        "yes",
+        "no"
+      ],
+      "texture_size": [
+        1024,
+        1024
+      ],
+      "texture_codec": "webp"
+    },
+    "koito": {
+      "id": "koito",
+      "display_name": "福丸小糸",
+      "profile": "characters/koito/profile.json",
+      "speech": "characters/koito/speech.json",
+      "writing": "characters/koito/writing.json",
+      "knowledge": "characters/koito/knowledge.json",
+      "voice": "characters/koito/voice.json",
+      "upstream_outfit": "stand/1030220010",
+      "source_profile_sha256": "31b62f2274d44ef2bc52d87723c92aa719a4669614ad34477c26a6ffd54cd71c",
+      "writing_status": "source_normalized",
+      "public_voice_metadata": "captured",
+      "new_tts_audition": "not_generated_or_approved",
+      "visual_status": "original_files_inspected_pending_browser_test",
+      "writing_path": "characters/koito/writing.json",
+      "capabilities": "characters/koito/visuals/1030220010.json",
+      "asset_dir": "characters/koito/visuals/1030220010",
+      "spine_version": "3.6.53",
+      "animation_count": 50,
+      "mouth_pairs": [
+        [
+          "lip_anger",
+          "lip_anger_s"
+        ],
+        [
+          "lip_smile",
+          "lip_smile_s"
+        ]
+      ],
+      "common_body_actions": [
+        "wait",
+        "wait1",
+        "smile1",
+        "shy1",
+        "yes",
+        "no"
+      ],
+      "texture_size": [
+        1024,
+        1024
+      ],
+      "texture_codec": "webp"
+    },
+    "hinana": {
+      "id": "hinana",
+      "display_name": "市川雛菜",
+      "profile": "characters/hinana/profile.json",
+      "speech": "characters/hinana/speech.json",
+      "writing": "characters/hinana/writing.json",
+      "knowledge": "characters/hinana/knowledge.json",
+      "voice": "characters/hinana/voice.json",
+      "upstream_outfit": "stand/1030230010",
+      "source_profile_sha256": "e8b252d15ba59ac356bf1d766a7438b686206e67103181a62b80de5045c86c94",
+      "writing_status": "source_normalized",
+      "public_voice_metadata": "captured",
+      "new_tts_audition": "not_generated_or_approved",
+      "visual_status": "original_files_inspected_pending_browser_test",
+      "writing_path": "characters/hinana/writing.json",
+      "capabilities": "characters/hinana/visuals/1030230010.json",
+      "asset_dir": "characters/hinana/visuals/1030230010",
+      "spine_version": "3.6.53",
+      "animation_count": 42,
+      "mouth_pairs": [
+        [
+          "lip_shy",
+          "lip_shy_s"
+        ]
+      ],
+      "common_body_actions": [
+        "wait",
+        "wait1",
+        "smile1",
+        "yes",
+        "no"
+      ],
+      "texture_size": [
+        1024,
+        1024
+      ],
+      "texture_codec": "webp"
+    },
+    "nichika": {
+      "id": "nichika",
+      "display_name": "七草にちか",
+      "profile": "characters/nichika/profile.json",
+      "speech": "characters/nichika/speech.json",
+      "writing": "characters/nichika/writing.json",
+      "knowledge": "characters/nichika/knowledge.json",
+      "voice": "characters/nichika/voice.json",
+      "upstream_outfit": "stand/1030240010",
+      "source_profile_sha256": "42d52864400cebc044955a70e7fc58b03dbce602339e7ad896a69ac39ac52fbd",
+      "writing_status": "source_normalized",
+      "public_voice_metadata": "captured",
+      "new_tts_audition": "not_generated_or_approved",
+      "visual_status": "original_files_inspected_pending_browser_test",
+      "writing_path": "characters/nichika/writing.json",
+      "capabilities": "characters/nichika/visuals/1030240010.json",
+      "asset_dir": "characters/nichika/visuals/1030240010",
+      "spine_version": "3.6.53",
+      "animation_count": 63,
+      "mouth_pairs": [
+        [
+          "lip_anger",
+          "lip_anger_s"
+        ],
+        [
+          "lip_sad",
+          "lip_sad_s"
+        ],
+        [
+          "lip_smile",
+          "lip_smile_s"
+        ],
+        [
+          "lip_surp",
+          "lip_surp_s"
+        ],
+        [
+          "lip_wait",
+          "lip_wait_s"
+        ]
+      ],
+      "common_body_actions": [
+        "wait",
+        "wait1",
+        "smile1",
+        "shy1",
+        "yes",
+        "no"
+      ],
+      "texture_size": [
+        1024,
+        1024
+      ],
+      "texture_codec": "webp"
+    },
+    "mikoto": {
+      "id": "mikoto",
+      "display_name": "緋田美琴",
+      "profile": "characters/mikoto/profile.json",
+      "speech": "characters/mikoto/speech.json",
+      "writing": "characters/mikoto/writing.json",
+      "knowledge": "characters/mikoto/knowledge.json",
+      "voice": "characters/mikoto/voice.json",
+      "upstream_outfit": "stand/1030250010",
+      "source_profile_sha256": "f378a064109886a43f8af025688fb1b5445cb869665897d1e63e81cdab63a980",
+      "writing_status": "source_normalized",
+      "public_voice_metadata": "captured",
+      "new_tts_audition": "not_generated_or_approved",
+      "visual_status": "original_files_inspected_pending_browser_test",
+      "writing_path": "characters/mikoto/writing.json",
+      "capabilities": "characters/mikoto/visuals/1030250010.json",
+      "asset_dir": "characters/mikoto/visuals/1030250010",
+      "spine_version": "3.6.53",
+      "animation_count": 55,
+      "mouth_pairs": [
+        [
+          "lip_anger1",
+          "lip_anger1_s"
+        ],
+        [
+          "lip_smile1",
+          "lip_smile1_s"
+        ]
+      ],
+      "common_body_actions": [
+        "wait",
+        "wait1",
+        "smile1",
+        "shy1",
+        "yes",
+        "no"
+      ],
+      "texture_size": [
+        1024,
+        1024
+      ],
+      "texture_codec": "webp"
+    },
+    "asahi": {
+      "id": "asahi",
+      "display_name": "芹沢あさひ",
+      "profile": "characters/asahi/profile.json",
+      "speech": "characters/asahi/speech.json",
+      "writing": "characters/asahi/writing.json",
+      "knowledge": "characters/asahi/knowledge.json",
+      "voice": "characters/asahi/voice.json",
+      "upstream_outfit": "stand/1030170010",
+      "source_profile_sha256": "6d51432706ec36b15744fe2f8abcb8727542a244a04e5a3a1d215872c2f0cccc",
+      "writing_status": "source_normalized",
+      "public_voice_metadata": "captured",
+      "new_tts_audition": "not_generated_or_approved",
+      "visual_status": "original_files_inspected_pending_browser_test",
+      "writing_path": "characters/asahi/writing.json",
+      "capabilities": "characters/asahi/visuals/1030170010.json",
+      "asset_dir": "characters/asahi/visuals/1030170010",
+      "spine_version": "3.6.53",
+      "animation_count": 62,
+      "mouth_pairs": [
+        [
+          "lip_anger",
+          "lip_anger_s"
+        ],
+        [
+          "lip_smile",
+          "lip_smile_s"
+        ],
+        [
+          "lip_wait",
+          "lip_wait_s"
+        ]
+      ],
+      "common_body_actions": [
+        "wait",
+        "wait1",
+        "smile1",
+        "shy1",
+        "yes",
+        "no"
+      ],
+      "texture_size": [
+        1024,
+        1024
+      ],
+      "texture_codec": "webp"
+    },
+    "fuyuko": {
+      "id": "fuyuko",
+      "display_name": "黛冬優子",
+      "profile": "characters/fuyuko/profile.json",
+      "speech": "characters/fuyuko/speech.json",
+      "writing": "characters/fuyuko/writing.json",
+      "knowledge": "characters/fuyuko/knowledge.json",
+      "voice": "characters/fuyuko/voice.json",
+      "upstream_outfit": "stand/1030180010",
+      "source_profile_sha256": "eff43433fb07eea44e1d36992c1c8403feab69a3f85e6696d7070caa7e80b79d",
+      "writing_status": "source_normalized",
+      "public_voice_metadata": "captured",
+      "new_tts_audition": "not_generated_or_approved",
+      "visual_status": "original_files_inspected_pending_browser_test",
+      "writing_path": "characters/fuyuko/writing.json",
+      "capabilities": "characters/fuyuko/visuals/1030180010.json",
+      "asset_dir": "characters/fuyuko/visuals/1030180010",
+      "spine_version": "3.6.53",
+      "animation_count": 82,
+      "mouth_pairs": [
+        [
+          "lip_anger",
+          "lip_anger_s"
+        ],
+        [
+          "lip_bitter_smile",
+          "lip_bitter_smile_s"
+        ],
+        [
+          "lip_jito",
+          "lip_jito_s"
+        ],
+        [
+          "lip_sad",
+          "lip_sad_s"
+        ],
+        [
+          "lip_smile",
+          "lip_smile_s"
+        ]
+      ],
+      "common_body_actions": [
+        "wait",
+        "wait1",
+        "hello",
+        "smile1",
+        "yes",
+        "no"
+      ],
+      "texture_size": [
+        1024,
+        1024
+      ],
+      "texture_codec": "webp"
+    },
+    "mei": {
+      "id": "mei",
+      "display_name": "和泉愛依",
+      "profile": "characters/mei/profile.json",
+      "speech": "characters/mei/speech.json",
+      "writing": "characters/mei/writing.json",
+      "knowledge": "characters/mei/knowledge.json",
+      "voice": "characters/mei/voice.json",
+      "upstream_outfit": "stand/1030190010",
+      "source_profile_sha256": "ba05f581d1bf8035bf44707c37d592d441fc4cedefab506541e31fd6f4818ada",
+      "writing_status": "source_normalized",
+      "public_voice_metadata": "captured",
+      "new_tts_audition": "not_generated_or_approved",
+      "visual_status": "original_files_inspected_pending_browser_test",
+      "writing_path": "characters/mei/writing.json",
+      "capabilities": "characters/mei/visuals/1030190010.json",
+      "asset_dir": "characters/mei/visuals/1030190010",
+      "spine_version": "3.6.53",
+      "animation_count": 51,
+      "mouth_pairs": [
+        [
+          "lip_shy",
+          "lip_shy_s"
+        ]
+      ],
+      "common_body_actions": [
+        "wait",
+        "wait1",
+        "smile1",
+        "shy1",
+        "yes",
+        "no"
+      ],
+      "texture_size": [
+        1024,
+        1024
+      ],
+      "texture_codec": "webp"
+    },
+    "kaho": {
+      "id": "kaho",
+      "display_name": "小宮果穂",
+      "profile": "characters/kaho/profile.json",
+      "speech": "characters/kaho/speech.json",
+      "writing": "characters/kaho/writing.json",
+      "knowledge": "characters/kaho/knowledge.json",
+      "voice": "characters/kaho/voice.json",
+      "upstream_outfit": "stand/1030090010",
+      "source_profile_sha256": "610521651f37172c331bb2bbc9360ed9d9d792618e9758518ca549d65edb7e39",
+      "writing_status": "source_normalized",
+      "public_voice_metadata": "captured",
+      "new_tts_audition": "not_generated_or_approved",
+      "visual_status": "original_files_inspected_pending_browser_test",
+      "writing_path": "characters/kaho/writing.json",
+      "capabilities": "characters/kaho/visuals/1030090010.json",
+      "asset_dir": "characters/kaho/visuals/1030090010",
+      "spine_version": "3.6.53",
+      "animation_count": 57,
+      "mouth_pairs": [
+        [
+          "lip_anger",
+          "lip_anger_s"
+        ],
+        [
+          "lip_sad",
+          "lip_sad_s"
+        ],
+        [
+          "lip_smile",
+          "lip_smile_s"
+        ],
+        [
+          "lip_tear",
+          "lip_tear_s"
+        ],
+        [
+          "lip_wait",
+          "lip_wait_s"
+        ]
+      ],
+      "common_body_actions": [
+        "wait",
+        "wait1",
+        "smile1",
+        "shy1",
+        "yes",
+        "no"
+      ],
+      "texture_size": [
+        1024,
+        1024
+      ],
+      "texture_codec": "webp"
+    },
+    "chiyoko": {
+      "id": "chiyoko",
+      "display_name": "園田智代子",
+      "profile": "characters/chiyoko/profile.json",
+      "speech": "characters/chiyoko/speech.json",
+      "writing": "characters/chiyoko/writing.json",
+      "knowledge": "characters/chiyoko/knowledge.json",
+      "voice": "characters/chiyoko/voice.json",
+      "upstream_outfit": "stand/1030100010",
+      "source_profile_sha256": "d5253d92903304b8d30d88bdc02f0351548462ed611d376e7c98cb6222015dff",
+      "writing_status": "source_normalized",
+      "public_voice_metadata": "captured",
+      "new_tts_audition": "not_generated_or_approved",
+      "visual_status": "original_files_inspected_pending_browser_test",
+      "writing_path": "characters/chiyoko/writing.json",
+      "capabilities": "characters/chiyoko/visuals/1030100010.json",
+      "asset_dir": "characters/chiyoko/visuals/1030100010",
+      "spine_version": "3.6.53",
+      "animation_count": 83,
+      "mouth_pairs": [
+        [
+          "lip_anger",
+          "lip_anger_s"
+        ],
+        [
+          "lip_anger2",
+          "lip_anger2_s"
+        ],
+        [
+          "lip_bad",
+          "lip_bad_s"
+        ],
+        [
+          "lip_sad",
+          "lip_sad_s"
+        ],
+        [
+          "lip_serious",
+          "lip_serious_s"
+        ],
+        [
+          "lip_shy",
+          "lip_shy_s"
+        ],
+        [
+          "lip_smile",
+          "lip_smile_s"
+        ],
+        [
+          "lip_surp",
+          "lip_surp_s"
+        ],
+        [
+          "lip_wait",
+          "lip_wait_s"
+        ]
+      ],
+      "common_body_actions": [
+        "wait",
+        "wait1",
+        "hello",
+        "smile1",
+        "shy1",
+        "yes",
+        "no"
+      ],
+      "texture_size": [
+        1024,
+        1024
+      ],
+      "texture_codec": "png"
+    },
+    "juri": {
+      "id": "juri",
+      "display_name": "西城樹里",
+      "profile": "characters/juri/profile.json",
+      "speech": "characters/juri/speech.json",
+      "writing": "characters/juri/writing.json",
+      "knowledge": "characters/juri/knowledge.json",
+      "voice": "characters/juri/voice.json",
+      "upstream_outfit": "stand/1030110010",
+      "source_profile_sha256": "ddd4cb63ed727d76a8c036f82b9f8a02fb9651a0769b5dafd59be97d4439faa7",
+      "writing_status": "source_normalized",
+      "public_voice_metadata": "captured",
+      "new_tts_audition": "not_generated_or_approved",
+      "visual_status": "original_files_inspected_pending_browser_test",
+      "writing_path": "characters/juri/writing.json",
+      "capabilities": "characters/juri/visuals/1030110010.json",
+      "asset_dir": "characters/juri/visuals/1030110010",
+      "spine_version": "3.6.53",
+      "animation_count": 58,
+      "mouth_pairs": [
+        [
+          "lip_anger",
+          "lip_anger_s"
+        ],
+        [
+          "lip_sad",
+          "lip_sad_s"
+        ],
+        [
+          "lip_shy",
+          "lip_shy_s"
+        ],
+        [
+          "lip_smile",
+          "lip_smile_s"
+        ],
+        [
+          "lip_surp",
+          "lip_surp_s"
+        ],
+        [
+          "lip_wait",
+          "lip_wait_s"
+        ]
+      ],
+      "common_body_actions": [
+        "wait",
+        "wait1",
+        "hello",
+        "smile1",
+        "shy1",
+        "yes",
+        "no"
+      ],
+      "texture_size": [
+        1024,
+        1024
+      ],
+      "texture_codec": "webp"
+    },
+    "rinze": {
+      "id": "rinze",
+      "display_name": "杜野凛世",
+      "profile": "characters/rinze/profile.json",
+      "speech": "characters/rinze/speech.json",
+      "writing": "characters/rinze/writing.json",
+      "knowledge": "characters/rinze/knowledge.json",
+      "voice": "characters/rinze/voice.json",
+      "upstream_outfit": "stand/1030120010",
+      "source_profile_sha256": "50d086f49f0e48cb87c9a416f6c91d267689abb35da1a3a5a46764b3b30cd95a",
+      "writing_status": "source_normalized",
+      "public_voice_metadata": "captured",
+      "new_tts_audition": "not_generated_or_approved",
+      "visual_status": "original_files_inspected_pending_browser_test",
+      "writing_path": "characters/rinze/writing.json",
+      "capabilities": "characters/rinze/visuals/1030120010.json",
+      "asset_dir": "characters/rinze/visuals/1030120010",
+      "spine_version": "3.6.53",
+      "animation_count": 54,
+      "mouth_pairs": [
+        [
+          "lip_anger",
+          "lip_anger_s"
+        ],
+        [
+          "lip_sad",
+          "lip_sad_s"
+        ],
+        [
+          "lip_smile",
+          "lip_smile_s"
+        ],
+        [
+          "lip_surp",
+          "lip_surp_s"
+        ],
+        [
+          "lip_wait",
+          "lip_wait_s"
+        ]
+      ],
+      "common_body_actions": [
+        "wait",
+        "wait1",
+        "hello",
+        "smile1",
+        "shy1",
+        "yes",
+        "no"
+      ],
+      "texture_size": [
+        1024,
+        1024
+      ],
+      "texture_codec": "png"
+    },
+    "natsuha": {
+      "id": "natsuha",
+      "display_name": "有栖川夏葉",
+      "profile": "characters/natsuha/profile.json",
+      "speech": "characters/natsuha/speech.json",
+      "writing": "characters/natsuha/writing.json",
+      "knowledge": "characters/natsuha/knowledge.json",
+      "voice": "characters/natsuha/voice.json",
+      "upstream_outfit": "stand/1030130010",
+      "source_profile_sha256": "c3e84cbbdda4ef32cf151eb4ae63cb8eb6423fdc98d88eae31eb3db29c0c62f8",
+      "writing_status": "source_normalized",
+      "public_voice_metadata": "captured",
+      "new_tts_audition": "not_generated_or_approved",
+      "visual_status": "original_files_inspected_pending_browser_test",
+      "writing_path": "characters/natsuha/writing.json",
+      "capabilities": "characters/natsuha/visuals/1030130010.json",
+      "asset_dir": "characters/natsuha/visuals/1030130010",
+      "spine_version": "3.6.53",
+      "animation_count": 55,
+      "mouth_pairs": [
+        [
+          "lip_anger",
+          "lip_anger_s"
+        ],
+        [
+          "lip_sad",
+          "lip_sad_s"
+        ],
+        [
+          "lip_shy",
+          "lip_shy_s"
+        ],
+        [
+          "lip_smile",
+          "lip_smile_s"
+        ],
+        [
+          "lip_surp",
+          "lip_surp_s"
+        ],
+        [
+          "lip_wait",
+          "lip_wait_s"
+        ]
+      ],
+      "common_body_actions": [
+        "wait",
+        "wait1",
+        "hello",
+        "smile1",
+        "shy1",
+        "yes",
+        "no"
+      ],
+      "texture_size": [
+        1024,
+        1024
+      ],
+      "texture_codec": "webp"
+    },
+    "amana": {
+      "id": "amana",
+      "display_name": "大崎甘奈",
+      "profile": "characters/amana/profile.json",
+      "speech": "characters/amana/speech.json",
+      "writing": "characters/amana/writing.json",
+      "knowledge": "characters/amana/knowledge.json",
+      "voice": "characters/amana/voice.json",
+      "upstream_outfit": "stand/1030140010",
+      "source_profile_sha256": "88a26428c2aac6bfd0d8ffd02866e523e203dff48019feacb511ca7471acc0bf",
+      "writing_status": "source_normalized",
+      "public_voice_metadata": "captured",
+      "new_tts_audition": "not_generated_or_approved",
+      "visual_status": "original_files_inspected_pending_browser_test",
+      "writing_path": "characters/amana/writing.json",
+      "capabilities": "characters/amana/visuals/1030140010.json",
+      "asset_dir": "characters/amana/visuals/1030140010",
+      "spine_version": "3.6.53",
+      "animation_count": 70,
+      "mouth_pairs": [
+        [
+          "lip_anger",
+          "lip_anger_s"
+        ],
+        [
+          "lip_sad",
+          "lip_sad_s"
+        ],
+        [
+          "lip_sad2",
+          "lip_sad2_s"
+        ],
+        [
+          "lip_shy",
+          "lip_shy_s"
+        ],
+        [
+          "lip_shy2",
+          "lip_shy2_s"
+        ],
+        [
+          "lip_smile",
+          "lip_smile_s"
+        ],
+        [
+          "lip_smile2",
+          "lip_smile2_s"
+        ],
+        [
+          "lip_surp",
+          "lip_surp_s"
+        ],
+        [
+          "lip_surp2",
+          "lip_surp2_s"
+        ]
+      ],
+      "common_body_actions": [
+        "wait",
+        "wait1",
+        "hello",
+        "smile1",
+        "shy1",
+        "yes",
+        "no"
+      ],
+      "texture_size": [
+        1024,
+        1024
+      ],
+      "texture_codec": "webp"
+    },
+    "tenka": {
+      "id": "tenka",
+      "display_name": "大崎甜花",
+      "profile": "characters/tenka/profile.json",
+      "speech": "characters/tenka/speech.json",
+      "writing": "characters/tenka/writing.json",
+      "knowledge": "characters/tenka/knowledge.json",
+      "voice": "characters/tenka/voice.json",
+      "upstream_outfit": "stand/1030150010",
+      "source_profile_sha256": "26ffe7ba6459d106c1a81cd86ae107aa2aa72ab86484e10f081eb04f14100516",
+      "writing_status": "source_normalized",
+      "public_voice_metadata": "captured",
+      "new_tts_audition": "not_generated_or_approved",
+      "visual_status": "original_files_inspected_pending_browser_test",
+      "writing_path": "characters/tenka/writing.json",
+      "capabilities": "characters/tenka/visuals/1030150010.json",
+      "asset_dir": "characters/tenka/visuals/1030150010",
+      "spine_version": "3.6.53",
+      "animation_count": 58,
+      "mouth_pairs": [
+        [
+          "lip_anger",
+          "lip_anger_s"
+        ],
+        [
+          "lip_sad",
+          "lip_sad_s"
+        ],
+        [
+          "lip_shy",
+          "lip_shy_s"
+        ],
+        [
+          "lip_shy2",
+          "lip_shy2_s"
+        ],
+        [
+          "lip_smile",
+          "lip_smile_s"
+        ],
+        [
+          "lip_surp",
+          "lip_surp_s"
+        ],
+        [
+          "lip_surp2",
+          "lip_surp2_s"
+        ],
+        [
+          "lip_wait",
+          "lip_wait_s"
+        ]
+      ],
+      "common_body_actions": [
+        "wait",
+        "wait1",
+        "hello",
+        "smile1",
+        "shy1",
+        "yes",
+        "no"
+      ],
+      "texture_size": [
+        1024,
+        1024
+      ],
+      "texture_codec": "webp"
+    },
+    "chiyuki": {
+      "id": "chiyuki",
+      "display_name": "桑山千雪",
+      "profile": "characters/chiyuki/profile.json",
+      "speech": "characters/chiyuki/speech.json",
+      "writing": "characters/chiyuki/writing.json",
+      "knowledge": "characters/chiyuki/knowledge.json",
+      "voice": "characters/chiyuki/voice.json",
+      "upstream_outfit": "stand/1030160010",
+      "source_profile_sha256": "bfa7c71327d8e010cf42d6bd5968d04b1e640bc823edfba46dbb3419b6500d19",
+      "writing_status": "source_normalized",
+      "public_voice_metadata": "captured",
+      "new_tts_audition": "not_generated_or_approved",
+      "visual_status": "original_files_inspected_pending_browser_test",
+      "writing_path": "characters/chiyuki/writing.json",
+      "capabilities": "characters/chiyuki/visuals/1030160010.json",
+      "asset_dir": "characters/chiyuki/visuals/1030160010",
+      "spine_version": "3.6.53",
+      "animation_count": 52,
+      "mouth_pairs": [
+        [
+          "lip_anger",
+          "lip_anger_s"
+        ],
+        [
+          "lip_anger2",
+          "lip_anger2_s"
+        ],
+        [
+          "lip_sad",
+          "lip_sad_s"
+        ],
+        [
+          "lip_sad2",
+          "lip_sad2_s"
+        ],
+        [
+          "lip_surp",
+          "lip_surp_s"
+        ],
+        [
+          "lip_wait",
+          "lip_wait_s"
+        ]
+      ],
+      "common_body_actions": [
+        "wait",
+        "wait1",
+        "hello",
+        "smile1",
+        "shy1",
+        "yes",
+        "no"
+      ],
+      "texture_size": [
+        1024,
+        1024
+      ],
+      "texture_codec": "webp"
+    },
+    "luca": {
+      "id": "luca",
+      "display_name": "斑鳩ルカ",
+      "profile": "characters/luca/profile.json",
+      "speech": "characters/luca/speech.json",
+      "writing": "characters/luca/writing.json",
+      "knowledge": "characters/luca/knowledge.json",
+      "voice": "characters/luca/voice.json",
+      "upstream_outfit": "stand/1030260010",
+      "source_profile_sha256": "51294be9d705ad6dffb766055d6131cacdddbd108fc0cd745810e7f6e415b66c",
+      "writing_status": "source_normalized",
+      "public_voice_metadata": "captured",
+      "new_tts_audition": "not_generated_or_approved",
+      "visual_status": "original_files_inspected_pending_browser_test",
+      "writing_path": "characters/luca/writing.json",
+      "capabilities": "characters/luca/visuals/1030260010.json",
+      "asset_dir": "characters/luca/visuals/1030260010",
+      "spine_version": "3.6.53",
+      "animation_count": 61,
+      "mouth_pairs": [
+        [
+          "lip_sad",
+          "lip_sad_s"
+        ],
+        [
+          "lip_serious",
+          "lip_serious_s"
+        ],
+        [
+          "lip_shy",
+          "lip_shy_s"
+        ],
+        [
+          "lip_wait",
+          "lip_wait_s"
+        ]
+      ],
+      "common_body_actions": [
+        "wait",
+        "wait1",
+        "smile1",
+        "yes",
+        "no"
+      ],
+      "texture_size": [
+        1024,
+        1024
+      ],
+      "texture_codec": "png"
+    },
+    "hana": {
+      "id": "hana",
+      "display_name": "鈴木羽那",
+      "profile": "characters/hana/profile.json",
+      "speech": "characters/hana/speech.json",
+      "writing": "characters/hana/writing.json",
+      "knowledge": "characters/hana/knowledge.json",
+      "voice": "characters/hana/voice.json",
+      "upstream_outfit": "stand/1030270010",
+      "source_profile_sha256": "5b84e940ec60e62d4008649bec75c29ad482e1366a8c5e9e10763b6a2ef313c1",
+      "writing_status": "source_normalized",
+      "public_voice_metadata": "captured",
+      "new_tts_audition": "not_generated_or_approved",
+      "visual_status": "original_files_inspected_pending_browser_test",
+      "writing_path": "characters/hana/writing.json",
+      "capabilities": "characters/hana/visuals/1030270010.json",
+      "asset_dir": "characters/hana/visuals/1030270010",
+      "spine_version": "3.6.53",
+      "animation_count": 54,
+      "mouth_pairs": [
+        [
+          "lip_anger",
+          "lip_anger_s"
+        ],
+        [
+          "lip_sad",
+          "lip_sad_s"
+        ],
+        [
+          "lip_shy",
+          "lip_shy_s"
+        ],
+        [
+          "lip_wait",
+          "lip_wait_s"
+        ]
+      ],
+      "common_body_actions": [
+        "wait",
+        "wait1",
+        "smile1",
+        "shy1",
+        "yes",
+        "no"
+      ],
+      "texture_size": [
+        1024,
+        1024
+      ],
+      "texture_codec": "png"
+    },
+    "haruki": {
+      "id": "haruki",
+      "display_name": "郁田はるき",
+      "profile": "characters/haruki/profile.json",
+      "speech": "characters/haruki/speech.json",
+      "writing": "characters/haruki/writing.json",
+      "knowledge": "characters/haruki/knowledge.json",
+      "voice": "characters/haruki/voice.json",
+      "upstream_outfit": "stand/1030280010",
+      "source_profile_sha256": "843310d057d0cad7eab1610f338efe671b156b54b053e295b4dad7494ace9ad7",
+      "writing_status": "source_normalized",
+      "public_voice_metadata": "captured",
+      "new_tts_audition": "not_generated_or_approved",
+      "visual_status": "original_files_inspected_pending_browser_test",
+      "writing_path": "characters/haruki/writing.json",
+      "capabilities": "characters/haruki/visuals/1030280010.json",
+      "asset_dir": "characters/haruki/visuals/1030280010",
+      "spine_version": "3.6.53",
+      "animation_count": 48,
+      "mouth_pairs": [
+        [
+          "lip_anger",
+          "lip_anger_s"
+        ],
+        [
+          "lip_sad",
+          "lip_sad_s"
+        ],
+        [
+          "lip_surp",
+          "lip_surp_s"
+        ],
+        [
+          "lip_wait",
+          "lip_wait_s"
+        ]
+      ],
+      "common_body_actions": [
+        "wait",
+        "wait1",
+        "smile1",
+        "yes",
+        "no"
+      ],
+      "texture_size": [
+        1024,
+        1024
+      ],
+      "texture_codec": "png"
+    },
+    "hazuki": {
+      "id": "hazuki",
+      "display_name": "七草はづき",
+      "profile": "characters/hazuki/profile.json",
+      "speech": "characters/hazuki/speech.json",
+      "writing": "characters/hazuki/writing.json",
+      "knowledge": "characters/hazuki/knowledge.json",
+      "voice": "characters/hazuki/voice.json",
+      "upstream_outfit": "stand/2040910010",
+      "source_profile_sha256": "1bde0181f4dc1bfb111a54d149a28d9a014eb40db79e56677df155bb2ab58240",
+      "writing_status": "source_normalized",
+      "public_voice_metadata": "captured",
+      "new_tts_audition": "not_generated_or_approved",
+      "visual_status": "original_files_inspected_pending_browser_test",
+      "writing_path": "characters/hazuki/writing.json",
+      "capabilities": "characters/hazuki/visuals/2040910010.json",
+      "asset_dir": "characters/hazuki/visuals/2040910010",
+      "spine_version": "3.6.53",
+      "animation_count": 73,
+      "mouth_pairs": [
+        [
+          "lip_sad",
+          "lip_sad_s"
+        ],
+        [
+          "lip_smile",
+          "lip_smile_s"
+        ],
+        [
+          "lip_surp",
+          "lip_surp_s"
+        ]
+      ],
+      "common_body_actions": [
+        "wait",
+        "wait1",
+        "hello",
+        "smile1",
+        "shy1",
+        "yes",
+        "no"
+      ],
+      "texture_size": [
+        1024,
+        1024
+      ],
+      "texture_codec": "png"
+    }
+  },
+  "production_registry_changed": false,
+  "tts_calls": 0
+}

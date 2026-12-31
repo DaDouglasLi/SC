@@ -1,0 +1,32 @@
+{
+  "schema": "scvideo.voices.v1",
+  "provider": "fish_audio",
+  "model": "s2.1-pro-free",
+  "temperature": 0.7,
+  "top_p": 0.7,
+  "cache_revision": 1,
+  "line_cues": {
+    "R04": "[trying to keep a straight face]",
+    "R08": "[soft reading, struggling to keep composure]",
+    "T02": "[hesitant]",
+    "T03": "[shyly]",
+    "R06": "[trying to speak while suppressing laughter]",
+    "R07": "[serious, deliberate pronunciation]"
+  },
+  "actors": {
+    "amana": {
+      "reference_id": "d5a68fc022604b23b94e2a0b9f823b59",
+      "status": "public_trained_verified",
+      "source": "eidolon-sc characters.toml"
+    },
+    "tenka": {
+      "reference_id": "7f50c8ef897c402fa7967a11aa94261e",
+      "status": "public_trained_verified",
+      "source": "eidolon-sc characters.toml"
+    }
+  },
+  "line_suffixes": {
+    "R04": " [a brief held-back chuckle]",
+    "R08": " [a short quiet chuckle after finishing the sentence, then an exhale]"
+  }
+}

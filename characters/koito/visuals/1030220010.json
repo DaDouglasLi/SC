@@ -1,0 +1,72 @@
+{
+  "schema": "scvideo.character-capabilities.v1",
+  "id": "koito",
+  "outfit_id": "1030220010",
+  "spine_version": "3.6.53",
+  "files": [
+    {
+      "name": "data.json",
+      "sha256": "2dd017169991977e550da1dade919e766d068dc16849a94e94883bce4208023e"
+    },
+    {
+      "name": "data.atlas",
+      "sha256": "7e4eb11d35f9828b696ae67b5611ac6cb7524e28248b6248cd1aa19c0cc5025f"
+    },
+    {
+      "name": "data.png",
+      "sha256": "371e2c4a558014a4574aa3b0cacdf3c45d9af3830e1a94e8b58234200ffebea3"
+    }
+  ],
+  "animations": [
+    "anger1",
+    "anger2",
+    "arm_down",
+    "arm_down_R1",
+    "blank",
+    "eye_front",
+    "eye_left",
+    "eye_right",
+    "face_anger",
+    "face_anger2",
+    "face_close",
+    "face_close2",
+    "face_cry",
+    "face_down",
+    "face_sad",
+    "face_serious",
+    "face_shy",
+    "face_smile",
+    "face_smile2",
+    "face_surp",
+    "face_tear",
+    "face_wait",
+    "lip_a",
+    "lip_anger",
+    "lip_anger_s",
+    "lip_sad",
+    "lip_serious_s",
+    "lip_shy",
+    "lip_smile",
+    "lip_smile_s",
+    "lip_surp",
+    "lip_surp2",
+    "lip_wait",
+    "no",
+    "sad1",
+    "sad2",
+    "shy1",
+    "shy2",
+    "skill1",
+    "smile1",
+    "smile2",
+    "surp1",
+    "surp2",
+    "surp3",
+    "wait",
+    "wait1",
+    "wait2",
+    "wait3",
+    "wait4",
+    "yes"
+  ]
+}

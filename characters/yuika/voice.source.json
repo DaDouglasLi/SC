@@ -1,0 +1,43 @@
+{
+  "provider": "fish_audio",
+  "reference_id": "e6b09fdf01874e63adf5f8aa45c0d2ea",
+  "page": "https://fish.audio/m/e6b09fdf01874e63adf5f8aa45c0d2ea",
+  "metadata_endpoint": "https://api.fish.audio/model/e6b09fdf01874e63adf5f8aa45c0d2ea",
+  "weights": {
+    "status": "not_downloaded",
+    "reason": "This public metadata response is not a downloadable checkpoint."
+  },
+  "training_audio": {
+    "status": "not_downloaded",
+    "reason": "Quality filenames/durations are metadata, not training file URLs."
+  },
+  "samples": [
+    {
+      "index": 0,
+      "title": "Default Sample",
+      "text": "みんながたくさん練習してきたのは私が一番よく知ってるし、みんななら大丈夫って思ってるのは私だけじゃないよ。安心して、自信を持って頑張ろうね！",
+      "kind": "provider_public_preview_not_training_reference",
+      "synthesis_engine": "not_asserted_by_metadata",
+      "path": "characters/library/captures/20261102T031749186737Z/fish-audio/e6b09fdf01874e63adf5f8aa45c0d2ea/sample-01.mp3",
+      "sha256": "30dbd4d3cd0b45ac76b8236cf321d4d27373eb31419a8d8ec1f0272d19a050e5",
+      "bytes": 168018,
+      "status": "downloaded"
+    }
+  ],
+  "status": "captured",
+  "state": "trained",
+  "visibility": "public",
+  "title": "Mitsumine Yuika",
+  "provider_author": {
+    "_id": "aaf4566adf9a4d549f60fa0282e0cea4",
+    "nickname": "djeud3423j",
+    "avatar": ""
+  },
+  "licensed": false,
+  "dmca_taken_down": false,
+  "metadata": {
+    "path": "characters/library/captures/20261102T031749186737Z/fish-audio/e6b09fdf01874e63adf5f8aa45c0d2ea/metadata.json",
+    "sha256": "eb792b54546cd5380fa3cdf40edd714aa9c36d1654d0f0b3fbdac18a69cdd4a0",
+    "bytes": 2980
+  }
+}

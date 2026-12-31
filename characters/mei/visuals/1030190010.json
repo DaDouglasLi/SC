@@ -1,0 +1,73 @@
+{
+  "schema": "scvideo.character-capabilities.v1",
+  "id": "mei",
+  "outfit_id": "1030190010",
+  "spine_version": "3.6.53",
+  "files": [
+    {
+      "name": "data.json",
+      "sha256": "5c68825588f754799bd24940d212c64d6a2081d104eefb10000022a913585708"
+    },
+    {
+      "name": "data.atlas",
+      "sha256": "3f61f88568010ba4ab749af8f388ab06d2e97019918e4b8d2f2aa3b50c134551"
+    },
+    {
+      "name": "data.png",
+      "sha256": "584747d7b80305028690c7b70ac06f0d8201a0e77fdf3083cc2dd03e7d97e417"
+    }
+  ],
+  "animations": [
+    "anger1",
+    "anger2",
+    "arm_down_R1",
+    "arm_down_R2",
+    "arm_down_R3",
+    "arm_down_R4",
+    "blank",
+    "eye_front",
+    "eye_left",
+    "eye_right",
+    "face_anger1",
+    "face_anger2",
+    "face_close",
+    "face_close2",
+    "face_sad",
+    "face_serious",
+    "face_shy",
+    "face_smile1",
+    "face_smile2",
+    "face_surp",
+    "face_wait",
+    "lip_anger1",
+    "lip_anger2",
+    "lip_anger_s",
+    "lip_sad",
+    "lip_serious_s",
+    "lip_shy",
+    "lip_shy_s",
+    "lip_smile1",
+    "lip_smile2",
+    "lip_smile_s",
+    "lip_smile_s2",
+    "lip_surp",
+    "lip_wait",
+    "no",
+    "sad1",
+    "sad2",
+    "serious",
+    "shy1",
+    "skill1",
+    "smile1",
+    "smile2",
+    "smile3",
+    "surp1",
+    "surp2",
+    "wait",
+    "wait1",
+    "wait2",
+    "wait3",
+    "wait4",
+    "yes"
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "schema": "scvideo.character-knowledge-index.v1",
+  "id": "natsuha",
+  "facts": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/natsuha.md",
+    "sha256": "c21de690b85310bf211e6ecfaf6101ffdd503cee59f714ee4b2d41e3755bb3cb",
+    "bytes": 30458,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/natsuha.md",
+    "upstream_path": "characters/facts/natsuha.md",
+    "git_blob_sha1": "6b38b0127ddd9da105fee1a310cd8d63e516d52b",
+    "kind": "upstream_reference"
+  },
+  "citations": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/natsuha.sources.md",
+    "sha256": "15a288468120bd4a8ae7d8df1f0f805902e6f5335acdcadbe56b7effd9bd6631",
+    "bytes": 34212,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/natsuha.sources.md",
+    "upstream_path": "characters/facts/natsuha.sources.md",
+    "git_blob_sha1": "60e3549bd6817285e6ab7fb2630eeb93f24fd8b9",
+    "kind": "upstream_reference"
+  },
+  "topics": [
+    {
+      "heading": "基本信息",
+      "line": 2,
+      "sha256": "391640ee4dd942f9b6a98196ed739fb54bece7a637147f56a740ca3c040d2189"
+    },
+    {
+      "heading": "兴趣与特技",
+      "line": 4,
+      "sha256": "4ed654cf4fa946d923335c36e3568f7f8f301148f8bb7e4d214eeed44764e71b"
+    },
+    {
+      "heading": "自称与说话方式",
+      "line": 6,
+      "sha256": "807d7577f7bc9ad0a40dd6e9912fd463c10bba1a5330c622a361aeb3898cae40"
+    },
+    {
+      "heading": "有栖川家与上京",
+      "line": 8,
+      "sha256": "e3988d71641b0a4ca5d11d1399d49c7bf09dcb8c8b1b773235d823d379055718"
+    },
+    {
+      "heading": "大学与日常",
+      "line": 10,
+      "sha256": "18c99eee285c70c66c38f2410d43d02a9562b78fb6c5693f5a8eb33e8f838411"
+    },
+    {
+      "heading": "放課後クライマックスガールズ",
+      "line": 14,
+      "sha256": "3316859ff09bce5f57d76d22430e393902a74cde831cd2d122144235f5147ea1"
+    },
+    {
+      "heading": "廃校合宿（活动003）",
+      "line": 16,
+      "sha256": "e3fab45f62b12e79ff1badf061c6ec918d6367cfdf19cd5faf5a99ade78813e9"
+    },
+    {
+      "heading": "海の家（活动005）",
+      "line": 18,
+      "sha256": "96839eb1545db0d781361ada6c99ae3766cf32aed41fe11c6857e7f85a3bbf82"
+    },
+    {
+      "heading": "年糕汤与七草粥（【紅いろは、白】、活动008）",
+      "line": 20,
+      "sha256": "db51886e95db9b1f40328bcd2700d447b844765dc27a1ddc2f7338e50960c0cf"
+    },
+    {
+      "heading": "感謝祭（有栖川夏葉 感謝祭編）",
+      "line": 22,
+      "sha256": "b2a190136a696187fda9df8119a0cb459b80686c9e81f387980263e535185198"
+    },
+    {
+      "heading": "『放課後』（Landing Point）",
+      "line": 24,
+      "sha256": "3edc641b88accb360d323070840c9ebc5b4bb472785bbdf16459d773acb5c13c"
+    },
+    {
+      "heading": "组合的工作",
+      "line": 26,
+      "sha256": "198682844e5b340395c25b3c76654411842f5fe2375dd6c74ffd51d390db6968"
+    },
+    {
+      "heading": "制作人",
+      "line": 37,
+      "sha256": "ed59cc8892a4a295daba3a8e244397cab88d15e467d8847bc9df71d44563e94a"
+    },
+    {
+      "heading": "小宮果穂",
+      "line": 39,
+      "sha256": "e26de0654957dcd6cd54ea72817e30fdc4a9753b1adda41eb3e1ab378719758d"
+    },
+    {
+      "heading": "園田智代子",
+      "line": 41,
+      "sha256": "5cd3e123be35769f795d378f2bf55ceebe1bf5bebd1fbfb4a8c6a83339ef86d8"
+    },
+    {
+      "heading": "西城樹里",
+      "line": 43,
+      "sha256": "15fd5bf5f774d9da0753966c0228338bb8b52bd8c0a81901267f669a7f59b5e6"
+    },
+    {
+      "heading": "杜野凛世",
+      "line": 45,
+      "sha256": "237f143d7585d34dcdbe427c32fcb0748cb9b15de955e7ed7117295b16e78a99"
+    },
+    {
+      "heading": "其他偶像",
+      "line": 47,
+      "sha256": "c5148099ad91ed9b755931a8a8fdade46bbe3164391f99975d31e99ff0df9945"
+    },
+    {
+      "heading": "七草はづき、社长",
+      "line": 49,
+      "sha256": "e9a9e6a521eb2d175b0cfb865c3629d7361f599db6c8d70f004e643ed217395e"
+    },
+    {
+      "heading": "家人",
+      "line": 51,
+      "sha256": "3f636e9147b622a9170ec3007d52f581e18af79ee74355cd47ec81755f1c59bb"
+    },
+    {
+      "heading": "カトレア",
+      "line": 53,
+      "sha256": "1734d0f6f3b3d30d225b1a0ea9ab54f3dd6a2c8ded862971e24b538a17a4cbff"
+    },
+    {
+      "heading": "W.I.N.G.",
+      "line": 57,
+      "sha256": "86a9e166fa5df41c6b8215f5de9491b81439c76a6a8fe720b10f9a757a7036f5"
+    },
+    {
+      "heading": "G.R.A.D.",
+      "line": 59,
+      "sha256": "b4bb024dc7d5c6a86bc011cfe2db7058747c3269b7509e2983b0dba8b6e8d1c4"
+    },
+    {
+      "heading": "个人工作",
+      "line": 61,
+      "sha256": "39215d1180e27d9fdc2a4f8ba7f414ca594634b52cc6ff7e2cc76d50d2d436eb"
+    },
+    {
+      "heading": "喜欢的东西",
+      "line": 74,
+      "sha256": "41d557b19ca48db5b6c6a3ecb9ca65e7a3376bb80b1185bc0cbec1f6a2918552"
+    },
+    {
+      "heading": "吃的东西",
+      "line": 76,
+      "sha256": "b06ee13a6cdd35eef558aab4524779877a8c86f25e6609579d2d3671117f808d"
+    },
+    {
+      "heading": "不擅长的东西",
+      "line": 78,
+      "sha256": "33833351a594355a63025b64a581f7a12c0149899c599900b5e6f61f730b83a4"
+    },
+    {
+      "heading": "生日",
+      "line": 80,
+      "sha256": "dd18904670eaf5c29fedac5b445b20614499e4fd8a1f25b5856b18f069cb2055"
+    }
+  ],
+  "canon_review": "Upstream citations retained; independent official-story verification not claimed."
+}

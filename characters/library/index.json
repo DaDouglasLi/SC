@@ -1,0 +1,10 @@
+{
+  "schema": "scvideo.character-library-index.v1",
+  "current": {
+    "path": "characters/library/captures/20261102T031749186737Z/manifest.json",
+    "sha256": "5e1411c8783e64f0f2c5dba9b115761135a3e8cfd360b8bce43172bf0ae5c710",
+    "bytes": 181119
+  },
+  "production_registry": "characters/registry.json",
+  "refresh": "Explicit capture --commit FULL_SHA; does not promote references into production."
+}

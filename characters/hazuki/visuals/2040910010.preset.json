@@ -1,0 +1,34 @@
+{
+  "schema": "scvideo.character-stage-template.v1",
+  "actor": {
+    "name": "七草はづき",
+    "asset_dir": "characters/hazuki/visuals/2040910010",
+    "poses": {
+      "friendly": {
+        "body": "smile1",
+        "face": "face_smile1",
+        "mouth": "lip_smile",
+        "mouth_closed": "lip_smile_s"
+      },
+      "neutral": {
+        "body": "wait",
+        "face": "face_smile1",
+        "mouth": "lip_smile",
+        "mouth_closed": "lip_smile_s"
+      },
+      "entrance": {
+        "body": "hello",
+        "face": "face_smile1",
+        "mouth": "lip_smile",
+        "mouth_closed": "lip_smile_s"
+      }
+    },
+    "initial_pose": "friendly",
+    "initial_body": "neutral",
+    "stage_x": 568,
+    "stage_y": 430,
+    "stage_scale": 0.7
+  },
+  "scope": "Explicit smoke-tested action subset; stage composition must be checked in each scene.",
+  "builtin_diagnostics_compatible": true
+}

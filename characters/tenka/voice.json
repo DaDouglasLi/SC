@@ -1,0 +1,8 @@
+{
+  "schema": "scvideo.character-voice.v1",
+  "provider": "fish_audio",
+  "reference_id": "7f50c8ef897c402fa7967a11aa94261e",
+  "source": "eidolon-sc characters.toml",
+  "model_selection": "episode voices.json",
+  "credentials": "never included in character data"
+}

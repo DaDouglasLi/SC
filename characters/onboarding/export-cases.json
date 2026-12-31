@@ -1,0 +1,8 @@
+{
+  "cases": [
+    ".local/roster-export-qa/mano-hinana",
+    ".local/roster-export-qa/nichika-mikoto",
+    ".local/roster-export-qa/hana-haruki"
+  ],
+  "purpose": "Silent technical fixtures only, not production videos or voice approval."
+}

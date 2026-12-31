@@ -1,0 +1,115 @@
+{
+  "schema": "scvideo.character-knowledge-index.v1",
+  "id": "hazuki",
+  "facts": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/hazuki.md",
+    "sha256": "fbb0204d2b8150e483bf77e2c166b04816e47243c07bfa1d9852147645ea8ffc",
+    "bytes": 15320,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/hazuki.md",
+    "upstream_path": "characters/facts/hazuki.md",
+    "git_blob_sha1": "2c89c2df492808ea95cf63ce83dc33c576413cdc",
+    "kind": "upstream_reference"
+  },
+  "citations": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/hazuki.sources.md",
+    "sha256": "38a6794392baf6bb193534745f5f8442513ee2bcf018afa1f9b99908dcd7bedc",
+    "bytes": 41496,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/hazuki.sources.md",
+    "upstream_path": "characters/facts/hazuki.sources.md",
+    "git_blob_sha1": "edb9d5ec182cd5db966244469eb67485a31c9d36",
+    "kind": "upstream_reference"
+  },
+  "topics": [
+    {
+      "heading": "基本信息",
+      "line": 2,
+      "sha256": "cb5e18d29ac31e8d6f3b10bd996775caeee93b298faa9fd85cfb227968148b4e"
+    },
+    {
+      "heading": "兴趣与特技",
+      "line": 4,
+      "sha256": "0df4d81e78d3c81326c469d48ee14e194a7257bd0ca40e6fae79b6a2b56497c3"
+    },
+    {
+      "heading": "自称与说话方式",
+      "line": 6,
+      "sha256": "78991e28a81d7caada199748bcc3e3c2a1d5b626ebd76a163c9e56e0d2474ab6"
+    },
+    {
+      "heading": "事务员的工作",
+      "line": 8,
+      "sha256": "db80836aa373ab813ce8472e3b092aebd5d2549f8059b29d38be9742b9834653"
+    },
+    {
+      "heading": "打工",
+      "line": 10,
+      "sha256": "f61a0d1780fcd1f4ca90cefd68534752768318bc694b0c0e92bb3b5eac0a0819"
+    },
+    {
+      "heading": "睡觉",
+      "line": 12,
+      "sha256": "6637db3dbfd39a3b88d78dfd4124c2d40b3abf7c85dad28427a203c69dc2a1ab"
+    },
+    {
+      "heading": "家庭",
+      "line": 14,
+      "sha256": "1d2adf86848dac48f50049d289137864352715d8de77ba6d1cdf4159fb754b19"
+    },
+    {
+      "heading": "私下的她",
+      "line": 16,
+      "sha256": "06e2f90c8dbcb4acdd4f8054d05f8482bc4dcd867d56f035b670d59462f0dd2a"
+    },
+    {
+      "heading": "制作人",
+      "line": 20,
+      "sha256": "f8e4e37a55d20f00c10fdc22ccd7ed2ed470f90b79004a7dc77f0967794ff12b"
+    },
+    {
+      "heading": "七草にちか",
+      "line": 22,
+      "sha256": "3370cbf3989e71d2b7c7620def722fd3504c82ccf9ae00c205c355a6e41fbac5"
+    },
+    {
+      "heading": "社长（天井努）",
+      "line": 24,
+      "sha256": "cb608f73e27c625279e0888eb4bfcbe09ee37fd97ad853a1ac44dd64ce7c202a"
+    },
+    {
+      "heading": "桑山千雪",
+      "line": 26,
+      "sha256": "c2c52fe48f953b8c8d57fb6bb26767a5606ecc60a3dfb01e696a57fde44bc22c"
+    },
+    {
+      "heading": "其他偶像",
+      "line": 28,
+      "sha256": "ee80bfd03e6e19b28fa56b597add1f0b2914463bcac89bda6c9fe63b592d9624"
+    },
+    {
+      "heading": "にちか和 W.I.N.G.",
+      "line": 32,
+      "sha256": "7883fa16b5bdc4796572a9f3c9dae9c69b17f90cdd6b3c051faf27f4cb0e4a6b"
+    },
+    {
+      "heading": "明るい部屋",
+      "line": 34,
+      "sha256": "44fef76aca5f2f29249f4cbbf3c0633c0afe3ce78cdbbd8c6b03ac6f1d7de4a2"
+    },
+    {
+      "heading": "事务所的活动",
+      "line": 36,
+      "sha256": "ee3de24bfa42c7a6bdac2f1bf59dffac91aed943df8da3c643f3df74e93b13d4"
+    },
+    {
+      "heading": "甜点和おやつ",
+      "line": 40,
+      "sha256": "bf3744b7815bb565c28fbd1d9d0842f970659c0e6c83d320318625d5443704b1"
+    },
+    {
+      "heading": "苦手なもの",
+      "line": 42,
+      "sha256": "baa171c26807e90de162efb6779ef0f135b4f36a64bc2ff361b94c4573a5749a"
+    }
+  ],
+  "canon_review": "Upstream citations retained; independent official-story verification not claimed."
+}

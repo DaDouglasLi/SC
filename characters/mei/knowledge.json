@@ -1,0 +1,210 @@
+{
+  "schema": "scvideo.character-knowledge-index.v1",
+  "id": "mei",
+  "facts": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/mei.md",
+    "sha256": "457b5dc8970bac4171c4b70838cbd0a85a251d959d2cb7f541d441761e7f2b35",
+    "bytes": 25944,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/mei.md",
+    "upstream_path": "characters/facts/mei.md",
+    "git_blob_sha1": "737e498c843582da93e0cc496c1783f033906f6e",
+    "kind": "upstream_reference"
+  },
+  "citations": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/mei.sources.md",
+    "sha256": "54f26c564d7d9407b7225f436c7b9c647252cf7bc362a7e0ef221d32c94afc33",
+    "bytes": 34987,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/mei.sources.md",
+    "upstream_path": "characters/facts/mei.sources.md",
+    "git_blob_sha1": "0b1a85223ca9444ceeaf78cac99984d2c0e730a3",
+    "kind": "upstream_reference"
+  },
+  "topics": [
+    {
+      "heading": "基本信息",
+      "line": 2,
+      "sha256": "48a28a66008ff84baf09cae66a21426cf4f741e2019dd67e7a8307d6918aa51b"
+    },
+    {
+      "heading": "兴趣与特技",
+      "line": 4,
+      "sha256": "081584244a4456024a1093cee8ccd3dc462d5b6251501ddae960fda09d58b9e2"
+    },
+    {
+      "heading": "自称与说话方式",
+      "line": 6,
+      "sha256": "bc66af4a44b09ec40cb6eea440b73fc7a11143134a067cdb489b185080390163"
+    },
+    {
+      "heading": "クールモードの由来",
+      "line": 8,
+      "sha256": "ee9f4c1486c58b86af636d454c185f7510b4c4c2c2c2ba292e6a9712a145bb99"
+    },
+    {
+      "heading": "家人",
+      "line": 52,
+      "sha256": "03437314e659a03de932b7411e562a26ee12e3ad20c0499be41005ff0d2c7b8a"
+    },
+    {
+      "heading": "学校与朋友",
+      "line": 12,
+      "sha256": "1adaee220b473b1847416fbf4c292c75519930769e0f72116aa4bc7661673892"
+    },
+    {
+      "heading": "家与地元",
+      "line": 14,
+      "sha256": "2914a342f27bd00ff6813f885d58396ea5769f0198085c92b2f67cb40dd1dcba"
+    },
+    {
+      "heading": "Straylight",
+      "line": 18,
+      "sha256": "52eff5ba551bb7e9fa9eb5d8426f558aab2956cad61c391f26d09884e29c7a2e"
+    },
+    {
+      "heading": "组合成立（Straylight.run()）",
+      "line": 20,
+      "sha256": "30f6c64b13f22c683be4f3fe0cc276400cb9c9a208b2c48913715a92d716f98e"
+    },
+    {
+      "heading": "第一次登台",
+      "line": 22,
+      "sha256": "a5c5b0e6ea3b81a989acb7f5bdf6d9e7bd78d81c60e4b8fcd12488009e8c8e1c"
+    },
+    {
+      "heading": "真实的自己（The Straylight）",
+      "line": 24,
+      "sha256": "0f74fba77fa7e236dd075d7fe547e558074fb2346e326ccd34c584d22de9261d"
+    },
+    {
+      "heading": "不甘心（VS．）",
+      "line": 26,
+      "sha256": "d6e67b89ea0c9264a9dbc068668a8bc0631d3a8617f72fb26cc244104cbe8f48"
+    },
+    {
+      "heading": "一起赢（WorldEndBreakDown）",
+      "line": 28,
+      "sha256": "1ed92172f1635b3adbabb068193bbb0b327fb1e3cbc797acad61f3ad72415e6b"
+    },
+    {
+      "heading": "舞台剧与谣言（if(!Straylight)）",
+      "line": 30,
+      "sha256": "2ffb22dca885adcdb8389cf6444b6671931c0b0d7a58570697d4d7bb280d958f"
+    },
+    {
+      "heading": "想当第一的理由（En Route）",
+      "line": 32,
+      "sha256": "82a65842629ee3a73889f83d80828589c0b4d82ce2c61b38337c3eada741ed02"
+    },
+    {
+      "heading": "运动会（Run 4 ？？？）",
+      "line": 34,
+      "sha256": "9c77a8338a51e2f0916417113578b678612357c07ff29ef1a5c4da2840263f0e"
+    },
+    {
+      "heading": "あさひの迷い（Wintermute,dawn）",
+      "line": 36,
+      "sha256": "dfb8d7fc00dd9701ace34ca3cb76aa43f3e96d113b1f3159567bca4fb9525cc2"
+    },
+    {
+      "heading": "甜头之战（镜像·活动）",
+      "line": 38,
+      "sha256": "93b0b80dfe743577306b6a2139d45f2d7fc84f56f3f730edcd3049d731b100b6"
+    },
+    {
+      "heading": "『像 Straylight』（镜像·活动）",
+      "line": 40,
+      "sha256": "82fd1e5c150115fe38f261524a05dd5a54ae6b11b5a5413c1c4dccb2a8e4e9d7"
+    },
+    {
+      "heading": "制作人",
+      "line": 44,
+      "sha256": "4f24222b12eb635de3dee42392037dbefe7dcd4c6427d34d15fbc8452c3e0c69"
+    },
+    {
+      "heading": "芹沢あさひ",
+      "line": 46,
+      "sha256": "9708101f234d3a5008ccc0cfc8c23ea4292333e04e1fb63a8ca9305187aedd4f"
+    },
+    {
+      "heading": "黛冬優子",
+      "line": 48,
+      "sha256": "6433cf2319b29f240f59faec50e5d512cc74e7c69dbd93c929ad6225a830add5"
+    },
+    {
+      "heading": "さなぴー",
+      "line": 50,
+      "sha256": "1be9aa2c05e0484721981a16760e993e5405eb38efb62c5bdab0b495c3ae1e50"
+    },
+    {
+      "heading": "其他偶像",
+      "line": 54,
+      "sha256": "42c7df6f07dc347ed7a370b148b3e5ac1909c4fb2b456dff7af205d6e140f378"
+    },
+    {
+      "heading": "被发掘（S.T.E.P.）",
+      "line": 58,
+      "sha256": "ebcd78f82a47ef4a3a653788dfd19987356ec8ada10633888e633c7c0eed8571"
+    },
+    {
+      "heading": "W.I.N.G.",
+      "line": 60,
+      "sha256": "f1f482360a37c86c22d065b64e5f45e937f5dac3de1b043537fc723a59d6de5e"
+    },
+    {
+      "heading": "感謝祭",
+      "line": 62,
+      "sha256": "a224241390261415a9663ecde3e8c6367f5a60752038fdffeb1cf663a4dd76b3"
+    },
+    {
+      "heading": "G.R.A.D.",
+      "line": 64,
+      "sha256": "82fe2f1627a66815cbe54a059f96a194246425a7174e451d0cdfb7efa7dca2b3"
+    },
+    {
+      "heading": "Landing Point",
+      "line": 66,
+      "sha256": "e3e1d399f1588c6f890a7131ef8292d33654d551a7738e6f9eba90d54f01e135"
+    },
+    {
+      "heading": "さなぴーとの約束（メイ・ビー／あたし・マスト）",
+      "line": 68,
+      "sha256": "3a49d46734bb6a973ddc07dc0e4d2a9b40a9e199c28641701e46fa02324714a7"
+    },
+    {
+      "heading": "ソロ曲（何度転んだって）",
+      "line": 70,
+      "sha256": "619f43907644a5043e684aa64da26e749113f52dbe4975c8816d418e5d6332f3"
+    },
+    {
+      "heading": "うちを守る（心安らげる場所）",
+      "line": 72,
+      "sha256": "7f15760e7daf6206d41e71a9bee97d440fb692fd0bb73fbbafe074d88e23f320"
+    },
+    {
+      "heading": "进路志愿（上るだけ！）",
+      "line": 74,
+      "sha256": "7add2a1dda94bab02d6375b60cd876401ab39899710f94d51cf35f389f0586a7"
+    },
+    {
+      "heading": "吃的东西",
+      "line": 78,
+      "sha256": "6a4e1e7a7de7c6299d2100eba397e40f0358e812be75e52a909cdf6750cbfbbe"
+    },
+    {
+      "heading": "月",
+      "line": 80,
+      "sha256": "ec3a2641d4f5c4f008f498a67822d96bc7f66b9d71339ecbbe1d4ca298ce2ff6"
+    },
+    {
+      "heading": "怕的东西",
+      "line": 82,
+      "sha256": "796e189e68170a53db0abda8430e17543b4d1fd620321b7ccb9a29a462e4d7ff"
+    },
+    {
+      "heading": "时尚",
+      "line": 84,
+      "sha256": "fb545542d408dab55ef00cb046e6c952dbde72d5e05d4440ff7f36f07330b1c1"
+    }
+  ],
+  "canon_review": "Upstream citations retained; independent official-story verification not claimed."
+}

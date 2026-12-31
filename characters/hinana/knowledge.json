@@ -1,0 +1,180 @@
+{
+  "schema": "scvideo.character-knowledge-index.v1",
+  "id": "hinana",
+  "facts": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/hinana.md",
+    "sha256": "8a8312edb41fc32127594fe9bbf416c1a9524ae35cdfd7b1c9053e3feb76bbdc",
+    "bytes": 25662,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/hinana.md",
+    "upstream_path": "characters/facts/hinana.md",
+    "git_blob_sha1": "fba25d98aa4831819400b51b37157990f3089462",
+    "kind": "upstream_reference"
+  },
+  "citations": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/hinana.sources.md",
+    "sha256": "fae8e3788556b676843c5be032f9ead89930dcd1342bf24bac43c1deeff0ffdd",
+    "bytes": 35765,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/hinana.sources.md",
+    "upstream_path": "characters/facts/hinana.sources.md",
+    "git_blob_sha1": "4cee601a1ed76242b5764d441d1b5202dce70dbc",
+    "kind": "upstream_reference"
+  },
+  "topics": [
+    {
+      "heading": "基本信息",
+      "line": 2,
+      "sha256": "df2fb2b14206ffea268231d0017a45fb752c860db448a0325a50b54d18acf446"
+    },
+    {
+      "heading": "兴趣与特技",
+      "line": 4,
+      "sha256": "d3bce512cbee8ccf7705265cd629325ec7997aa98750d00863d6c9d856890657"
+    },
+    {
+      "heading": "自称与签名",
+      "line": 6,
+      "sha256": "ed59e8b11244e413cd739fdc36e78e8acc00a5b90b918cb2cf0a0088c487d4ad"
+    },
+    {
+      "heading": "学校与作息",
+      "line": 8,
+      "sha256": "9596519155f7d8857f1d8630d706735ae4d0b152c3346f2646daaa38b25627b6"
+    },
+    {
+      "heading": "家庭",
+      "line": 10,
+      "sha256": "939348b0086aa8642e1eb492caca65b5d99293ef8cc2879ffec0f73ec68ec4c5"
+    },
+    {
+      "heading": "成为偶像的经过",
+      "line": 12,
+      "sha256": "3ddd3b9d77212f33df56d659068cb50b44283373f3194371311afbcdc881bd3e"
+    },
+    {
+      "heading": "「楽しく、しあわせ～に」",
+      "line": 14,
+      "sha256": "e8c2e5ec35ebb68e199caca615ab64b27f82e891155ceaa6c87423a73a17c2e6"
+    },
+    {
+      "heading": "W.I.N.G.",
+      "line": 16,
+      "sha256": "07e00e20efe27781187bbdc83e2bd1c6f04cc582e7bf33701a5e2781a6fa27d6"
+    },
+    {
+      "heading": "G.R.A.D. と『恋ませ』",
+      "line": 18,
+      "sha256": "b1a27794d8ca88117632f0d6ff36cda13ce8cd63e3538bad7b63eb1ab17e4623"
+    },
+    {
+      "heading": "Landing Point",
+      "line": 20,
+      "sha256": "c6d5c99c086b60531a90d89e022a5c1fbda13a1f092223a17945cc995525534b"
+    },
+    {
+      "heading": "ツイスタ",
+      "line": 22,
+      "sha256": "75bf2c75faadd1d1202dfcbabf30cd6120df49a147ce0478d7039d2fe4e38411"
+    },
+    {
+      "heading": "サイン",
+      "line": 24,
+      "sha256": "238a470c067f7a2a42c491c651d9a8486f5c5eb17161711af3e1f7ff22c6bdad"
+    },
+    {
+      "heading": "将来和升学",
+      "line": 26,
+      "sha256": "3accd1d2236137e01feb39f4662cd8d8313428faa7c7419e9519c553ff71f4f6"
+    },
+    {
+      "heading": "モデルの仕事",
+      "line": 28,
+      "sha256": "9a8000d29762c5231816d94e025f644298e12d4b7c564f6cd252822a96f8b408"
+    },
+    {
+      "heading": "noctchill",
+      "line": 32,
+      "sha256": "d62f89129b7722f11f5d521dd423fd16526c2469ddd3c2ce98a374771c00c1b3"
+    },
+    {
+      "heading": "出道",
+      "line": 34,
+      "sha256": "3face6f066cb7914e01299791e19812eb6b5553a6d5ef34a8706ce3475e097f8"
+    },
+    {
+      "heading": "四人的日常",
+      "line": 36,
+      "sha256": "cb8dfd21fafb105cd945ba0abb519fcf06b8353601cfb0648cb7e507f8ae1a91"
+    },
+    {
+      "heading": "制作人",
+      "line": 40,
+      "sha256": "ba25ebe61a45af7363fcf7cb1e036c94341c8ebd73e61ec5eff5be411766e6b5"
+    },
+    {
+      "heading": "浅倉透",
+      "line": 42,
+      "sha256": "67a797c72780e337c4fa7acbd76af9a4343fb08a27a4b30a997ea5b004b004e2"
+    },
+    {
+      "heading": "樋口円香",
+      "line": 44,
+      "sha256": "8771d1cdc63c796206e6d78699e1115f3ed0398d6604ff4a0804073622ca5463"
+    },
+    {
+      "heading": "福丸小糸",
+      "line": 46,
+      "sha256": "7dca966624ddf68c6210271eb68b9edb53c6681c6d2f880b2485ff6c1909ef6d"
+    },
+    {
+      "heading": "透的母亲",
+      "line": 48,
+      "sha256": "a1dfcc84a04d7e24732ee5426449c312178ad9764acf12026c115c2bc6713a7b"
+    },
+    {
+      "heading": "小糸的妹妹",
+      "line": 50,
+      "sha256": "65d739bc11b3bbdf81a110650f22d5a5c50a144a4d026b0c9cb084e2416c2a81"
+    },
+    {
+      "heading": "七草はづき与社长",
+      "line": 52,
+      "sha256": "7d2e4d0bd44d6517d5778440a9ccd73ee78e247be7bec98ec1fe33734d6f7c8f"
+    },
+    {
+      "heading": "其他偶像",
+      "line": 54,
+      "sha256": "44d79b4810a9f6bf4236abf61e68b30c1d762278455186c01744e1b6a0f0bf2c"
+    },
+    {
+      "heading": "甜食",
+      "line": 58,
+      "sha256": "13c9bf58fe6cf772a0fc1c647b78384503c98afcf506ec8af47e6e48c6034398"
+    },
+    {
+      "heading": "ユアクマちゃん",
+      "line": 60,
+      "sha256": "dc901916a41200969ffbaa6be6df1f77f1983d0e6d954de6234d263d42146a9f"
+    },
+    {
+      "heading": "化妆和衣服",
+      "line": 62,
+      "sha256": "dd2c3cef557c0f75047e0b484cf871a25c7afc2ddd5ca1feed5c21b3bfc21c35"
+    },
+    {
+      "heading": "「かわいい」",
+      "line": 64,
+      "sha256": "b9771be5a12c07d97631d7ff47726b31d89a23f7738b583490e31326e8b93e25"
+    },
+    {
+      "heading": "事务所的沙发",
+      "line": 66,
+      "sha256": "95d71ec689911348ab79316418362fbafe1e10fd3d14a94bb25b24d87d12dd70"
+    },
+    {
+      "heading": "苦手なもの",
+      "line": 68,
+      "sha256": "1a0440b1a722612b73817636c2921e181ed587c955ead170b4d7d6c90a298c04"
+    }
+  ],
+  "canon_review": "Upstream citations retained; independent official-story verification not claimed."
+}

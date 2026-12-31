@@ -1,0 +1,70 @@
+{
+  "schema": "scvideo.character-capabilities.v1",
+  "id": "kiriko",
+  "outfit_id": "1030080010",
+  "spine_version": "3.6.53",
+  "files": [
+    {
+      "name": "data.json",
+      "sha256": "53c76504f02dcaffa537ef7d1380457a32171559a7c2010d7640b8de584645cd"
+    },
+    {
+      "name": "data.atlas",
+      "sha256": "d012f036a362929f067197868950fd7717760a6ce2e8d062607699755e13c7a5"
+    },
+    {
+      "name": "data.png",
+      "sha256": "67c45a88465b0ac62d3393fc32fd1e804d463df4b03a9bd4083a734c97dd87d0"
+    }
+  ],
+  "animations": [
+    "anger1",
+    "anger2",
+    "anger1_rtn",
+    "arm_down",
+    "arm_down_L",
+    "arm_down_R",
+    "blank",
+    "eye_front",
+    "eye_left",
+    "eye_right",
+    "face_anger",
+    "face_close",
+    "face_close2",
+    "face_cry",
+    "face_sad",
+    "face_serious",
+    "face_shy",
+    "face_smile",
+    "face_surp",
+    "face_wait",
+    "hello",
+    "lip_a",
+    "lip_anger",
+    "lip_anger_s",
+    "lip_shy",
+    "lip_shy_s",
+    "lip_surp",
+    "lip_surp_s",
+    "lip_wait",
+    "lip_wait_s",
+    "no",
+    "sad1",
+    "sad2",
+    "shy1",
+    "shy2",
+    "skill1",
+    "smile1",
+    "smile2",
+    "surp1",
+    "surp2",
+    "think",
+    "touch",
+    "wait",
+    "wait1",
+    "wait2",
+    "wait3",
+    "wait4",
+    "yes"
+  ]
+}

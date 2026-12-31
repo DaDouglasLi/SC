@@ -1,0 +1,4499 @@
+{
+  "schema": "scvideo.roster-native-qa.v1",
+  "at": "2026-11-02T04:02:41.181Z",
+  "protectedPolicyVerified": true,
+  "characters": {
+    "mano": {
+      "pass": true,
+      "checks": [
+        "Authored closed-mouth clip is used initially",
+        "Initial silent attachments match authored static clip",
+        "Authored loop_start executes after full intro",
+        "Every local bone matches original animation evaluation; no added breathing or offsets",
+        "Authored speaking mouth advances",
+        "Speaking mouth returns to authored zero phase and freezes",
+        "Post-speech attachments match authored speaking zero phase",
+        "Authored relay is used when leaving the tested action",
+        "Authored nod uses independent gesture track",
+        "Available hello enters from the start",
+        "Original mesh has finite populated bounds",
+        "Existing official Pixi4.7 runtime is used"
+      ],
+      "boneError": 0,
+      "initialClosedAttachments": [
+        {
+          "slot": "mouse",
+          "name": "mouse"
+        }
+      ],
+      "postSpeechAttachments": [
+        {
+          "slot": "mouse",
+          "name": "mouse"
+        }
+      ],
+      "loopStart": 5.9667,
+      "relay": "arm_down",
+      "builtinDiagnosticsCompatible": false,
+      "diagnosticLimitation": "Existing optional diagnostics assumes hip/mouth names; use this rig-aware inspection. Production drawing does not call it.",
+      "nativeDiagnostics": null,
+      "bounds": {
+        "x": -144.95999145507812,
+        "y": -528.8141479492188,
+        "width": 288.4800109863281,
+        "height": 906.5565795898438
+      },
+      "motionBounds": {
+        "minX": -187.72958374023438,
+        "minY": -561.6405639648438,
+        "maxX": 180.59353637695312,
+        "maxY": 381.0466003417969
+      },
+      "preview": {
+        "path": "characters/onboarding/previews/mano.png",
+        "sha256": "9173d4e421fd87fd6f30d09057f0065e838acfbbac9b7b77dfcf3c31a5be7e1c"
+      },
+      "config": {
+        "id": "mano",
+        "name": "櫻木真乃",
+        "asset_dir": "characters/mano/visuals/1030010010",
+        "stage_x": 0,
+        "stage_y": 0,
+        "stage_scale": 1,
+        "test_pose": "friendly",
+        "poses": {
+          "friendly": {
+            "body": "smile1",
+            "face": "face_smile",
+            "mouth": "lip_smile",
+            "mouth_closed": "lip_smile_s"
+          },
+          "neutral": {
+            "body": "wait",
+            "face": "face_smile",
+            "mouth": "lip_smile",
+            "mouth_closed": "lip_smile_s"
+          },
+          "entrance": {
+            "body": "hello",
+            "face": "face_smile",
+            "mouth": "lip_smile",
+            "mouth_closed": "lip_smile_s"
+          }
+        },
+        "initial_pose": "friendly",
+        "initial_body": "neutral"
+      },
+      "scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits."
+    },
+    "hiori": {
+      "pass": true,
+      "checks": [
+        "Authored closed-mouth clip is used initially",
+        "Initial silent attachments match authored static clip",
+        "Every local bone matches original animation evaluation; no added breathing or offsets",
+        "Authored speaking mouth advances",
+        "Speaking mouth returns to authored zero phase and freezes",
+        "Post-speech attachments match authored speaking zero phase",
+        "Action starts at authored zero time",
+        "Authored nod uses independent gesture track",
+        "Available hello enters from the start",
+        "Original mesh has finite populated bounds",
+        "Existing official Pixi4.7 runtime is used"
+      ],
+      "boneError": 0,
+      "initialClosedAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close1"
+        }
+      ],
+      "postSpeechAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close1"
+        }
+      ],
+      "loopStart": null,
+      "relay": null,
+      "builtinDiagnosticsCompatible": true,
+      "diagnosticLimitation": null,
+      "nativeDiagnostics": {
+        "id": "hiori",
+        "backend": "official-live-enza/Pixi4.7",
+        "shown": {
+          "body": "wait",
+          "face": "face_wait",
+          "eye": null,
+          "mouth": "lip_wait"
+        },
+        "tracks": [
+          {
+            "name": "wait",
+            "time": 1.9999999999999978,
+            "trackTime": 1.9999999999999978,
+            "alpha": 1,
+            "loop": true
+          },
+          {
+            "name": "face_wait",
+            "time": 0.8166666666661975,
+            "trackTime": 30.816666666666197,
+            "alpha": 0.99,
+            "loop": true
+          },
+          null,
+          null,
+          null,
+          {
+            "name": "lip_wait",
+            "time": 0,
+            "trackTime": 0,
+            "alpha": 0.99,
+            "loop": true
+          }
+        ],
+        "hip": {
+          "x": -3.05,
+          "y": 217.56000052638637,
+          "worldY": 35.004999868403424
+        },
+        "mouth": "mouth_close1",
+        "boneOverrides": 0,
+        "proceduralBreathing": false,
+        "events": [
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 1,
+            "name": "face_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait_s",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 2,
+            "name": "yes",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 0,
+            "name": "hello",
+            "entryTime": 0,
+            "loopStart": 3.7667
+          },
+          {
+            "type": "loop",
+            "track": 0,
+            "name": "hello",
+            "loopStart": 3.7667
+          },
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          }
+        ]
+      },
+      "bounds": {
+        "x": -238.9093475341797,
+        "y": -557.7864379882812,
+        "width": 444.3885192871094,
+        "height": 1014.7259216308594
+      },
+      "motionBounds": {
+        "minX": -240.62423706054688,
+        "minY": -568.5248413085938,
+        "maxX": 212.47059631347656,
+        "maxY": 468.1159362792969
+      },
+      "preview": {
+        "path": "characters/onboarding/previews/hiori.png",
+        "sha256": "741480a7a60e36ef4f334cc08aa737d39f9915f0398112e90c9992834aba1ccb"
+      },
+      "config": {
+        "id": "hiori",
+        "name": "風野灯織",
+        "asset_dir": "characters/hiori/visuals/1030020010",
+        "stage_x": 0,
+        "stage_y": 0,
+        "stage_scale": 1,
+        "test_pose": "calm",
+        "poses": {
+          "calm": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          },
+          "neutral": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          },
+          "entrance": {
+            "body": "hello",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          }
+        },
+        "initial_pose": "calm",
+        "initial_body": "neutral"
+      },
+      "scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits."
+    },
+    "meguru": {
+      "pass": true,
+      "checks": [
+        "Authored closed-mouth clip is used initially",
+        "Initial silent attachments match authored static clip",
+        "Every local bone matches original animation evaluation; no added breathing or offsets",
+        "Authored speaking mouth advances",
+        "Speaking mouth returns to authored zero phase and freezes",
+        "Post-speech attachments match authored speaking zero phase",
+        "Action starts at authored zero time",
+        "Authored nod uses independent gesture track",
+        "Available hello enters from the start",
+        "Original mesh has finite populated bounds",
+        "Existing official Pixi4.7 runtime is used"
+      ],
+      "boneError": 0,
+      "initialClosedAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close1"
+        }
+      ],
+      "postSpeechAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close1"
+        }
+      ],
+      "loopStart": null,
+      "relay": null,
+      "builtinDiagnosticsCompatible": true,
+      "diagnosticLimitation": null,
+      "nativeDiagnostics": {
+        "id": "meguru",
+        "backend": "official-live-enza/Pixi4.7",
+        "shown": {
+          "body": "wait",
+          "face": "face_wait",
+          "eye": null,
+          "mouth": "lip_wait"
+        },
+        "tracks": [
+          {
+            "name": "wait",
+            "time": 1.6332999944686881,
+            "trackTime": 1.6332999944686881,
+            "alpha": 1,
+            "loop": true
+          },
+          {
+            "name": "face_wait",
+            "time": 2.8166666666661975,
+            "trackTime": 30.816666666666197,
+            "alpha": 0.99,
+            "loop": true
+          },
+          null,
+          null,
+          null,
+          {
+            "name": "lip_wait",
+            "time": 0,
+            "trackTime": 0,
+            "alpha": 0.99,
+            "loop": true
+          }
+        ],
+        "hip": {
+          "x": -17.26,
+          "y": -270.24988356173253,
+          "worldY": 65.45037205481577
+        },
+        "mouth": "mouth_close1",
+        "boneOverrides": 0,
+        "proceduralBreathing": false,
+        "events": [
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 1,
+            "name": "face_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait_s",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 2,
+            "name": "yes",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 0,
+            "name": "hello",
+            "entryTime": 0,
+            "loopStart": 3.6667
+          },
+          {
+            "type": "relay",
+            "track": 0,
+            "from": "hello",
+            "relay": "arm_down_L3",
+            "to": "wait"
+          },
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          }
+        ]
+      },
+      "bounds": {
+        "x": -369.8218078613281,
+        "y": -531.6583251953125,
+        "width": 652.5260314941406,
+        "height": 937.2559204101562
+      },
+      "motionBounds": {
+        "minX": -379.9834899902344,
+        "minY": -548.2197265625,
+        "maxX": 310.45556640625,
+        "maxY": 405.59759521484375
+      },
+      "preview": {
+        "path": "characters/onboarding/previews/meguru.png",
+        "sha256": "330df9186889c4530ce33546c6b38eafecb46a1c54cdf3946cd4e5a625cafb78"
+      },
+      "config": {
+        "id": "meguru",
+        "name": "八宮めぐる",
+        "asset_dir": "characters/meguru/visuals/1030030010",
+        "stage_x": 0,
+        "stage_y": 0,
+        "stage_scale": 1,
+        "test_pose": "calm",
+        "poses": {
+          "calm": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          },
+          "neutral": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          },
+          "entrance": {
+            "body": "hello",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          }
+        },
+        "initial_pose": "calm",
+        "initial_body": "neutral"
+      },
+      "scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits."
+    },
+    "kogane": {
+      "pass": true,
+      "checks": [
+        "Authored closed-mouth clip is used initially",
+        "Initial silent attachments match authored static clip",
+        "Every local bone matches original animation evaluation; no added breathing or offsets",
+        "Authored speaking mouth advances",
+        "Speaking mouth returns to authored zero phase and freezes",
+        "Post-speech attachments match authored speaking zero phase",
+        "Action starts at authored zero time",
+        "Authored nod uses independent gesture track",
+        "Original mesh has finite populated bounds",
+        "Existing official Pixi4.7 runtime is used"
+      ],
+      "boneError": 0,
+      "initialClosedAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close"
+        }
+      ],
+      "postSpeechAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close"
+        }
+      ],
+      "loopStart": null,
+      "relay": null,
+      "builtinDiagnosticsCompatible": true,
+      "diagnosticLimitation": null,
+      "nativeDiagnostics": {
+        "id": "kogane",
+        "backend": "official-live-enza/Pixi4.7",
+        "shown": {
+          "body": "wait",
+          "face": "face_wait",
+          "eye": null,
+          "mouth": "lip_wait"
+        },
+        "tracks": [
+          {
+            "name": "wait",
+            "time": 5.050066439310871,
+            "trackTime": 19.71666666666683,
+            "alpha": 1,
+            "loop": true
+          },
+          {
+            "name": "face_wait",
+            "time": 3.050166098276936,
+            "trackTime": 19.71666666666683,
+            "alpha": 0.99,
+            "loop": true
+          },
+          null,
+          null,
+          null,
+          {
+            "name": "lip_wait",
+            "time": 0,
+            "trackTime": 0,
+            "alpha": 0.99,
+            "loop": true
+          }
+        ],
+        "hip": {
+          "x": 0,
+          "y": 0,
+          "worldY": 50.597820313322764
+        },
+        "mouth": "mouth_close",
+        "boneOverrides": 0,
+        "proceduralBreathing": false,
+        "events": [
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 1,
+            "name": "face_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait_s",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 2,
+            "name": "yes",
+            "entryTime": 0,
+            "loopStart": null
+          }
+        ]
+      },
+      "bounds": {
+        "x": -379.4555969238281,
+        "y": -625.55908203125,
+        "width": 664.2020568847656,
+        "height": 1010.5618896484375
+      },
+      "motionBounds": {
+        "minX": -388.86669921875,
+        "minY": -627.4818115234375,
+        "maxX": 292.04315185546875,
+        "maxY": 385.4732971191406
+      },
+      "preview": {
+        "path": "characters/onboarding/previews/kogane.png",
+        "sha256": "b5ef7a3575660fc797ff8df70292dd2554a93dfa0b5e95a46b7962d86bbe2dfe"
+      },
+      "config": {
+        "id": "kogane",
+        "name": "月岡恋鐘",
+        "asset_dir": "characters/kogane/visuals/1030040010",
+        "stage_x": 0,
+        "stage_y": 0,
+        "stage_scale": 1,
+        "test_pose": "calm",
+        "poses": {
+          "calm": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          },
+          "neutral": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          }
+        },
+        "initial_pose": "calm",
+        "initial_body": "neutral"
+      },
+      "scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits."
+    },
+    "mamimi": {
+      "pass": true,
+      "checks": [
+        "Authored closed-mouth clip is used initially",
+        "Initial silent attachments match authored static clip",
+        "Every local bone matches original animation evaluation; no added breathing or offsets",
+        "Authored speaking mouth advances",
+        "Speaking mouth returns to authored zero phase and freezes",
+        "Post-speech attachments match authored speaking zero phase",
+        "Action starts at authored zero time",
+        "Authored nod uses independent gesture track",
+        "Original mesh has finite populated bounds",
+        "Existing official Pixi4.7 runtime is used"
+      ],
+      "boneError": 0,
+      "initialClosedAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close"
+        }
+      ],
+      "postSpeechAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close"
+        }
+      ],
+      "loopStart": null,
+      "relay": null,
+      "builtinDiagnosticsCompatible": true,
+      "diagnosticLimitation": null,
+      "nativeDiagnostics": {
+        "id": "mamimi",
+        "backend": "official-live-enza/Pixi4.7",
+        "shown": {
+          "body": "wait",
+          "face": "face_wait",
+          "eye": null,
+          "mouth": "lip_wait"
+        },
+        "tracks": [
+          {
+            "name": "wait",
+            "time": 9.049966303507649,
+            "trackTime": 19.71666666666683,
+            "alpha": 1,
+            "loop": true
+          },
+          {
+            "name": "face_wait",
+            "time": 3.050166098276936,
+            "trackTime": 19.71666666666683,
+            "alpha": 0.99,
+            "loop": true
+          },
+          null,
+          null,
+          null,
+          {
+            "name": "lip_wait",
+            "time": 0,
+            "trackTime": 0,
+            "alpha": 0.99,
+            "loop": true
+          }
+        ],
+        "hip": {
+          "x": 0,
+          "y": 193.83,
+          "worldY": 52.4675
+        },
+        "mouth": "mouth_close",
+        "boneOverrides": 0,
+        "proceduralBreathing": false,
+        "events": [
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 1,
+            "name": "face_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait_s",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 2,
+            "name": "yes",
+            "entryTime": 0,
+            "loopStart": null
+          }
+        ]
+      },
+      "bounds": {
+        "x": -190.8107452392578,
+        "y": -562.2730102539062,
+        "width": 381.8440856933594,
+        "height": 986.7055358886719
+      },
+      "motionBounds": {
+        "minX": -192.36007690429688,
+        "minY": -562.719482421875,
+        "maxX": 192.55043029785156,
+        "maxY": 424.4325256347656
+      },
+      "preview": {
+        "path": "characters/onboarding/previews/mamimi.png",
+        "sha256": "1bd636ada43bc70a29f2ad8450b89105ef0f0d9a82e04e6615b682d0281c4d00"
+      },
+      "config": {
+        "id": "mamimi",
+        "name": "田中摩美々",
+        "asset_dir": "characters/mamimi/visuals/1030050010",
+        "stage_x": 0,
+        "stage_y": 0,
+        "stage_scale": 1,
+        "test_pose": "calm",
+        "poses": {
+          "calm": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          },
+          "neutral": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          }
+        },
+        "initial_pose": "calm",
+        "initial_body": "neutral"
+      },
+      "scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits."
+    },
+    "sakuya": {
+      "pass": true,
+      "checks": [
+        "Authored closed-mouth clip is used initially",
+        "Initial silent attachments match authored static clip",
+        "Every local bone matches original animation evaluation; no added breathing or offsets",
+        "Authored speaking mouth advances",
+        "Speaking mouth returns to authored zero phase and freezes",
+        "Post-speech attachments match authored speaking zero phase",
+        "Action starts at authored zero time",
+        "Authored nod uses independent gesture track",
+        "Available hello enters from the start",
+        "Original mesh has finite populated bounds",
+        "Existing official Pixi4.7 runtime is used"
+      ],
+      "boneError": 0,
+      "initialClosedAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close1"
+        }
+      ],
+      "postSpeechAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close1"
+        }
+      ],
+      "loopStart": null,
+      "relay": null,
+      "builtinDiagnosticsCompatible": true,
+      "diagnosticLimitation": null,
+      "nativeDiagnostics": {
+        "id": "sakuya",
+        "backend": "official-live-enza/Pixi4.7",
+        "shown": {
+          "body": "wait",
+          "face": "face_wait",
+          "eye": null,
+          "mouth": "lip_wait"
+        },
+        "tracks": [
+          {
+            "name": "wait",
+            "time": 1.9999999999999978,
+            "trackTime": 1.9999999999999978,
+            "alpha": 1,
+            "loop": true
+          },
+          {
+            "name": "face_wait",
+            "time": 0.8169656435643908,
+            "trackTime": 30.816666666666197,
+            "alpha": 0.99,
+            "loop": true
+          },
+          null,
+          null,
+          null,
+          {
+            "name": "lip_wait",
+            "time": 0,
+            "trackTime": 0,
+            "alpha": 0.99,
+            "loop": true
+          }
+        ],
+        "hip": {
+          "x": 68.34,
+          "y": 634.5550005544915,
+          "worldY": -9.234700144167732
+        },
+        "mouth": "mouth_close1",
+        "boneOverrides": 0,
+        "proceduralBreathing": false,
+        "events": [
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 1,
+            "name": "face_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait_s",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 2,
+            "name": "yes",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 0,
+            "name": "hello",
+            "entryTime": 0,
+            "loopStart": 3.7
+          },
+          {
+            "type": "loop",
+            "track": 0,
+            "name": "hello",
+            "loopStart": 3.7
+          },
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          }
+        ]
+      },
+      "bounds": {
+        "x": -223.31222534179688,
+        "y": -625.551513671875,
+        "width": 525.2406921386719,
+        "height": 1054.6382141113281
+      },
+      "motionBounds": {
+        "minX": -223.80638122558594,
+        "minY": -632.991943359375,
+        "maxX": 301.9420471191406,
+        "maxY": 429.4552307128906
+      },
+      "preview": {
+        "path": "characters/onboarding/previews/sakuya.png",
+        "sha256": "50919f03f6597723a720fd5fe3ed5b3c8f9ee6ed246134cb1bf82f2ef3341b42"
+      },
+      "config": {
+        "id": "sakuya",
+        "name": "白瀬咲耶",
+        "asset_dir": "characters/sakuya/visuals/1030060010",
+        "stage_x": 0,
+        "stage_y": 0,
+        "stage_scale": 1,
+        "test_pose": "calm",
+        "poses": {
+          "calm": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          },
+          "neutral": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          },
+          "entrance": {
+            "body": "hello",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          }
+        },
+        "initial_pose": "calm",
+        "initial_body": "neutral"
+      },
+      "scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits."
+    },
+    "yuika": {
+      "pass": true,
+      "checks": [
+        "Authored closed-mouth clip is used initially",
+        "Initial silent attachments match authored static clip",
+        "Authored loop_start executes after full intro",
+        "Every local bone matches original animation evaluation; no added breathing or offsets",
+        "Authored speaking mouth advances",
+        "Speaking mouth returns to authored zero phase and freezes",
+        "Post-speech attachments match authored speaking zero phase",
+        "Authored relay is used when leaving the tested action",
+        "Authored nod uses independent gesture track",
+        "Original mesh has finite populated bounds",
+        "Existing official Pixi4.7 runtime is used"
+      ],
+      "boneError": 0,
+      "initialClosedAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close1"
+        }
+      ],
+      "postSpeechAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close1"
+        }
+      ],
+      "loopStart": 3.6667,
+      "relay": "arm_down_L",
+      "builtinDiagnosticsCompatible": true,
+      "diagnosticLimitation": null,
+      "nativeDiagnostics": {
+        "id": "yuika",
+        "backend": "official-live-enza/Pixi4.7",
+        "shown": {
+          "body": "wait",
+          "face": "face_smile",
+          "eye": null,
+          "mouth": "lip_smile"
+        },
+        "tracks": [
+          {
+            "name": "wait",
+            "time": 4.6499666372934865,
+            "trackTime": 4.6499666372934865,
+            "alpha": 1,
+            "loop": true
+          },
+          {
+            "name": "face_smile",
+            "time": 0,
+            "trackTime": 19.71666666666683,
+            "alpha": 0.99,
+            "loop": true
+          },
+          null,
+          null,
+          null,
+          {
+            "name": "lip_smile",
+            "time": 0,
+            "trackTime": 0,
+            "alpha": 0.99,
+            "loop": true
+          }
+        ],
+        "hip": {
+          "x": -28.039133718576778,
+          "y": 406.982491095433,
+          "worldY": -64.88133769483903
+        },
+        "mouth": "mouth_close1",
+        "boneOverrides": 0,
+        "proceduralBreathing": false,
+        "events": [
+          {
+            "type": "start",
+            "track": 0,
+            "name": "smile1",
+            "entryTime": 0,
+            "loopStart": 3.6667
+          },
+          {
+            "type": "start",
+            "track": 1,
+            "name": "face_smile",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_smile_s",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "loop",
+            "track": 0,
+            "name": "smile1",
+            "loopStart": 3.6667
+          },
+          {
+            "type": "loop",
+            "track": 0,
+            "name": "smile1",
+            "loopStart": 3.6667
+          },
+          {
+            "type": "loop",
+            "track": 0,
+            "name": "smile1",
+            "loopStart": 3.6667
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_smile",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "loop",
+            "track": 0,
+            "name": "smile1",
+            "loopStart": 3.6667
+          },
+          {
+            "type": "relay",
+            "track": 0,
+            "from": "smile1",
+            "relay": "arm_down_L",
+            "to": "wait"
+          },
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 2,
+            "name": "yes",
+            "entryTime": 0,
+            "loopStart": null
+          }
+        ]
+      },
+      "bounds": {
+        "x": -200.63333129882812,
+        "y": -539.470458984375,
+        "width": 422.86224365234375,
+        "height": 928.0368957519531
+      },
+      "motionBounds": {
+        "minX": -290.2406005859375,
+        "minY": -549.770263671875,
+        "maxX": 276.2380676269531,
+        "maxY": 441.3468322753906
+      },
+      "preview": {
+        "path": "characters/onboarding/previews/yuika.png",
+        "sha256": "70a3dd9bd9141b00ea8b2496f39d7812f2ab276202895f99e977c76b221ab5c5"
+      },
+      "config": {
+        "id": "yuika",
+        "name": "三峰結華",
+        "asset_dir": "characters/yuika/visuals/1030070010",
+        "stage_x": 0,
+        "stage_y": 0,
+        "stage_scale": 1,
+        "test_pose": "friendly",
+        "poses": {
+          "friendly": {
+            "body": "smile1",
+            "face": "face_smile",
+            "mouth": "lip_smile",
+            "mouth_closed": "lip_smile_s"
+          },
+          "neutral": {
+            "body": "wait",
+            "face": "face_smile",
+            "mouth": "lip_smile",
+            "mouth_closed": "lip_smile_s"
+          }
+        },
+        "initial_pose": "friendly",
+        "initial_body": "neutral"
+      },
+      "scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits."
+    },
+    "kiriko": {
+      "pass": true,
+      "checks": [
+        "Authored closed-mouth clip is used initially",
+        "Initial silent attachments match authored static clip",
+        "Every local bone matches original animation evaluation; no added breathing or offsets",
+        "Authored speaking mouth advances",
+        "Speaking mouth returns to authored zero phase and freezes",
+        "Post-speech attachments match authored speaking zero phase",
+        "Action starts at authored zero time",
+        "Authored nod uses independent gesture track",
+        "Available hello enters from the start",
+        "Original mesh has finite populated bounds",
+        "Existing official Pixi4.7 runtime is used"
+      ],
+      "boneError": 0,
+      "initialClosedAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_nomal"
+        }
+      ],
+      "postSpeechAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_nomal"
+        }
+      ],
+      "loopStart": null,
+      "relay": null,
+      "builtinDiagnosticsCompatible": true,
+      "diagnosticLimitation": null,
+      "nativeDiagnostics": {
+        "id": "kiriko",
+        "backend": "official-live-enza/Pixi4.7",
+        "shown": {
+          "body": "wait",
+          "face": "face_wait",
+          "eye": null,
+          "mouth": "lip_wait"
+        },
+        "tracks": [
+          {
+            "name": "wait",
+            "time": 1.9999999999999978,
+            "trackTime": 1.9999999999999978,
+            "alpha": 1,
+            "loop": true
+          },
+          {
+            "name": "face_wait",
+            "time": 2.8166666666661975,
+            "trackTime": 30.816666666666197,
+            "alpha": 0.99,
+            "loop": true
+          },
+          null,
+          null,
+          null,
+          {
+            "name": "lip_wait",
+            "time": 0,
+            "trackTime": 0,
+            "alpha": 0.99,
+            "loop": true
+          }
+        ],
+        "hip": {
+          "x": -28.04,
+          "y": 82.23500047374617,
+          "worldY": -43.87640011369908
+        },
+        "mouth": "mouth_nomal",
+        "boneOverrides": 0,
+        "proceduralBreathing": false,
+        "events": [
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 1,
+            "name": "face_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait_s",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 2,
+            "name": "yes",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 0,
+            "name": "hello",
+            "entryTime": 0,
+            "loopStart": 4.5
+          },
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          }
+        ]
+      },
+      "bounds": {
+        "x": -249.4823760986328,
+        "y": -560.70068359375,
+        "width": 486.5691223144531,
+        "height": 938.9591674804688
+      },
+      "motionBounds": {
+        "minX": -265.8681945800781,
+        "minY": -562.3228149414062,
+        "maxX": 265.7635498046875,
+        "maxY": 378.64910888671875
+      },
+      "preview": {
+        "path": "characters/onboarding/previews/kiriko.png",
+        "sha256": "b901bc4e3f182b2c6fa16fe9d059b94d8286ea3a21b6e61e532c9ebd2fd2308d"
+      },
+      "config": {
+        "id": "kiriko",
+        "name": "幽谷霧子",
+        "asset_dir": "characters/kiriko/visuals/1030080010",
+        "stage_x": 0,
+        "stage_y": 0,
+        "stage_scale": 1,
+        "test_pose": "calm",
+        "poses": {
+          "calm": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          },
+          "neutral": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          },
+          "entrance": {
+            "body": "hello",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          }
+        },
+        "initial_pose": "calm",
+        "initial_body": "neutral"
+      },
+      "scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits."
+    },
+    "toru": {
+      "pass": true,
+      "checks": [
+        "Authored closed-mouth clip is used initially",
+        "Initial silent attachments match authored static clip",
+        "Every local bone matches original animation evaluation; no added breathing or offsets",
+        "Authored speaking mouth advances",
+        "Speaking mouth returns to authored zero phase and freezes",
+        "Post-speech attachments match authored speaking zero phase",
+        "Action starts at authored zero time",
+        "Authored nod uses independent gesture track",
+        "Original mesh has finite populated bounds",
+        "Existing official Pixi4.7 runtime is used"
+      ],
+      "boneError": 0,
+      "initialClosedAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close4"
+        }
+      ],
+      "postSpeechAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close1"
+        }
+      ],
+      "loopStart": null,
+      "relay": null,
+      "builtinDiagnosticsCompatible": true,
+      "diagnosticLimitation": null,
+      "nativeDiagnostics": {
+        "id": "toru",
+        "backend": "official-live-enza/Pixi4.7",
+        "shown": {
+          "body": "wait",
+          "face": "face_wait",
+          "eye": null,
+          "mouth": "lip_wait"
+        },
+        "tracks": [
+          {
+            "name": "wait",
+            "time": 6.3832668940227855,
+            "trackTime": 19.71666666666683,
+            "alpha": 1,
+            "loop": true
+          },
+          {
+            "name": "face_wait",
+            "time": 3.7166666666668284,
+            "trackTime": 19.71666666666683,
+            "alpha": 0.99,
+            "loop": true
+          },
+          null,
+          null,
+          null,
+          {
+            "name": "lip_wait",
+            "time": 0,
+            "trackTime": 0,
+            "alpha": 0.99,
+            "loop": true
+          }
+        ],
+        "hip": {
+          "x": 1.78,
+          "y": 53.0218347636111,
+          "worldY": 49.36252956768691
+        },
+        "mouth": "mouth_close1",
+        "boneOverrides": 0,
+        "proceduralBreathing": false,
+        "events": [
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 1,
+            "name": "face_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait_s",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 2,
+            "name": "yes",
+            "entryTime": 0,
+            "loopStart": null
+          }
+        ]
+      },
+      "bounds": {
+        "x": -171.7420196533203,
+        "y": -562.7420654296875,
+        "width": 377.01905822753906,
+        "height": 1051.0911254882812
+      },
+      "motionBounds": {
+        "minX": -173.62728881835938,
+        "minY": -566.2720947265625,
+        "maxX": 207.71853637695312,
+        "maxY": 488.4277038574219
+      },
+      "preview": {
+        "path": "characters/onboarding/previews/toru.png",
+        "sha256": "cfd51911e86dbc79a5fc53bce076af5f5ada2568bcb3569d319d0e45644e0dc6"
+      },
+      "config": {
+        "id": "toru",
+        "name": "浅倉透",
+        "asset_dir": "characters/toru/visuals/1030200010",
+        "stage_x": 0,
+        "stage_y": 0,
+        "stage_scale": 1,
+        "test_pose": "calm",
+        "poses": {
+          "calm": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          },
+          "neutral": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          }
+        },
+        "initial_pose": "calm",
+        "initial_body": "neutral"
+      },
+      "scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits."
+    },
+    "madoka": {
+      "pass": true,
+      "checks": [
+        "Authored closed-mouth clip is used initially",
+        "Initial silent attachments match authored static clip",
+        "Every local bone matches original animation evaluation; no added breathing or offsets",
+        "Authored speaking mouth advances",
+        "Speaking mouth returns to authored zero phase and freezes",
+        "Post-speech attachments match authored speaking zero phase",
+        "Action starts at authored zero time",
+        "Authored nod uses independent gesture track",
+        "Original mesh has finite populated bounds",
+        "Existing official Pixi4.7 runtime is used"
+      ],
+      "boneError": 0,
+      "initialClosedAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close1"
+        }
+      ],
+      "postSpeechAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close1"
+        }
+      ],
+      "loopStart": null,
+      "relay": null,
+      "builtinDiagnosticsCompatible": true,
+      "diagnosticLimitation": null,
+      "nativeDiagnostics": {
+        "id": "madoka",
+        "backend": "official-live-enza/Pixi4.7",
+        "shown": {
+          "body": "wait",
+          "face": "face_wait",
+          "eye": null,
+          "mouth": "lip_wait"
+        },
+        "tracks": [
+          {
+            "name": "wait",
+            "time": 6.3832668940227855,
+            "trackTime": 19.71666666666683,
+            "alpha": 1,
+            "loop": true
+          },
+          {
+            "name": "face_wait",
+            "time": 3.7166666666668284,
+            "trackTime": 19.71666666666683,
+            "alpha": 0.99,
+            "loop": true
+          },
+          null,
+          null,
+          null,
+          {
+            "name": "lip_wait",
+            "time": 0,
+            "trackTime": 0,
+            "alpha": 0.99,
+            "loop": true
+          }
+        ],
+        "hip": {
+          "x": 0,
+          "y": 27.008074424693454,
+          "worldY": 108.70548164308407
+        },
+        "mouth": "mouth_close1",
+        "boneOverrides": 0,
+        "proceduralBreathing": false,
+        "events": [
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 1,
+            "name": "face_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait_s",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 2,
+            "name": "yes",
+            "entryTime": 0,
+            "loopStart": null
+          }
+        ]
+      },
+      "bounds": {
+        "x": -163.19375610351562,
+        "y": -535.5230712890625,
+        "width": 320.7957000732422,
+        "height": 997.0230712890625
+      },
+      "motionBounds": {
+        "minX": -163.19386291503906,
+        "minY": -539.7217407226562,
+        "maxX": 158.8743896484375,
+        "maxY": 461.5
+      },
+      "preview": {
+        "path": "characters/onboarding/previews/madoka.png",
+        "sha256": "8541bd472ec7e86516628ebf3965ad6ccc49434202f5fc983a2cc67ca6600523"
+      },
+      "config": {
+        "id": "madoka",
+        "name": "樋口円香",
+        "asset_dir": "characters/madoka/visuals/1940210010",
+        "stage_x": 0,
+        "stage_y": 0,
+        "stage_scale": 1,
+        "test_pose": "calm",
+        "poses": {
+          "calm": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          },
+          "neutral": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          }
+        },
+        "initial_pose": "calm",
+        "initial_body": "neutral"
+      },
+      "scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits."
+    },
+    "koito": {
+      "pass": true,
+      "checks": [
+        "Authored closed-mouth clip is used initially",
+        "Initial silent attachments match authored static clip",
+        "Authored loop_start executes after full intro",
+        "Every local bone matches original animation evaluation; no added breathing or offsets",
+        "Authored speaking mouth advances",
+        "Speaking mouth returns to authored zero phase and freezes",
+        "Post-speech attachments match authored speaking zero phase",
+        "Authored relay is used when leaving the tested action",
+        "Authored nod uses independent gesture track",
+        "Original mesh has finite populated bounds",
+        "Existing official Pixi4.7 runtime is used"
+      ],
+      "boneError": 0,
+      "initialClosedAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close2"
+        }
+      ],
+      "postSpeechAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close1"
+        }
+      ],
+      "loopStart": 4.3333,
+      "relay": "arm_down_R1",
+      "builtinDiagnosticsCompatible": true,
+      "diagnosticLimitation": null,
+      "nativeDiagnostics": {
+        "id": "koito",
+        "backend": "official-live-enza/Pixi4.7",
+        "shown": {
+          "body": "wait",
+          "face": "face_smile",
+          "eye": null,
+          "mouth": "lip_smile"
+        },
+        "tracks": [
+          {
+            "name": "wait",
+            "time": 4.749966661135344,
+            "trackTime": 4.749966661135344,
+            "alpha": 1,
+            "loop": true
+          },
+          {
+            "name": "face_smile",
+            "time": 1.383167235056721,
+            "trackTime": 19.71666666666683,
+            "alpha": 0.99,
+            "loop": true
+          },
+          null,
+          null,
+          null,
+          {
+            "name": "lip_smile",
+            "time": 0,
+            "trackTime": 0,
+            "alpha": 0.99,
+            "loop": true
+          }
+        ],
+        "hip": {
+          "x": 0,
+          "y": 75.50869035386033,
+          "worldY": 82.82090317192288
+        },
+        "mouth": "mouth_close1",
+        "boneOverrides": 0,
+        "proceduralBreathing": false,
+        "events": [
+          {
+            "type": "start",
+            "track": 0,
+            "name": "smile1",
+            "entryTime": 0,
+            "loopStart": 4.3333
+          },
+          {
+            "type": "start",
+            "track": 1,
+            "name": "face_smile",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_smile_s",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "loop",
+            "track": 0,
+            "name": "smile1",
+            "loopStart": 4.3333
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_smile",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "relay",
+            "track": 0,
+            "from": "smile1",
+            "relay": "arm_down_R1",
+            "to": "wait"
+          },
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 2,
+            "name": "yes",
+            "entryTime": 0,
+            "loopStart": null
+          }
+        ]
+      },
+      "bounds": {
+        "x": -241.09718322753906,
+        "y": -485.5169982910156,
+        "width": 522.2341766357422,
+        "height": 916.7969970703125
+      },
+      "motionBounds": {
+        "minX": -246.90196228027344,
+        "minY": -503.02630615234375,
+        "maxX": 313.3227233886719,
+        "maxY": 431.2799987792969
+      },
+      "preview": {
+        "path": "characters/onboarding/previews/koito.png",
+        "sha256": "357ec2b1916752535b591991497da974fa72dfaac73c0f004a525be39e38a54a"
+      },
+      "config": {
+        "id": "koito",
+        "name": "福丸小糸",
+        "asset_dir": "characters/koito/visuals/1030220010",
+        "stage_x": 0,
+        "stage_y": 0,
+        "stage_scale": 1,
+        "test_pose": "friendly",
+        "poses": {
+          "friendly": {
+            "body": "smile1",
+            "face": "face_smile",
+            "mouth": "lip_smile",
+            "mouth_closed": "lip_smile_s"
+          },
+          "neutral": {
+            "body": "wait",
+            "face": "face_smile",
+            "mouth": "lip_smile",
+            "mouth_closed": "lip_smile_s"
+          }
+        },
+        "initial_pose": "friendly",
+        "initial_body": "neutral"
+      },
+      "scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits."
+    },
+    "hinana": {
+      "pass": true,
+      "checks": [
+        "Authored closed-mouth clip is used initially",
+        "Initial silent attachments match authored static clip",
+        "Every local bone matches original animation evaluation; no added breathing or offsets",
+        "Authored speaking mouth advances",
+        "Speaking mouth returns to authored zero phase and freezes",
+        "Post-speech attachments match authored speaking zero phase",
+        "Action starts at authored zero time",
+        "Authored nod uses independent gesture track",
+        "Original mesh has finite populated bounds",
+        "Existing official Pixi4.7 runtime is used"
+      ],
+      "boneError": 0,
+      "initialClosedAttachments": [
+        {
+          "slot": "mouth_close1",
+          "name": "mouth_close2"
+        }
+      ],
+      "postSpeechAttachments": [
+        {
+          "slot": "mouth_close1",
+          "name": "mouth_close2"
+        }
+      ],
+      "loopStart": null,
+      "relay": null,
+      "builtinDiagnosticsCompatible": false,
+      "diagnosticLimitation": "Existing optional diagnostics assumes hip/mouth names; use this rig-aware inspection. Production drawing does not call it.",
+      "nativeDiagnostics": null,
+      "bounds": {
+        "x": -260.86724853515625,
+        "y": -577.2569580078125,
+        "width": 472.8397979736328,
+        "height": 1024.4569702148438
+      },
+      "motionBounds": {
+        "minX": -261.0397033691406,
+        "minY": -577.9334716796875,
+        "maxX": 211.9873809814453,
+        "maxY": 447.20001220703125
+      },
+      "preview": {
+        "path": "characters/onboarding/previews/hinana.png",
+        "sha256": "9d6569c9bb10c417c7aa967a2204a9c964135a5eb917a4c02e01a757b4fb49ec"
+      },
+      "config": {
+        "id": "hinana",
+        "name": "市川雛菜",
+        "asset_dir": "characters/hinana/visuals/1030230010",
+        "stage_x": 0,
+        "stage_y": 0,
+        "stage_scale": 1,
+        "test_pose": "shy",
+        "poses": {
+          "shy": {
+            "body": "wait",
+            "face": "face_shy",
+            "mouth": "lip_shy",
+            "mouth_closed": "lip_shy_s"
+          },
+          "neutral": {
+            "body": "wait",
+            "face": "face_shy",
+            "mouth": "lip_shy",
+            "mouth_closed": "lip_shy_s"
+          }
+        },
+        "initial_pose": "shy",
+        "initial_body": "neutral"
+      },
+      "scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits."
+    },
+    "nichika": {
+      "pass": true,
+      "checks": [
+        "Authored closed-mouth clip is used initially",
+        "Initial silent attachments match authored static clip",
+        "Every local bone matches original animation evaluation; no added breathing or offsets",
+        "Authored speaking mouth advances",
+        "Speaking mouth returns to authored zero phase and freezes",
+        "Post-speech attachments match authored speaking zero phase",
+        "Action starts at authored zero time",
+        "Authored nod uses independent gesture track",
+        "Original mesh has finite populated bounds",
+        "Existing official Pixi4.7 runtime is used"
+      ],
+      "boneError": 0,
+      "initialClosedAttachments": [
+        {
+          "slot": "mouth_close1",
+          "name": "mouth_close1"
+        }
+      ],
+      "postSpeechAttachments": [
+        {
+          "slot": "mouth_close1",
+          "name": "mouth_close1"
+        }
+      ],
+      "loopStart": null,
+      "relay": null,
+      "builtinDiagnosticsCompatible": false,
+      "diagnosticLimitation": "Existing optional diagnostics assumes hip/mouth names; use this rig-aware inspection. Production drawing does not call it.",
+      "nativeDiagnostics": null,
+      "bounds": {
+        "x": -179.8979949951172,
+        "y": -538.7929077148438,
+        "width": 358.1996765136719,
+        "height": 955.3128967285156
+      },
+      "motionBounds": {
+        "minX": -184.68927001953125,
+        "minY": -540.3221435546875,
+        "maxX": 183.79222106933594,
+        "maxY": 416.5199890136719
+      },
+      "preview": {
+        "path": "characters/onboarding/previews/nichika.png",
+        "sha256": "477ce8b9c267b755fea47b2762cb1c8eb03cd14278ed71d9e8382b2b5e7f9cba"
+      },
+      "config": {
+        "id": "nichika",
+        "name": "七草にちか",
+        "asset_dir": "characters/nichika/visuals/1030240010",
+        "stage_x": 0,
+        "stage_y": 0,
+        "stage_scale": 1,
+        "test_pose": "calm",
+        "poses": {
+          "calm": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          },
+          "neutral": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          }
+        },
+        "initial_pose": "calm",
+        "initial_body": "neutral"
+      },
+      "scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits."
+    },
+    "mikoto": {
+      "pass": true,
+      "checks": [
+        "Authored closed-mouth clip is used initially",
+        "Initial silent attachments match authored static clip",
+        "Authored loop_start executes after full intro",
+        "Every local bone matches original animation evaluation; no added breathing or offsets",
+        "Authored speaking mouth advances",
+        "Speaking mouth returns to authored zero phase and freezes",
+        "Post-speech attachments match authored speaking zero phase",
+        "Authored relay is used when leaving the tested action",
+        "Authored nod uses independent gesture track",
+        "Original mesh has finite populated bounds",
+        "Existing official Pixi4.7 runtime is used"
+      ],
+      "boneError": 0,
+      "initialClosedAttachments": [
+        {
+          "slot": "mouth_open",
+          "name": "mouth_close1"
+        }
+      ],
+      "postSpeechAttachments": [
+        {
+          "slot": "mouth_open",
+          "name": "mouth_close1"
+        }
+      ],
+      "loopStart": 3.3333,
+      "relay": "arm_down",
+      "builtinDiagnosticsCompatible": false,
+      "diagnosticLimitation": "Existing optional diagnostics assumes hip/mouth names; use this rig-aware inspection. Production drawing does not call it.",
+      "nativeDiagnostics": null,
+      "bounds": {
+        "x": -222.7098846435547,
+        "y": -610.2782592773438,
+        "width": 417.51295471191406,
+        "height": 1058.5188293457031
+      },
+      "motionBounds": {
+        "minX": -269.7304992675781,
+        "minY": -617.699951171875,
+        "maxX": 241.89898681640625,
+        "maxY": 449.6258850097656
+      },
+      "preview": {
+        "path": "characters/onboarding/previews/mikoto.png",
+        "sha256": "84c2ab85b10230d2195823b0206237c8ab0691b68fbca3941b7f6b23ee2c01c9"
+      },
+      "config": {
+        "id": "mikoto",
+        "name": "緋田美琴",
+        "asset_dir": "characters/mikoto/visuals/1030250010",
+        "stage_x": 0,
+        "stage_y": 0,
+        "stage_scale": 1,
+        "test_pose": "friendly",
+        "poses": {
+          "friendly": {
+            "body": "smile1",
+            "face": "face_smile1",
+            "mouth": "lip_smile1",
+            "mouth_closed": "lip_smile1_s"
+          },
+          "neutral": {
+            "body": "wait",
+            "face": "face_smile1",
+            "mouth": "lip_smile1",
+            "mouth_closed": "lip_smile1_s"
+          }
+        },
+        "initial_pose": "friendly",
+        "initial_body": "neutral"
+      },
+      "scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits."
+    },
+    "asahi": {
+      "pass": true,
+      "checks": [
+        "Authored closed-mouth clip is used initially",
+        "Initial silent attachments match authored static clip",
+        "Every local bone matches original animation evaluation; no added breathing or offsets",
+        "Authored speaking mouth advances",
+        "Speaking mouth returns to authored zero phase and freezes",
+        "Post-speech attachments match authored speaking zero phase",
+        "Action starts at authored zero time",
+        "Authored nod uses independent gesture track",
+        "Original mesh has finite populated bounds",
+        "Existing official Pixi4.7 runtime is used"
+      ],
+      "boneError": 0,
+      "initialClosedAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close"
+        }
+      ],
+      "postSpeechAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close"
+        }
+      ],
+      "loopStart": null,
+      "relay": null,
+      "builtinDiagnosticsCompatible": true,
+      "diagnosticLimitation": null,
+      "nativeDiagnostics": {
+        "id": "asahi",
+        "backend": "official-live-enza/Pixi4.7",
+        "shown": {
+          "body": "wait",
+          "face": "face_wait",
+          "eye": null,
+          "mouth": "lip_wait"
+        },
+        "tracks": [
+          {
+            "name": "wait",
+            "time": 3.716766325632893,
+            "trackTime": 19.71666666666683,
+            "alpha": 1,
+            "loop": true
+          },
+          {
+            "name": "face_wait",
+            "time": 3.050166098276936,
+            "trackTime": 19.71666666666683,
+            "alpha": 0.99,
+            "loop": true
+          },
+          null,
+          null,
+          null,
+          {
+            "name": "lip_wait",
+            "time": 0,
+            "trackTime": 0,
+            "alpha": 0.99,
+            "loop": true
+          }
+        ],
+        "hip": {
+          "x": -0.51,
+          "y": 277.1269199643171,
+          "worldY": 61.07833920856393
+        },
+        "mouth": "mouth_close",
+        "boneOverrides": 0,
+        "proceduralBreathing": false,
+        "events": [
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 1,
+            "name": "face_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait_s",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 2,
+            "name": "yes",
+            "entryTime": 0,
+            "loopStart": null
+          }
+        ]
+      },
+      "bounds": {
+        "x": -193.5047149658203,
+        "y": -508.78857421875,
+        "width": 401.7967529296875,
+        "height": 938.8999938964844
+      },
+      "motionBounds": {
+        "minX": -198.07803344726562,
+        "minY": -511.8632507324219,
+        "maxX": 211.37945556640625,
+        "maxY": 430.1577453613281
+      },
+      "preview": {
+        "path": "characters/onboarding/previews/asahi.png",
+        "sha256": "9c0cf04c5297672a0f2be5e9d699e696237b86405b50e8826cf0b31219cca381"
+      },
+      "config": {
+        "id": "asahi",
+        "name": "芹沢あさひ",
+        "asset_dir": "characters/asahi/visuals/1030170010",
+        "stage_x": 0,
+        "stage_y": 0,
+        "stage_scale": 1,
+        "test_pose": "calm",
+        "poses": {
+          "calm": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          },
+          "neutral": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          }
+        },
+        "initial_pose": "calm",
+        "initial_body": "neutral"
+      },
+      "scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits."
+    },
+    "fuyuko": {
+      "pass": true,
+      "checks": [
+        "Authored closed-mouth clip is used initially",
+        "Initial silent attachments match authored static clip",
+        "Authored loop_start executes after full intro",
+        "Every local bone matches original animation evaluation; no added breathing or offsets",
+        "Authored speaking mouth advances",
+        "Speaking mouth returns to authored zero phase and freezes",
+        "Post-speech attachments match authored speaking zero phase",
+        "Authored relay is used when leaving the tested action",
+        "Authored nod uses independent gesture track",
+        "Available hello enters from the start",
+        "Original mesh has finite populated bounds",
+        "Existing official Pixi4.7 runtime is used"
+      ],
+      "boneError": 0,
+      "initialClosedAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close"
+        }
+      ],
+      "postSpeechAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close"
+        }
+      ],
+      "loopStart": 1.3333,
+      "relay": "arm_down_R",
+      "builtinDiagnosticsCompatible": true,
+      "diagnosticLimitation": null,
+      "nativeDiagnostics": {
+        "id": "fuyuko",
+        "backend": "official-live-enza/Pixi4.7",
+        "shown": {
+          "body": "wait",
+          "face": "face_smile",
+          "eye": null,
+          "mouth": "lip_smile"
+        },
+        "tracks": [
+          {
+            "name": "wait",
+            "time": 1.4999999880790706,
+            "trackTime": 1.4999999880790706,
+            "alpha": 1,
+            "loop": true
+          },
+          {
+            "name": "face_smile",
+            "time": 2.8166666666661975,
+            "trackTime": 30.816666666666197,
+            "alpha": 0.99,
+            "loop": true
+          },
+          null,
+          null,
+          null,
+          {
+            "name": "lip_smile",
+            "time": 0,
+            "trackTime": 0,
+            "alpha": 0.99,
+            "loop": true
+          }
+        ],
+        "hip": {
+          "x": 3.03,
+          "y": 222.62872243644952,
+          "worldY": -26.857180609112277
+        },
+        "mouth": "mouth_close",
+        "boneOverrides": 0,
+        "proceduralBreathing": false,
+        "events": [
+          {
+            "type": "start",
+            "track": 0,
+            "name": "smile1",
+            "entryTime": 0,
+            "loopStart": 1.3333
+          },
+          {
+            "type": "start",
+            "track": 1,
+            "name": "face_smile",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_smile_s",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "loop",
+            "track": 0,
+            "name": "smile1",
+            "loopStart": 1.3333
+          },
+          {
+            "type": "loop",
+            "track": 0,
+            "name": "smile1",
+            "loopStart": 1.3333
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_smile",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "relay",
+            "track": 0,
+            "from": "smile1",
+            "relay": "arm_down_R",
+            "to": "wait"
+          },
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 2,
+            "name": "yes",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 0,
+            "name": "hello",
+            "entryTime": 0,
+            "loopStart": 1.3333
+          },
+          {
+            "type": "loop",
+            "track": 0,
+            "name": "hello",
+            "loopStart": 1.3333
+          },
+          {
+            "type": "relay",
+            "track": 0,
+            "from": "hello",
+            "relay": "arm_down_R3",
+            "to": "wait"
+          },
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          }
+        ]
+      },
+      "bounds": {
+        "x": -350.57061767578125,
+        "y": -559.5494995117188,
+        "width": 634.63671875,
+        "height": 982.92236328125
+      },
+      "motionBounds": {
+        "minX": -358.39215087890625,
+        "minY": -580.3984375,
+        "maxX": 364.77581787109375,
+        "maxY": 427.1702880859375
+      },
+      "preview": {
+        "path": "characters/onboarding/previews/fuyuko.png",
+        "sha256": "9f529326d9182a94b049ae04507de5124cccaa3f6c5c1bc27ec7c1709f390c79"
+      },
+      "config": {
+        "id": "fuyuko",
+        "name": "黛冬優子",
+        "asset_dir": "characters/fuyuko/visuals/1030180010",
+        "stage_x": 0,
+        "stage_y": 0,
+        "stage_scale": 1,
+        "test_pose": "friendly",
+        "poses": {
+          "friendly": {
+            "body": "smile1",
+            "face": "face_smile",
+            "mouth": "lip_smile",
+            "mouth_closed": "lip_smile_s"
+          },
+          "neutral": {
+            "body": "wait",
+            "face": "face_smile",
+            "mouth": "lip_smile",
+            "mouth_closed": "lip_smile_s"
+          },
+          "entrance": {
+            "body": "hello",
+            "face": "face_smile",
+            "mouth": "lip_smile",
+            "mouth_closed": "lip_smile_s"
+          }
+        },
+        "initial_pose": "friendly",
+        "initial_body": "neutral"
+      },
+      "scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits."
+    },
+    "mei": {
+      "pass": true,
+      "checks": [
+        "Authored closed-mouth clip is used initially",
+        "Initial silent attachments match authored static clip",
+        "Every local bone matches original animation evaluation; no added breathing or offsets",
+        "Authored speaking mouth advances",
+        "Speaking mouth returns to authored zero phase and freezes",
+        "Post-speech attachments match authored speaking zero phase",
+        "Action starts at authored zero time",
+        "Authored nod uses independent gesture track",
+        "Original mesh has finite populated bounds",
+        "Existing official Pixi4.7 runtime is used"
+      ],
+      "boneError": 0,
+      "initialClosedAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close2"
+        }
+      ],
+      "postSpeechAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close2"
+        }
+      ],
+      "loopStart": null,
+      "relay": null,
+      "builtinDiagnosticsCompatible": true,
+      "diagnosticLimitation": null,
+      "nativeDiagnostics": {
+        "id": "mei",
+        "backend": "official-live-enza/Pixi4.7",
+        "shown": {
+          "body": "wait",
+          "face": "face_shy",
+          "eye": null,
+          "mouth": "lip_shy"
+        },
+        "tracks": [
+          {
+            "name": "wait",
+            "time": 3.716766325632893,
+            "trackTime": 19.71666666666683,
+            "alpha": 1,
+            "loop": true
+          },
+          {
+            "name": "face_shy",
+            "time": 1.383167235056721,
+            "trackTime": 19.71666666666683,
+            "alpha": 0.99,
+            "loop": true
+          },
+          null,
+          null,
+          null,
+          {
+            "name": "lip_shy",
+            "time": 0,
+            "trackTime": 0,
+            "alpha": 0.99,
+            "loop": true
+          }
+        ],
+        "hip": {
+          "x": -6,
+          "y": 123.50445518532642,
+          "worldY": 93.7808416518152
+        },
+        "mouth": "mouth_close2",
+        "boneOverrides": 0,
+        "proceduralBreathing": false,
+        "events": [
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 1,
+            "name": "face_shy",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_shy_s",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_shy",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 2,
+            "name": "yes",
+            "entryTime": 0,
+            "loopStart": null
+          }
+        ]
+      },
+      "bounds": {
+        "x": -223.14878845214844,
+        "y": -549.7971801757812,
+        "width": 526.0033721923828,
+        "height": 1017.7917175292969
+      },
+      "motionBounds": {
+        "minX": -224.18283081054688,
+        "minY": -551.412353515625,
+        "maxX": 311.905029296875,
+        "maxY": 468.0177307128906
+      },
+      "preview": {
+        "path": "characters/onboarding/previews/mei.png",
+        "sha256": "b1a1976377c38799bfc7d58e1362149366827b78d998d2796501e8e72079e248"
+      },
+      "config": {
+        "id": "mei",
+        "name": "和泉愛依",
+        "asset_dir": "characters/mei/visuals/1030190010",
+        "stage_x": 0,
+        "stage_y": 0,
+        "stage_scale": 1,
+        "test_pose": "shy",
+        "poses": {
+          "shy": {
+            "body": "wait",
+            "face": "face_shy",
+            "mouth": "lip_shy",
+            "mouth_closed": "lip_shy_s"
+          },
+          "neutral": {
+            "body": "wait",
+            "face": "face_shy",
+            "mouth": "lip_shy",
+            "mouth_closed": "lip_shy_s"
+          }
+        },
+        "initial_pose": "shy",
+        "initial_body": "neutral"
+      },
+      "scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits."
+    },
+    "kaho": {
+      "pass": true,
+      "checks": [
+        "Authored closed-mouth clip is used initially",
+        "Initial silent attachments match authored static clip",
+        "Every local bone matches original animation evaluation; no added breathing or offsets",
+        "Authored speaking mouth advances",
+        "Speaking mouth returns to authored zero phase and freezes",
+        "Post-speech attachments match authored speaking zero phase",
+        "Action starts at authored zero time",
+        "Authored nod uses independent gesture track",
+        "Original mesh has finite populated bounds",
+        "Existing official Pixi4.7 runtime is used"
+      ],
+      "boneError": 0,
+      "initialClosedAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close1"
+        }
+      ],
+      "postSpeechAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close1"
+        }
+      ],
+      "loopStart": null,
+      "relay": null,
+      "builtinDiagnosticsCompatible": true,
+      "diagnosticLimitation": null,
+      "nativeDiagnostics": {
+        "id": "kaho",
+        "backend": "official-live-enza/Pixi4.7",
+        "shown": {
+          "body": "wait",
+          "face": "face_wait",
+          "eye": null,
+          "mouth": "lip_wait"
+        },
+        "tracks": [
+          {
+            "name": "wait",
+            "time": 3.7166666666668284,
+            "trackTime": 19.71666666666683,
+            "alpha": 1,
+            "loop": true
+          },
+          {
+            "name": "face_wait",
+            "time": 3.050166098276936,
+            "trackTime": 19.71666666666683,
+            "alpha": 0.99,
+            "loop": true
+          },
+          null,
+          null,
+          null,
+          {
+            "name": "lip_wait",
+            "time": 0,
+            "trackTime": 0,
+            "alpha": 0.99,
+            "loop": true
+          }
+        ],
+        "hip": {
+          "x": 0,
+          "y": -2.2640676572680976,
+          "worldY": -29.340864438828334
+        },
+        "mouth": "mouth_close1",
+        "boneOverrides": 0,
+        "proceduralBreathing": false,
+        "events": [
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 1,
+            "name": "face_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait_s",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 2,
+            "name": "yes",
+            "entryTime": 0,
+            "loopStart": null
+          }
+        ]
+      },
+      "bounds": {
+        "x": -322.046142578125,
+        "y": -575.9684448242188,
+        "width": 617.8496704101562,
+        "height": 915.1069030761719
+      },
+      "motionBounds": {
+        "minX": -325.102294921875,
+        "minY": -577.7568969726562,
+        "maxX": 298.09600830078125,
+        "maxY": 339.4084167480469
+      },
+      "preview": {
+        "path": "characters/onboarding/previews/kaho.png",
+        "sha256": "4484d46e8f2e92c8d00ac396db8b57da102010bdcb01f95e610d53b74fb257eb"
+      },
+      "config": {
+        "id": "kaho",
+        "name": "小宮果穂",
+        "asset_dir": "characters/kaho/visuals/1030090010",
+        "stage_x": 0,
+        "stage_y": 0,
+        "stage_scale": 1,
+        "test_pose": "calm",
+        "poses": {
+          "calm": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          },
+          "neutral": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          }
+        },
+        "initial_pose": "calm",
+        "initial_body": "neutral"
+      },
+      "scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits."
+    },
+    "chiyoko": {
+      "pass": true,
+      "checks": [
+        "Authored closed-mouth clip is used initially",
+        "Initial silent attachments match authored static clip",
+        "Every local bone matches original animation evaluation; no added breathing or offsets",
+        "Authored speaking mouth advances",
+        "Speaking mouth returns to authored zero phase and freezes",
+        "Post-speech attachments match authored speaking zero phase",
+        "Action starts at authored zero time",
+        "Authored nod uses independent gesture track",
+        "Available hello enters from the start",
+        "Original mesh has finite populated bounds",
+        "Existing official Pixi4.7 runtime is used"
+      ],
+      "boneError": 0,
+      "initialClosedAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_normal2"
+        }
+      ],
+      "postSpeechAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close"
+        }
+      ],
+      "loopStart": null,
+      "relay": null,
+      "builtinDiagnosticsCompatible": true,
+      "diagnosticLimitation": null,
+      "nativeDiagnostics": {
+        "id": "chiyoko",
+        "backend": "official-live-enza/Pixi4.7",
+        "shown": {
+          "body": "wait",
+          "face": "face_wait",
+          "eye": null,
+          "mouth": "lip_wait"
+        },
+        "tracks": [
+          {
+            "name": "wait",
+            "time": 1.9999999999999978,
+            "trackTime": 1.9999999999999978,
+            "alpha": 1,
+            "loop": true
+          },
+          {
+            "name": "face_wait",
+            "time": 0.5163672606145617,
+            "trackTime": 30.816666666666197,
+            "alpha": 0.99,
+            "loop": true
+          },
+          null,
+          null,
+          null,
+          {
+            "name": "lip_wait",
+            "time": 0,
+            "trackTime": 0,
+            "alpha": 0.99,
+            "loop": true
+          }
+        ],
+        "hip": {
+          "x": 72.88,
+          "y": 1532.47,
+          "worldY": 47.431900000000155
+        },
+        "mouth": "mouth_close",
+        "boneOverrides": 0,
+        "proceduralBreathing": false,
+        "events": [
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 1,
+            "name": "face_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait_s",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 2,
+            "name": "yes",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 0,
+            "name": "hello",
+            "entryTime": 0,
+            "loopStart": 4.1667
+          },
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          }
+        ]
+      },
+      "bounds": {
+        "x": -299.4750671386719,
+        "y": -495.4454345703125,
+        "width": 625.9747314453125,
+        "height": 895.3467712402344
+      },
+      "motionBounds": {
+        "minX": -303.8696594238281,
+        "minY": -503.73980712890625,
+        "maxX": 335.48468017578125,
+        "maxY": 400.5757751464844
+      },
+      "preview": {
+        "path": "characters/onboarding/previews/chiyoko.png",
+        "sha256": "ba0c8b5d6feebcaf31598f778cc92dda5c69205c214940bda90265a1f995e588"
+      },
+      "config": {
+        "id": "chiyoko",
+        "name": "園田智代子",
+        "asset_dir": "characters/chiyoko/visuals/1030100010",
+        "stage_x": 0,
+        "stage_y": 0,
+        "stage_scale": 1,
+        "test_pose": "calm",
+        "poses": {
+          "calm": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          },
+          "neutral": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          },
+          "entrance": {
+            "body": "hello",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          }
+        },
+        "initial_pose": "calm",
+        "initial_body": "neutral"
+      },
+      "scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits."
+    },
+    "juri": {
+      "pass": true,
+      "checks": [
+        "Authored closed-mouth clip is used initially",
+        "Initial silent attachments match authored static clip",
+        "Every local bone matches original animation evaluation; no added breathing or offsets",
+        "Authored speaking mouth advances",
+        "Speaking mouth returns to authored zero phase and freezes",
+        "Post-speech attachments match authored speaking zero phase",
+        "Action starts at authored zero time",
+        "Authored nod uses independent gesture track",
+        "Available hello enters from the start",
+        "Original mesh has finite populated bounds",
+        "Existing official Pixi4.7 runtime is used"
+      ],
+      "boneError": 0,
+      "initialClosedAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close"
+        }
+      ],
+      "postSpeechAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close"
+        }
+      ],
+      "loopStart": null,
+      "relay": null,
+      "builtinDiagnosticsCompatible": true,
+      "diagnosticLimitation": null,
+      "nativeDiagnostics": {
+        "id": "juri",
+        "backend": "official-live-enza/Pixi4.7",
+        "shown": {
+          "body": "wait",
+          "face": "face_wait",
+          "eye": null,
+          "mouth": "lip_wait"
+        },
+        "tracks": [
+          {
+            "name": "wait",
+            "time": 1.9999999999999978,
+            "trackTime": 1.9999999999999978,
+            "alpha": 1,
+            "loop": true
+          },
+          {
+            "name": "face_wait",
+            "time": 2.8166666666661975,
+            "trackTime": 30.816666666666197,
+            "alpha": 0.99,
+            "loop": true
+          },
+          null,
+          null,
+          null,
+          {
+            "name": "lip_wait",
+            "time": 0,
+            "trackTime": 0,
+            "alpha": 0.99,
+            "loop": true
+          }
+        ],
+        "hip": {
+          "x": 72.44,
+          "y": -103.81,
+          "worldY": 80.88499999999998
+        },
+        "mouth": "mouth_close",
+        "boneOverrides": 0,
+        "proceduralBreathing": false,
+        "events": [
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 1,
+            "name": "face_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait_s",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 2,
+            "name": "yes",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 0,
+            "name": "hello",
+            "entryTime": 0,
+            "loopStart": 4.1667
+          },
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          }
+        ]
+      },
+      "bounds": {
+        "x": -192.54141235351562,
+        "y": -555.6966552734375,
+        "width": 397.55738830566406,
+        "height": 1000.396728515625
+      },
+      "motionBounds": {
+        "minX": -195.84823608398438,
+        "minY": -565.9800415039062,
+        "maxX": 225.7064208984375,
+        "maxY": 444.7000732421875
+      },
+      "preview": {
+        "path": "characters/onboarding/previews/juri.png",
+        "sha256": "fb922136b54b34705b33a606cd3d6c643407ac759ccad17d5f0a0f253b223b10"
+      },
+      "config": {
+        "id": "juri",
+        "name": "西城樹里",
+        "asset_dir": "characters/juri/visuals/1030110010",
+        "stage_x": 0,
+        "stage_y": 0,
+        "stage_scale": 1,
+        "test_pose": "calm",
+        "poses": {
+          "calm": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          },
+          "neutral": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          },
+          "entrance": {
+            "body": "hello",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          }
+        },
+        "initial_pose": "calm",
+        "initial_body": "neutral"
+      },
+      "scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits."
+    },
+    "rinze": {
+      "pass": true,
+      "checks": [
+        "Authored closed-mouth clip is used initially",
+        "Initial silent attachments match authored static clip",
+        "Every local bone matches original animation evaluation; no added breathing or offsets",
+        "Authored speaking mouth advances",
+        "Speaking mouth returns to authored zero phase and freezes",
+        "Post-speech attachments match authored speaking zero phase",
+        "Action starts at authored zero time",
+        "Authored nod uses independent gesture track",
+        "Available hello enters from the start",
+        "Original mesh has finite populated bounds",
+        "Existing official Pixi4.7 runtime is used"
+      ],
+      "boneError": 0,
+      "initialClosedAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close3"
+        }
+      ],
+      "postSpeechAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close3"
+        }
+      ],
+      "loopStart": null,
+      "relay": null,
+      "builtinDiagnosticsCompatible": true,
+      "diagnosticLimitation": null,
+      "nativeDiagnostics": {
+        "id": "rinze",
+        "backend": "official-live-enza/Pixi4.7",
+        "shown": {
+          "body": "wait",
+          "face": "face_wait",
+          "eye": null,
+          "mouth": "lip_wait"
+        },
+        "tracks": [
+          {
+            "name": "wait",
+            "time": 1.9999999999999978,
+            "trackTime": 1.9999999999999978,
+            "alpha": 1,
+            "loop": true
+          },
+          {
+            "name": "face_wait",
+            "time": 0.8169656435643908,
+            "trackTime": 30.816666666666197,
+            "alpha": 0.99,
+            "loop": true
+          },
+          null,
+          null,
+          null,
+          {
+            "name": "lip_wait",
+            "time": 0,
+            "trackTime": 0,
+            "alpha": 0.99,
+            "loop": true
+          }
+        ],
+        "hip": {
+          "x": -41.54,
+          "y": -590.72,
+          "worldY": 134.66559999999998
+        },
+        "mouth": "mouth_close3",
+        "boneOverrides": 0,
+        "proceduralBreathing": false,
+        "events": [
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 1,
+            "name": "face_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait_s",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 2,
+            "name": "yes",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 0,
+            "name": "hello",
+            "entryTime": 0,
+            "loopStart": 4.3333
+          },
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          }
+        ]
+      },
+      "bounds": {
+        "x": -178.97959899902344,
+        "y": -523.0224609375,
+        "width": 357.37646484375,
+        "height": 926.5069885253906
+      },
+      "motionBounds": {
+        "minX": -193.95018005371094,
+        "minY": -537.1403198242188,
+        "maxX": 186.78155517578125,
+        "maxY": 420.4627685546875
+      },
+      "preview": {
+        "path": "characters/onboarding/previews/rinze.png",
+        "sha256": "1576a29633e534347796bb38efd86ac1418d37d30cc131afd3c1bb295d34c892"
+      },
+      "config": {
+        "id": "rinze",
+        "name": "杜野凛世",
+        "asset_dir": "characters/rinze/visuals/1030120010",
+        "stage_x": 0,
+        "stage_y": 0,
+        "stage_scale": 1,
+        "test_pose": "calm",
+        "poses": {
+          "calm": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          },
+          "neutral": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          },
+          "entrance": {
+            "body": "hello",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          }
+        },
+        "initial_pose": "calm",
+        "initial_body": "neutral"
+      },
+      "scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits."
+    },
+    "natsuha": {
+      "pass": true,
+      "checks": [
+        "Authored closed-mouth clip is used initially",
+        "Initial silent attachments match authored static clip",
+        "Every local bone matches original animation evaluation; no added breathing or offsets",
+        "Authored speaking mouth advances",
+        "Speaking mouth returns to authored zero phase and freezes",
+        "Post-speech attachments match authored speaking zero phase",
+        "Action starts at authored zero time",
+        "Authored nod uses independent gesture track",
+        "Available hello enters from the start",
+        "Original mesh has finite populated bounds",
+        "Existing official Pixi4.7 runtime is used"
+      ],
+      "boneError": 0,
+      "initialClosedAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close1"
+        }
+      ],
+      "postSpeechAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close1"
+        }
+      ],
+      "loopStart": null,
+      "relay": null,
+      "builtinDiagnosticsCompatible": true,
+      "diagnosticLimitation": null,
+      "nativeDiagnostics": {
+        "id": "natsuha",
+        "backend": "official-live-enza/Pixi4.7",
+        "shown": {
+          "body": "wait",
+          "face": "face_wait",
+          "eye": null,
+          "mouth": "lip_wait"
+        },
+        "tracks": [
+          {
+            "name": "wait",
+            "time": 1.9999999999999978,
+            "trackTime": 1.9999999999999978,
+            "alpha": 1,
+            "loop": true
+          },
+          {
+            "name": "face_wait",
+            "time": 2.8166666666661975,
+            "trackTime": 30.816666666666197,
+            "alpha": 0.99,
+            "loop": true
+          },
+          null,
+          null,
+          null,
+          {
+            "name": "lip_wait",
+            "time": 0,
+            "trackTime": 0,
+            "alpha": 0.99,
+            "loop": true
+          }
+        ],
+        "hip": {
+          "x": 22.52,
+          "y": 56.58,
+          "worldY": -9.271250149341004
+        },
+        "mouth": "mouth_close1",
+        "boneOverrides": 0,
+        "proceduralBreathing": false,
+        "events": [
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 1,
+            "name": "face_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait_s",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 2,
+            "name": "yes",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 0,
+            "name": "hello",
+            "entryTime": 0,
+            "loopStart": 3.8333
+          },
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          }
+        ]
+      },
+      "bounds": {
+        "x": -277.37579345703125,
+        "y": -593.818115234375,
+        "width": 601.4808044433594,
+        "height": 1016.0245666503906
+      },
+      "motionBounds": {
+        "minX": -284.67132568359375,
+        "minY": -605.13427734375,
+        "maxX": 325.8004455566406,
+        "maxY": 423.4301452636719
+      },
+      "preview": {
+        "path": "characters/onboarding/previews/natsuha.png",
+        "sha256": "dacac92e7a6cebac17b5124c62ead01c0e6955c739e3c5f09152a4dba11c9709"
+      },
+      "config": {
+        "id": "natsuha",
+        "name": "有栖川夏葉",
+        "asset_dir": "characters/natsuha/visuals/1030130010",
+        "stage_x": 0,
+        "stage_y": 0,
+        "stage_scale": 1,
+        "test_pose": "calm",
+        "poses": {
+          "calm": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          },
+          "neutral": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          },
+          "entrance": {
+            "body": "hello",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          }
+        },
+        "initial_pose": "calm",
+        "initial_body": "neutral"
+      },
+      "scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits."
+    },
+    "amana": {
+      "pass": true,
+      "checks": [
+        "Authored closed-mouth clip is used initially",
+        "Initial silent attachments match authored static clip",
+        "Authored loop_start executes after full intro",
+        "Every local bone matches original animation evaluation; no added breathing or offsets",
+        "Authored speaking mouth advances",
+        "Speaking mouth returns to authored zero phase and freezes",
+        "Post-speech attachments match authored speaking zero phase",
+        "Authored relay is used when leaving the tested action",
+        "Authored nod uses independent gesture track",
+        "Available hello enters from the start",
+        "Original mesh has finite populated bounds",
+        "Existing official Pixi4.7 runtime is used"
+      ],
+      "boneError": 0,
+      "initialClosedAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close"
+        }
+      ],
+      "postSpeechAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close"
+        }
+      ],
+      "loopStart": 3.1667,
+      "relay": "arm_down_L4",
+      "builtinDiagnosticsCompatible": true,
+      "diagnosticLimitation": null,
+      "nativeDiagnostics": {
+        "id": "amana",
+        "backend": "official-live-enza/Pixi4.7",
+        "shown": {
+          "body": "wait",
+          "face": "face_smile",
+          "eye": null,
+          "mouth": "lip_smile"
+        },
+        "tracks": [
+          {
+            "name": "wait",
+            "time": 1.9999999999999978,
+            "trackTime": 1.9999999999999978,
+            "alpha": 1,
+            "loop": true
+          },
+          {
+            "name": "face_smile",
+            "time": 0,
+            "trackTime": 30.816666666666197,
+            "alpha": 0.99,
+            "loop": true
+          },
+          null,
+          null,
+          null,
+          {
+            "name": "lip_smile",
+            "time": 0,
+            "trackTime": 0,
+            "alpha": 0.99,
+            "loop": true
+          }
+        ],
+        "hip": {
+          "x": -75,
+          "y": -574.6148984296302,
+          "worldY": 6.292426638814959
+        },
+        "mouth": "mouth_close",
+        "boneOverrides": 0,
+        "proceduralBreathing": false,
+        "events": [
+          {
+            "type": "start",
+            "track": 0,
+            "name": "smile1",
+            "entryTime": 0,
+            "loopStart": 3.1667
+          },
+          {
+            "type": "start",
+            "track": 1,
+            "name": "face_smile",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_smile_s",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "loop",
+            "track": 0,
+            "name": "smile1",
+            "loopStart": 3.1667
+          },
+          {
+            "type": "loop",
+            "track": 0,
+            "name": "smile1",
+            "loopStart": 3.1667
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_smile",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "relay",
+            "track": 0,
+            "from": "smile1",
+            "relay": "arm_down_L4",
+            "to": "wait"
+          },
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 2,
+            "name": "yes",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 0,
+            "name": "hello",
+            "entryTime": 0,
+            "loopStart": 4.6667
+          },
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          }
+        ]
+      },
+      "bounds": {
+        "x": -253.20790100097656,
+        "y": -535.3865966796875,
+        "width": 488.83692932128906,
+        "height": 880.8565979003906
+      },
+      "motionBounds": {
+        "minX": -312.472412109375,
+        "minY": -565.8853759765625,
+        "maxX": 259.374755859375,
+        "maxY": 346.4548034667969
+      },
+      "preview": {
+        "path": "characters/onboarding/previews/amana.png",
+        "sha256": "c27c953d9d2d6a2633fea1992c9d7cdc073a7d6ba4afd7c998ac326714e84692"
+      },
+      "config": {
+        "id": "amana",
+        "name": "大崎甘奈",
+        "asset_dir": "characters/amana/visuals/1030140010",
+        "stage_x": 0,
+        "stage_y": 0,
+        "stage_scale": 1,
+        "test_pose": "friendly",
+        "poses": {
+          "friendly": {
+            "body": "smile1",
+            "face": "face_smile",
+            "mouth": "lip_smile",
+            "mouth_closed": "lip_smile_s"
+          },
+          "neutral": {
+            "body": "wait",
+            "face": "face_smile",
+            "mouth": "lip_smile",
+            "mouth_closed": "lip_smile_s"
+          },
+          "entrance": {
+            "body": "hello",
+            "face": "face_smile",
+            "mouth": "lip_smile",
+            "mouth_closed": "lip_smile_s"
+          }
+        },
+        "initial_pose": "friendly",
+        "initial_body": "neutral"
+      },
+      "scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits."
+    },
+    "tenka": {
+      "pass": true,
+      "checks": [
+        "Authored closed-mouth clip is used initially",
+        "Initial silent attachments match authored static clip",
+        "Every local bone matches original animation evaluation; no added breathing or offsets",
+        "Authored speaking mouth advances",
+        "Speaking mouth returns to authored zero phase and freezes",
+        "Post-speech attachments match authored speaking zero phase",
+        "Action starts at authored zero time",
+        "Authored nod uses independent gesture track",
+        "Available hello enters from the start",
+        "Original mesh has finite populated bounds",
+        "Existing official Pixi4.7 runtime is used"
+      ],
+      "boneError": 0,
+      "initialClosedAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth"
+        }
+      ],
+      "postSpeechAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth"
+        }
+      ],
+      "loopStart": null,
+      "relay": null,
+      "builtinDiagnosticsCompatible": true,
+      "diagnosticLimitation": null,
+      "nativeDiagnostics": {
+        "id": "tenka",
+        "backend": "official-live-enza/Pixi4.7",
+        "shown": {
+          "body": "wait",
+          "face": "face_wait",
+          "eye": null,
+          "mouth": "lip_wait"
+        },
+        "tracks": [
+          {
+            "name": "wait",
+            "time": 1.3666999816894536,
+            "trackTime": 1.3666999816894536,
+            "alpha": 1,
+            "loop": true
+          },
+          {
+            "name": "face_wait",
+            "time": 0.8169656435643908,
+            "trackTime": 30.816666666666197,
+            "alpha": 0.99,
+            "loop": true
+          },
+          null,
+          null,
+          null,
+          {
+            "name": "lip_wait",
+            "time": 0,
+            "trackTime": 0,
+            "alpha": 0.99,
+            "loop": true
+          }
+        ],
+        "hip": {
+          "x": 39.44,
+          "y": 841.7205823191604,
+          "worldY": -3.664939756598443
+        },
+        "mouth": "mouth",
+        "boneOverrides": 0,
+        "proceduralBreathing": false,
+        "events": [
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 1,
+            "name": "face_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait_s",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 2,
+            "name": "yes",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 0,
+            "name": "hello",
+            "entryTime": 0,
+            "loopStart": 6.6667
+          },
+          {
+            "type": "relay",
+            "track": 0,
+            "from": "hello",
+            "relay": "arm_up_L",
+            "to": "wait"
+          },
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          }
+        ]
+      },
+      "bounds": {
+        "x": -233.83412170410156,
+        "y": -557.8740844726562,
+        "width": 466.81488037109375,
+        "height": 996.6044006347656
+      },
+      "motionBounds": {
+        "minX": -233.88426208496094,
+        "minY": -580.173095703125,
+        "maxX": 238.0338592529297,
+        "maxY": 439.1747741699219
+      },
+      "preview": {
+        "path": "characters/onboarding/previews/tenka.png",
+        "sha256": "7385e37fc0aa9a259ccd5bd45c79be09800c2db438dcf91a67ef90814040faf2"
+      },
+      "config": {
+        "id": "tenka",
+        "name": "大崎甜花",
+        "asset_dir": "characters/tenka/visuals/1030150010",
+        "stage_x": 0,
+        "stage_y": 0,
+        "stage_scale": 1,
+        "test_pose": "calm",
+        "poses": {
+          "calm": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          },
+          "neutral": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          },
+          "entrance": {
+            "body": "hello",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          }
+        },
+        "initial_pose": "calm",
+        "initial_body": "neutral"
+      },
+      "scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits."
+    },
+    "chiyuki": {
+      "pass": true,
+      "checks": [
+        "Authored closed-mouth clip is used initially",
+        "Initial silent attachments match authored static clip",
+        "Every local bone matches original animation evaluation; no added breathing or offsets",
+        "Authored speaking mouth advances",
+        "Speaking mouth returns to authored zero phase and freezes",
+        "Post-speech attachments match authored speaking zero phase",
+        "Action starts at authored zero time",
+        "Authored nod uses independent gesture track",
+        "Available hello enters from the start",
+        "Original mesh has finite populated bounds",
+        "Existing official Pixi4.7 runtime is used"
+      ],
+      "boneError": 0,
+      "initialClosedAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close"
+        }
+      ],
+      "postSpeechAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close"
+        }
+      ],
+      "loopStart": null,
+      "relay": null,
+      "builtinDiagnosticsCompatible": true,
+      "diagnosticLimitation": null,
+      "nativeDiagnostics": {
+        "id": "chiyuki",
+        "backend": "official-live-enza/Pixi4.7",
+        "shown": {
+          "body": "wait",
+          "face": "face_wait",
+          "eye": null,
+          "mouth": "lip_wait"
+        },
+        "tracks": [
+          {
+            "name": "wait",
+            "time": 1.9999999999999978,
+            "trackTime": 1.9999999999999978,
+            "alpha": 1,
+            "loop": true
+          },
+          {
+            "name": "face_wait",
+            "time": 0.8169656435643908,
+            "trackTime": 30.816666666666197,
+            "alpha": 0.99,
+            "loop": true
+          },
+          null,
+          null,
+          null,
+          {
+            "name": "lip_wait",
+            "time": 0,
+            "trackTime": 0,
+            "alpha": 0.99,
+            "loop": true
+          }
+        ],
+        "hip": {
+          "x": -9.9,
+          "y": 1277.2897547836333,
+          "worldY": 74.61805885192803
+        },
+        "mouth": "mouth_close",
+        "boneOverrides": 0,
+        "proceduralBreathing": false,
+        "events": [
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 1,
+            "name": "face_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait_s",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 2,
+            "name": "yes",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 0,
+            "name": "hello",
+            "entryTime": 0,
+            "loopStart": 6.1667
+          },
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          }
+        ]
+      },
+      "bounds": {
+        "x": -234.3508758544922,
+        "y": -586.1072998046875,
+        "width": 456.3524932861328,
+        "height": 998.5303649902344
+      },
+      "motionBounds": {
+        "minX": -306.4488220214844,
+        "minY": -615.24169921875,
+        "maxX": 233.6162567138672,
+        "maxY": 413.9430236816406
+      },
+      "preview": {
+        "path": "characters/onboarding/previews/chiyuki.png",
+        "sha256": "93dbc185d7036536e59a8135ca3bfec0532e5966891b005e928e6f2ea5799ca0"
+      },
+      "config": {
+        "id": "chiyuki",
+        "name": "桑山千雪",
+        "asset_dir": "characters/chiyuki/visuals/1030160010",
+        "stage_x": 0,
+        "stage_y": 0,
+        "stage_scale": 1,
+        "test_pose": "calm",
+        "poses": {
+          "calm": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          },
+          "neutral": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          },
+          "entrance": {
+            "body": "hello",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          }
+        },
+        "initial_pose": "calm",
+        "initial_body": "neutral"
+      },
+      "scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits."
+    },
+    "luca": {
+      "pass": true,
+      "checks": [
+        "Authored closed-mouth clip is used initially",
+        "Initial silent attachments match authored static clip",
+        "Every local bone matches original animation evaluation; no added breathing or offsets",
+        "Authored speaking mouth advances",
+        "Speaking mouth returns to authored zero phase and freezes",
+        "Post-speech attachments match authored speaking zero phase",
+        "Action starts at authored zero time",
+        "Authored nod uses independent gesture track",
+        "Original mesh has finite populated bounds",
+        "Existing official Pixi4.7 runtime is used"
+      ],
+      "boneError": 0,
+      "initialClosedAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close1"
+        }
+      ],
+      "postSpeechAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close1"
+        }
+      ],
+      "loopStart": null,
+      "relay": null,
+      "builtinDiagnosticsCompatible": true,
+      "diagnosticLimitation": null,
+      "nativeDiagnostics": {
+        "id": "luca",
+        "backend": "official-live-enza/Pixi4.7",
+        "shown": {
+          "body": "wait",
+          "face": "face_wait",
+          "eye": null,
+          "mouth": "lip_wait"
+        },
+        "tracks": [
+          {
+            "name": "wait",
+            "time": 6.3832668940227855,
+            "trackTime": 19.71666666666683,
+            "alpha": 1,
+            "loop": true
+          },
+          {
+            "name": "face_wait",
+            "time": 3.050166098276936,
+            "trackTime": 19.71666666666683,
+            "alpha": 0.99,
+            "loop": true
+          },
+          null,
+          null,
+          null,
+          {
+            "name": "lip_wait",
+            "time": 0,
+            "trackTime": 0,
+            "alpha": 0.99,
+            "loop": true
+          }
+        ],
+        "hip": {
+          "x": -134.34,
+          "y": 1703.9455609137303,
+          "worldY": 17.08360977156758
+        },
+        "mouth": "mouth_close1",
+        "boneOverrides": 0,
+        "proceduralBreathing": false,
+        "events": [
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 1,
+            "name": "face_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait_s",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 2,
+            "name": "yes",
+            "entryTime": 0,
+            "loopStart": null
+          }
+        ]
+      },
+      "bounds": {
+        "x": -203.0729522705078,
+        "y": -549.1805419921875,
+        "width": 406.3938293457031,
+        "height": 983.91650390625
+      },
+      "motionBounds": {
+        "minX": -203.7847137451172,
+        "minY": -554.9715576171875,
+        "maxX": 205.10379028320312,
+        "maxY": 434.9915771484375
+      },
+      "preview": {
+        "path": "characters/onboarding/previews/luca.png",
+        "sha256": "1460c294d8416438729fc186ab179f186d35e1c890471530fe6375ef67f7f558"
+      },
+      "config": {
+        "id": "luca",
+        "name": "斑鳩ルカ",
+        "asset_dir": "characters/luca/visuals/1030260010",
+        "stage_x": 0,
+        "stage_y": 0,
+        "stage_scale": 1,
+        "test_pose": "calm",
+        "poses": {
+          "calm": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          },
+          "neutral": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          }
+        },
+        "initial_pose": "calm",
+        "initial_body": "neutral"
+      },
+      "scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits."
+    },
+    "hana": {
+      "pass": true,
+      "checks": [
+        "Authored closed-mouth clip is used initially",
+        "Initial silent attachments match authored static clip",
+        "Every local bone matches original animation evaluation; no added breathing or offsets",
+        "Authored speaking mouth advances",
+        "Speaking mouth returns to authored zero phase and freezes",
+        "Post-speech attachments match authored speaking zero phase",
+        "Action starts at authored zero time",
+        "Authored nod uses independent gesture track",
+        "Original mesh has finite populated bounds",
+        "Existing official Pixi4.7 runtime is used"
+      ],
+      "boneError": 0,
+      "initialClosedAttachments": [
+        {
+          "slot": "mouth_close1",
+          "name": "mouth_close1"
+        }
+      ],
+      "postSpeechAttachments": [
+        {
+          "slot": "mouth_close1",
+          "name": "mouth_close1"
+        }
+      ],
+      "loopStart": null,
+      "relay": null,
+      "builtinDiagnosticsCompatible": false,
+      "diagnosticLimitation": "Existing optional diagnostics assumes hip/mouth names; use this rig-aware inspection. Production drawing does not call it.",
+      "nativeDiagnostics": null,
+      "bounds": {
+        "x": -235.41781616210938,
+        "y": -545.6865234375,
+        "width": 514.3534240722656,
+        "height": 991.2042846679688
+      },
+      "motionBounds": {
+        "minX": -235.61480712890625,
+        "minY": -546.1583251953125,
+        "maxX": 279.0870666503906,
+        "maxY": 445.51776123046875
+      },
+      "preview": {
+        "path": "characters/onboarding/previews/hana.png",
+        "sha256": "9c8249e22b6b13a4b6543e689a9c7c836c15a44a6613f83a07f21ea036595ffd"
+      },
+      "config": {
+        "id": "hana",
+        "name": "鈴木羽那",
+        "asset_dir": "characters/hana/visuals/1030270010",
+        "stage_x": 0,
+        "stage_y": 0,
+        "stage_scale": 1,
+        "test_pose": "calm",
+        "poses": {
+          "calm": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          },
+          "neutral": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          }
+        },
+        "initial_pose": "calm",
+        "initial_body": "neutral"
+      },
+      "scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits."
+    },
+    "haruki": {
+      "pass": true,
+      "checks": [
+        "Authored closed-mouth clip is used initially",
+        "Initial silent attachments match authored static clip",
+        "Every local bone matches original animation evaluation; no added breathing or offsets",
+        "Authored speaking mouth advances",
+        "Speaking mouth returns to authored zero phase and freezes",
+        "Post-speech attachments match authored speaking zero phase",
+        "Action starts at authored zero time",
+        "Authored nod uses independent gesture track",
+        "Original mesh has finite populated bounds",
+        "Existing official Pixi4.7 runtime is used"
+      ],
+      "boneError": 0,
+      "initialClosedAttachments": [
+        {
+          "slot": "mouth_close1",
+          "name": "mouth_close1"
+        }
+      ],
+      "postSpeechAttachments": [
+        {
+          "slot": "mouth_close1",
+          "name": "mouth_close1"
+        }
+      ],
+      "loopStart": null,
+      "relay": null,
+      "builtinDiagnosticsCompatible": false,
+      "diagnosticLimitation": "Existing optional diagnostics assumes hip/mouth names; use this rig-aware inspection. Production drawing does not call it.",
+      "nativeDiagnostics": null,
+      "bounds": {
+        "x": -253.97882080078125,
+        "y": -537.9122314453125,
+        "width": 542.5418090820312,
+        "height": 951.6583251953125
+      },
+      "motionBounds": {
+        "minX": -257.3251953125,
+        "minY": -539.4166870117188,
+        "maxX": 292.8692321777344,
+        "maxY": 413.74609375
+      },
+      "preview": {
+        "path": "characters/onboarding/previews/haruki.png",
+        "sha256": "a0b18482912a07c3b814486e90471736d7c793e980bdcdfdb7a6d1b882e2efd2"
+      },
+      "config": {
+        "id": "haruki",
+        "name": "郁田はるき",
+        "asset_dir": "characters/haruki/visuals/1030280010",
+        "stage_x": 0,
+        "stage_y": 0,
+        "stage_scale": 1,
+        "test_pose": "calm",
+        "poses": {
+          "calm": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          },
+          "neutral": {
+            "body": "wait",
+            "face": "face_wait",
+            "mouth": "lip_wait",
+            "mouth_closed": "lip_wait_s"
+          }
+        },
+        "initial_pose": "calm",
+        "initial_body": "neutral"
+      },
+      "scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits."
+    },
+    "hazuki": {
+      "pass": true,
+      "checks": [
+        "Authored closed-mouth clip is used initially",
+        "Initial silent attachments match authored static clip",
+        "Authored loop_start executes after full intro",
+        "Every local bone matches original animation evaluation; no added breathing or offsets",
+        "Authored speaking mouth advances",
+        "Speaking mouth returns to authored zero phase and freezes",
+        "Post-speech attachments match authored speaking zero phase",
+        "Authored relay is used when leaving the tested action",
+        "Authored nod uses independent gesture track",
+        "Available hello enters from the start",
+        "Original mesh has finite populated bounds",
+        "Existing official Pixi4.7 runtime is used"
+      ],
+      "boneError": 0,
+      "initialClosedAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close"
+        }
+      ],
+      "postSpeechAttachments": [
+        {
+          "slot": "mouth",
+          "name": "mouth_close"
+        }
+      ],
+      "loopStart": 2.6667,
+      "relay": "arm_down_L",
+      "builtinDiagnosticsCompatible": true,
+      "diagnosticLimitation": null,
+      "nativeDiagnostics": {
+        "id": "hazuki",
+        "backend": "official-live-enza/Pixi4.7",
+        "shown": {
+          "body": "wait",
+          "face": "face_smile1",
+          "eye": null,
+          "mouth": "lip_smile"
+        },
+        "tracks": [
+          {
+            "name": "wait",
+            "time": 1.9999999999999978,
+            "trackTime": 1.9999999999999978,
+            "alpha": 1,
+            "loop": true
+          },
+          {
+            "name": "face_smile1",
+            "time": 0,
+            "trackTime": 30.816666666666197,
+            "alpha": 0.99,
+            "loop": true
+          },
+          null,
+          null,
+          null,
+          {
+            "name": "lip_smile",
+            "time": 0,
+            "trackTime": 0,
+            "alpha": 0.99,
+            "loop": true
+          }
+        ],
+        "hip": {
+          "x": 123.81,
+          "y": -25.87,
+          "worldY": 5.750099999999997
+        },
+        "mouth": "mouth_close",
+        "boneOverrides": 0,
+        "proceduralBreathing": false,
+        "events": [
+          {
+            "type": "start",
+            "track": 0,
+            "name": "smile1",
+            "entryTime": 0,
+            "loopStart": 2.6667
+          },
+          {
+            "type": "start",
+            "track": 1,
+            "name": "face_smile1",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_smile_s",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "loop",
+            "track": 0,
+            "name": "smile1",
+            "loopStart": 2.6667
+          },
+          {
+            "type": "loop",
+            "track": 0,
+            "name": "smile1",
+            "loopStart": 2.6667
+          },
+          {
+            "type": "loop",
+            "track": 0,
+            "name": "smile1",
+            "loopStart": 2.6667
+          },
+          {
+            "type": "start",
+            "track": 5,
+            "name": "lip_smile",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "loop",
+            "track": 0,
+            "name": "smile1",
+            "loopStart": 2.6667
+          },
+          {
+            "type": "relay",
+            "track": 0,
+            "from": "smile1",
+            "relay": "arm_down_L",
+            "to": "wait"
+          },
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 2,
+            "name": "yes",
+            "entryTime": 0,
+            "loopStart": null
+          },
+          {
+            "type": "start",
+            "track": 0,
+            "name": "hello",
+            "entryTime": 0,
+            "loopStart": 4.6333
+          },
+          {
+            "type": "start",
+            "track": 0,
+            "name": "wait",
+            "entryTime": 0,
+            "loopStart": null
+          }
+        ]
+      },
+      "bounds": {
+        "x": -238.2568817138672,
+        "y": -556.0499877929688,
+        "width": 489.7602233886719,
+        "height": 893.9945983886719
+      },
+      "motionBounds": {
+        "minX": -248.55702209472656,
+        "minY": -574.5530395507812,
+        "maxX": 253.98989868164062,
+        "maxY": 338.4857482910156
+      },
+      "preview": {
+        "path": "characters/onboarding/previews/hazuki.png",
+        "sha256": "932805a1b1718c01e1e0540b05bf779aac414a296e8e8c82577ffe6ba040552a"
+      },
+      "config": {
+        "id": "hazuki",
+        "name": "七草はづき",
+        "asset_dir": "characters/hazuki/visuals/2040910010",
+        "stage_x": 0,
+        "stage_y": 0,
+        "stage_scale": 1,
+        "test_pose": "friendly",
+        "poses": {
+          "friendly": {
+            "body": "smile1",
+            "face": "face_smile1",
+            "mouth": "lip_smile",
+            "mouth_closed": "lip_smile_s"
+          },
+          "neutral": {
+            "body": "wait",
+            "face": "face_smile1",
+            "mouth": "lip_smile",
+            "mouth_closed": "lip_smile_s"
+          },
+          "entrance": {
+            "body": "hello",
+            "face": "face_smile1",
+            "mouth": "lip_smile",
+            "mouth_closed": "lip_smile_s"
+          }
+        },
+        "initial_pose": "friendly",
+        "initial_body": "neutral"
+      },
+      "scope": "One explicitly mapped pose, wait, supported hello, native mouth/closed pair, loop, transition and supported nod; not all animations or outfits."
+    }
+  },
+  "passed": 29,
+  "total": 29,
+  "ttsCalls": 0
+}

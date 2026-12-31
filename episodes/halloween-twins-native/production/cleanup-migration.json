@@ -1,0 +1,11 @@
+{
+  "schema": "scvideo.cleanup-migration.v1",
+  "baseline_archive_sha256": "5444d2144492fd1c5a19530d4a0d12ed85b3e9cfccfd1403c58c7fe16c8749b8",
+  "original_final_unchanged": true,
+  "native_policy": "contracts/native-policy.v1.json",
+  "historical_receipts": "Original files remain unchanged; former source versions and paths are in the baseline archive.",
+  "preserved_aac": "assets/audio/preserved.json",
+  "current_verification": "scvideo.py verify-final",
+  "source_cut_fps": 30,
+  "current_render_fps": 60
+}

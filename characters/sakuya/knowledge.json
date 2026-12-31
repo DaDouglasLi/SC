@@ -1,0 +1,165 @@
+{
+  "schema": "scvideo.character-knowledge-index.v1",
+  "id": "sakuya",
+  "facts": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/sakuya.md",
+    "sha256": "71f5b16230fa2bb0bdb9b31b2383fe4569d9c9027506192b57753e540d11675a",
+    "bytes": 25462,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/sakuya.md",
+    "upstream_path": "characters/facts/sakuya.md",
+    "git_blob_sha1": "91bbc394632049346471844899fe4ff553dc86f6",
+    "kind": "upstream_reference"
+  },
+  "citations": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/sakuya.sources.md",
+    "sha256": "72021b44129bfea370ae7d0a6ba5fc6f24b9aabca65e1268758ddc47eb351d75",
+    "bytes": 49933,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/sakuya.sources.md",
+    "upstream_path": "characters/facts/sakuya.sources.md",
+    "git_blob_sha1": "eabf42620668492e418f5faa2830fdc430dcd3c1",
+    "kind": "upstream_reference"
+  },
+  "topics": [
+    {
+      "heading": "基本信息",
+      "line": 2,
+      "sha256": "5cccba435807690818b601691b4bae874780d7b35bbd360c23560498fc9963f4"
+    },
+    {
+      "heading": "兴趣与特技",
+      "line": 5,
+      "sha256": "7b4d6a0cc3477497da6a85fe80e64747a980ef70bc1eeae721a2d36d6c8839c2"
+    },
+    {
+      "heading": "高中与校园生活",
+      "line": 8,
+      "sha256": "3fe6755264276d1d44460b21cd1ddf462c714a8755da4ec7024ce4a7a48a9f25"
+    },
+    {
+      "heading": "父亲与一个人的夜晚",
+      "line": 11,
+      "sha256": "99b2b727aa2b0228156c8b462dd05829c05624c05990d664ba02d1edf4157f75"
+    },
+    {
+      "heading": "圣诞回忆",
+      "line": 14,
+      "sha256": "ee7b5a64c323ab500918523384bf680141355b6011769c3e60c0bff87bc56db2"
+    },
+    {
+      "heading": "父亲的嘱托与母亲的咒语",
+      "line": 17,
+      "sha256": "bf9bd3b12c882ebdcf972afea3e38bd7a157d6fd3e9da167e0565a738bfed6b9"
+    },
+    {
+      "heading": "祖父母与老家",
+      "line": 20,
+      "sha256": "e85d3d4c888546b3345d9eea893af01a42213f2c728e60f8ad18e15b5a713ace"
+    },
+    {
+      "heading": "浴衣与甚平",
+      "line": 23,
+      "sha256": "ed38ab0d14dd29e427f69b79cd4b9f3650bcede989d10e3bb27c5346d8a2914d"
+    },
+    {
+      "heading": "模特时代与上京",
+      "line": 26,
+      "sha256": "4946518d43d2797887c1a652c723480637f9443fb2ddd1b3e0a3508de06e340b"
+    },
+    {
+      "heading": "想要成为的样子",
+      "line": 30,
+      "sha256": "1dd5ac40deba5029ace9fb92808c473267a054bfaab3fe513a7f538ffff330ba"
+    },
+    {
+      "heading": "宿舍生活",
+      "line": 34,
+      "sha256": "4b40b27ffc706d9e800f0c2d9296433464dba0a83867b223a3dc0b6df00197f2"
+    },
+    {
+      "heading": "说话方式",
+      "line": 37,
+      "sha256": "e47dcab7e0b6366be3922f118ffb37f4195ac07e99cada55ad4acaa5d72d8272"
+    },
+    {
+      "heading": "L'Antica",
+      "line": 41,
+      "sha256": "893c93592c8141ca7af39750c57dc1227ad9567d66dd1b2d59c3d5f49f33ffd8"
+    },
+    {
+      "heading": "制作人",
+      "line": 45,
+      "sha256": "a86f9d49eaba6c498aa44ac35e5d6d210b6558bccf6d883d50052d7b996150f0"
+    },
+    {
+      "heading": "月岡恋鐘",
+      "line": 49,
+      "sha256": "8a37f4a14c868a549df727dd0c05183b4aab6d3b299cc3cba2a38aebf3a5d6f8"
+    },
+    {
+      "heading": "田中摩美々",
+      "line": 52,
+      "sha256": "96aecb931ee311e516ff6c2b54e1538302291d349df56c62801017a07641cdd0"
+    },
+    {
+      "heading": "三峰結華",
+      "line": 55,
+      "sha256": "1a8230e54522073afa1bcc6449e8ad8494a738b5498f1b62b790c01865273170"
+    },
+    {
+      "heading": "幽谷霧子",
+      "line": 58,
+      "sha256": "94174cc99f227f7c683a64b1caafc1fcf46abdd43915f8e2c3c8f423fb0018fa"
+    },
+    {
+      "heading": "七草はづき",
+      "line": 61,
+      "sha256": "d41a487a88835665035dfe9c54c8fea652d777f2389f62dd02cd115099ebcf77"
+    },
+    {
+      "heading": "粉丝与后辈",
+      "line": 64,
+      "sha256": "565842a4862e9a210648d3c7badb6985ce81606bbb1fbc4a8425dbd59fd2640b"
+    },
+    {
+      "heading": "其他偶像",
+      "line": 67,
+      "sha256": "c8a26440642f187c327b3f88950fbfb6f3c6f60cfbbe68d028ef6b2262092f1d"
+    },
+    {
+      "heading": "大海",
+      "line": 78,
+      "sha256": "2016a46bacc6603d43c379f17c03060d724aeaffc41ea87fc5ee49c8a90dec61"
+    },
+    {
+      "heading": "红茶、咖啡与甜点",
+      "line": 81,
+      "sha256": "725b515176ea8a8bd824edfa6f67eac0518910cebbb986fdd343921bca921cbe"
+    },
+    {
+      "heading": "花与季节",
+      "line": 84,
+      "sha256": "3f87db64c6029736d65f2d2145ae4d643e1e746788b48bdfa2a77fbd365005a6"
+    },
+    {
+      "heading": "旅行与散步",
+      "line": 87,
+      "sha256": "280404a3bfdc429b0b9a785a5e74e23d9d3c738d6fd51145c82713a2cfd355df"
+    },
+    {
+      "heading": "拿手的事",
+      "line": 90,
+      "sha256": "e2df52b52ddd4471d7b22bce85d8713e3a808f609489f78fac5fbb0ca29c8ea1"
+    },
+    {
+      "heading": "家务与料理",
+      "line": 93,
+      "sha256": "55a207034402d2560adf69cee9b6d734c2c9840489dd36cae1ca9df6369e47aa"
+    },
+    {
+      "heading": "害怕的东西",
+      "line": 96,
+      "sha256": "5da5dddce35931fd8119dbac309c380ecb5f246c62cd7541c7f98461abccf14f"
+    }
+  ],
+  "canon_review": "Upstream citations retained; independent official-story verification not claimed."
+}

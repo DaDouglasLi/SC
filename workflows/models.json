@@ -1,0 +1,24 @@
+{
+  "schema": "scvideo.writing-models.v1",
+  "provider": "openai_responses",
+  "writer": {
+    "model": "gpt-6.1-terra",
+    "reasoning_effort": "medium",
+    "max_output_tokens": 4096
+  },
+  "reviewer": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "medium",
+    "max_output_tokens": 4096
+  },
+  "director": {
+    "model": "gpt-6.1-terra",
+    "reasoning_effort": "medium",
+    "max_output_tokens": 4096
+  },
+  "max_requests_per_run": 7,
+  "max_input_characters": 160000,
+  "automatic_retry": false,
+  "source": "https://developers.openai.com/api/docs/guides/latest-model",
+  "note": "Initial task-specific recommendation, not a validated Japanese character-quality ranking."
+}

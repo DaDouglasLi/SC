@@ -1,0 +1,34 @@
+{
+  "schema": "scvideo.character-stage-template.v1",
+  "actor": {
+    "name": "大崎甜花",
+    "asset_dir": "characters/tenka/visuals/1030150010",
+    "poses": {
+      "calm": {
+        "body": "wait",
+        "face": "face_wait",
+        "mouth": "lip_wait",
+        "mouth_closed": "lip_wait_s"
+      },
+      "neutral": {
+        "body": "wait",
+        "face": "face_wait",
+        "mouth": "lip_wait",
+        "mouth_closed": "lip_wait_s"
+      },
+      "entrance": {
+        "body": "hello",
+        "face": "face_wait",
+        "mouth": "lip_wait",
+        "mouth_closed": "lip_wait_s"
+      }
+    },
+    "initial_pose": "calm",
+    "initial_body": "neutral",
+    "stage_x": 568,
+    "stage_y": 431,
+    "stage_scale": 0.7
+  },
+  "scope": "Explicit smoke-tested action subset; stage composition must be checked in each scene.",
+  "builtin_diagnostics_compatible": true
+}

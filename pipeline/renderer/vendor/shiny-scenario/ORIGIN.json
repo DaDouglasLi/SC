@@ -1,0 +1,8 @@
+{
+  "revision": "66e8d7607eb4380762420bc64a593f7898d586c1",
+  "files": {
+    "TextPlayer.js": "8C3C88748C21E93940245C2B1CBB684D48001BEB6764FD5D54E166B15BB66A10",
+    "ScenarioPlayer.js": "145D243282DA3827539F26FF587E419BBC5B2D0E9F082A5878D2AE8E67C721F8"
+  },
+  "repository": "https://github.com/AsaHikari/ShinyScenarioViewer"
+}

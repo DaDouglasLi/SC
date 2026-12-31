@@ -1,0 +1,43 @@
+{
+  "provider": "fish_audio",
+  "reference_id": "105efba2160a40119d6d21e5445b889e",
+  "page": "https://fish.audio/m/105efba2160a40119d6d21e5445b889e",
+  "metadata_endpoint": "https://api.fish.audio/model/105efba2160a40119d6d21e5445b889e",
+  "weights": {
+    "status": "not_downloaded",
+    "reason": "This public metadata response is not a downloadable checkpoint."
+  },
+  "training_audio": {
+    "status": "not_downloaded",
+    "reason": "Quality filenames/durations are metadata, not training file URLs."
+  },
+  "samples": [
+    {
+      "index": 0,
+      "title": "Default Sample",
+      "text": "ワンマンに向けて、打ち合わせにしろ、レッスンにしろ、宣伝にしろ、お忙しになるんでしょ！早く作戦立てなきゃ！準備に避ける時間は限られてるんだから、有効に使わなきゃ！",
+      "kind": "provider_public_preview_not_training_reference",
+      "synthesis_engine": "not_asserted_by_metadata",
+      "path": "characters/library/captures/20261102T031749186737Z/fish-audio/105efba2160a40119d6d21e5445b889e/sample-01.mp3",
+      "sha256": "0f078e9bbfaa81efc90010b52d19cdb5271a45721d9a86fa90c27ef966ef666c",
+      "bytes": 188916,
+      "status": "downloaded"
+    }
+  ],
+  "status": "captured",
+  "state": "trained",
+  "visibility": "public",
+  "title": "Mayuzumi Fuyuko (Daily)",
+  "provider_author": {
+    "_id": "5296148ed6ab4dcab6646264d37f5c89",
+    "nickname": "1sh4i2tetb",
+    "avatar": ""
+  },
+  "licensed": false,
+  "dmca_taken_down": false,
+  "metadata": {
+    "path": "characters/library/captures/20261102T031749186737Z/fish-audio/105efba2160a40119d6d21e5445b889e/metadata.json",
+    "sha256": "abdf2a6a8a628f02c42aeab0e0a3d867596dd64fb3e516b3c1eeaa6678f12b1b",
+    "bytes": 3231
+  }
+}

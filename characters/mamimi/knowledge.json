@@ -1,0 +1,160 @@
+{
+  "schema": "scvideo.character-knowledge-index.v1",
+  "id": "mamimi",
+  "facts": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/mamimi.md",
+    "sha256": "543a39310515107682ab342eaa3ec34776541398f60cacc90100f287458bddb4",
+    "bytes": 25833,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/mamimi.md",
+    "upstream_path": "characters/facts/mamimi.md",
+    "git_blob_sha1": "aa375703cd854428c011f528bc1752fbc733af05",
+    "kind": "upstream_reference"
+  },
+  "citations": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/mamimi.sources.md",
+    "sha256": "02203d5d3592f132bee0e8d101b92b61503f28cd4a0f4a3ea4b422d2924345f7",
+    "bytes": 49378,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/mamimi.sources.md",
+    "upstream_path": "characters/facts/mamimi.sources.md",
+    "git_blob_sha1": "93230fefa4b85eb8091088bfb208bd7bb67b202c",
+    "kind": "upstream_reference"
+  },
+  "topics": [
+    {
+      "heading": "基本信息",
+      "line": 2,
+      "sha256": "321c787b117e0dcc21f4996471f77587e074bb0f8ff617a0eafea0c0819eb134"
+    },
+    {
+      "heading": "兴趣与特技",
+      "line": 4,
+      "sha256": "b35eb6caa2989044705c5638b2332d942bea43171f69f4b7b8270c6e674a1d7c"
+    },
+    {
+      "heading": "自称与签名",
+      "line": 6,
+      "sha256": "dbcd4bd195b40094e519866104254da975039abb4672364d20e6a034314a53fc"
+    },
+    {
+      "heading": "学校与作息",
+      "line": 8,
+      "sha256": "3c12268bee5fd5d39cbff6519fcb14084bdbc27be8a1fe8747dfd50a85ea9d1f"
+    },
+    {
+      "heading": "家庭",
+      "line": 10,
+      "sha256": "c15076f24abf515940095c8881f566c8084b2318bc597ccc89bceb24cb5a460f"
+    },
+    {
+      "heading": "紫色的由来",
+      "line": 12,
+      "sha256": "d8f13df416a630a2d70d0813336024d2a35274135e28d2ca2dae27e651a0b892"
+    },
+    {
+      "heading": "成为偶像的经过",
+      "line": 14,
+      "sha256": "c6036799ab9874a6fbae30f1e51c6d9144157d32df512e0ed608ba3e5703bc43"
+    },
+    {
+      "heading": "ラジオ「田中摩美々のまみみchat」",
+      "line": 16,
+      "sha256": "ea82905855be661003e33b795ae15fe49e2dcccf5658ff815f9112494dd3de7e"
+    },
+    {
+      "heading": "バラエティとモデル",
+      "line": 18,
+      "sha256": "1f934e758458dc26ac9e835947a2e6d018633f5a7d46613bb27e46f2202b034f"
+    },
+    {
+      "heading": "得意なこと",
+      "line": 20,
+      "sha256": "a41ba9c104c0d887067aee5655618be15710ae6b222a0377d22cd04015edd534"
+    },
+    {
+      "heading": "夜の街と「悪い子のまみみ」",
+      "line": 24,
+      "sha256": "832fb3737ea81b479d085a42f1ecdb39ca9dbca5a1b59f8afbbf74b94bc637a4"
+    },
+    {
+      "heading": "L'Antica",
+      "line": 28,
+      "sha256": "b060b4995fd2dc0e01fd6dc31fb3d21ca536fe9dd5290367d85e1aebeb8218da"
+    },
+    {
+      "heading": "五人的距离",
+      "line": 30,
+      "sha256": "c775f39f2f05f9703bf6bb1c9fcc17b86f2b117ac878c7bde92924793772a445"
+    },
+    {
+      "heading": "制作人",
+      "line": 34,
+      "sha256": "75cb3a5b43b2b85152f7cfc4131ac52c5938a709e1729cb9224906772151a59e"
+    },
+    {
+      "heading": "月岡恋鐘",
+      "line": 36,
+      "sha256": "51f10bc4b9c362e117119ec2e282c67673fa2c7b30929faaec357c32fa7cc32b"
+    },
+    {
+      "heading": "白瀬咲耶",
+      "line": 38,
+      "sha256": "25707ad1997168c0252dd1db23fbafddc273c6b47f6152d0a980982c43bc9919"
+    },
+    {
+      "heading": "三峰結華",
+      "line": 40,
+      "sha256": "44be4ab53eb8073231fe3f9bd2b9ae4dcb381c94c94e5cea923660af87b637aa"
+    },
+    {
+      "heading": "幽谷霧子",
+      "line": 42,
+      "sha256": "7d97d64da03ace2af15d43dcaa787281ec9e08c8a7ff6c595e89581a89ab7e19"
+    },
+    {
+      "heading": "七草はづき",
+      "line": 44,
+      "sha256": "b10e25f953418ec2dee981b6ffe183bcece07f0c681918732734dc52d085333d"
+    },
+    {
+      "heading": "母亲",
+      "line": 46,
+      "sha256": "7db16c4ff8ed2e5896c58839409bef6423a22cf0e5581df182a531028f2b4cc7"
+    },
+    {
+      "heading": "父亲",
+      "line": 48,
+      "sha256": "24d25acdfc281001bc3bb5257def10dab80e2fcf22aaa7fad72dbdb6f07540e6"
+    },
+    {
+      "heading": "其他偶像",
+      "line": 50,
+      "sha256": "27b92324d83d0ef74393891ad7861ad7fa6d48cf5a1afd15d8eaeafa3c631e22"
+    },
+    {
+      "heading": "吃的东西",
+      "line": 54,
+      "sha256": "6c1be99193c519e39377421dcc4ea623b37fef9d192483cbf2f3c0cae279fc95"
+    },
+    {
+      "heading": "ファッションとネイル",
+      "line": 56,
+      "sha256": "ec1f6fb8e8dc6632f5995fa95d8e8b029325d46fd123ae43ef32000dd9b65692"
+    },
+    {
+      "heading": "爬虫類",
+      "line": 58,
+      "sha256": "bef557b9da910d33dd24d227ba2ea10d4ab42eea60d96041b0f46bf6e81bab85"
+    },
+    {
+      "heading": "イタズラ",
+      "line": 60,
+      "sha256": "4f1a8de5e168c4e85a821bd9d5b63230c4c12e32d60b31ea9d824da8bc99e23a"
+    },
+    {
+      "heading": "苦手・嫌いなもの",
+      "line": 62,
+      "sha256": "d20bcb787d37e6da1246550d8d581275940f0f6b8c9058dc580ac51291730d88"
+    }
+  ],
+  "canon_review": "Upstream citations retained; independent official-story verification not claimed."
+}

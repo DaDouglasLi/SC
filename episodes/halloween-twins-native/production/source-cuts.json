@@ -1,0 +1,56 @@
+{
+  "schema": "scvideo.source-cuts.v1",
+  "edits": [
+    {
+      "name": "b_opening",
+      "source": "audio/sources/G_b_opening_98d6d7af0c855fe2f50c.wav",
+      "source_sha256": "872d5306352093792a63e0e50a17f51b42fe72277e0001ba1b000ce319ecc34e",
+      "lines": [
+        "R01",
+        "R02"
+      ],
+      "cut_frames": [
+        227
+      ],
+      "note": "Frame-aligned cuts in phrase gaps; preserve every source PCM sample, no speed change.",
+      "cut_fps": 30
+    },
+    {
+      "name": "accepted_b",
+      "source": "audio/sources/G_identity_retained_d4518d4d28847307c9da.wav",
+      "source_sha256": "277c9c894f6d2911d45f755d5929332fda42145fea28ec3254fe080860224889",
+      "lines": [
+        "R03",
+        "R04"
+      ],
+      "cut_frames": [
+        141
+      ],
+      "note": "Frame-aligned cuts in phrase gaps; preserve every source PCM sample, no speed change.",
+      "cut_fps": 30
+    },
+    {
+      "name": "b_finish",
+      "source": "audio/sources/G_b_finish_094d69e8f3e0a8585c60.wav",
+      "source_sha256": "728564f80737f9ceb9620b6431b4563d43c5aca7c448afdceeab896bbb7c1fd1",
+      "lines": [
+        "T_read_resume",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "T_read_end"
+      ],
+      "cut_frames": [
+        48,
+        207,
+        462,
+        675,
+        816
+      ],
+      "note": "Frame-aligned cuts in phrase gaps; preserve every source PCM sample, no speed change.",
+      "cut_fps": 30
+    }
+  ],
+  "note": "Historical cut frames use cut_fps=30 independently of the current 60fps timeline; selected WAVs are already prepared."
+}

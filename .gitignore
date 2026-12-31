@@ -3,8 +3,8 @@ episodes/workflow/
 **/__pycache__/
 **/.build/
 **/node_modules/
-episodes/*/audio/
-episodes/*/output/
+episodes/*/audio/**
+episodes/*/output/**
 episodes/*/render/
 episodes/*/experiments/*/assets/
 episodes/*/experiments/*/output/
@@ -31,6 +31,13 @@ characters/onboarding/previews/
 /pipeline/renderer/vendor/enza-native/live-engine.js
 /research/
 /maintenance/
+
+# Historical receipts without media bytes may be tracked.
+!/episodes/*/audio/sources/
+!/episodes/*/audio/sources/*.json
+!/episodes/*/output/*.json
+!/episodes/*/output/*.srt
+!/episodes/*/production/final-review.json
 .env
 .env.*
 !.env.example

@@ -1,0 +1,27 @@
+{
+  "outfit": "stand/1030260010",
+  "files": [
+    {
+      "path": "characters/luca/visuals/1030260010/data.json",
+      "sha256": "4e7fa6be952cbfebd271b79a2ad29615f0cdc3f88cb54ba8abd12b658cec145a",
+      "bytes": 1269308,
+      "url": "https://cf-static.shinycolors.moe/spine/idols/stand/1030260010/data.json",
+      "source_kind": "community mirror of original game asset; not a re-export"
+    },
+    {
+      "path": "characters/luca/visuals/1030260010/data.atlas",
+      "sha256": "575cfbe29f263d89b60504c35761e191a6edae3f3ae611f9d1c138867231c2e3",
+      "bytes": 12441,
+      "url": "https://cf-static.shinycolors.moe/spine/idols/stand/1030260010/data.atlas",
+      "source_kind": "community mirror of original game asset; not a re-export"
+    },
+    {
+      "path": "characters/luca/visuals/1030260010/data.png",
+      "sha256": "1fe15615268ffec724c56e4299277701fe0a28ff61a52a1553c4f8427aaf361d",
+      "bytes": 135557,
+      "url": "https://cf-static.shinycolors.moe/spine/idols/stand/1030260010/data.png",
+      "source_kind": "community mirror of original game asset; not a re-export"
+    }
+  ],
+  "original_assets_unmodified": true
+}

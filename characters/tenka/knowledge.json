@@ -1,0 +1,200 @@
+{
+  "schema": "scvideo.character-knowledge-index.v1",
+  "id": "tenka",
+  "facts": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/tenka.md",
+    "sha256": "13e9485aec7dc66a6b7538d105bea7b4dd554aa41d8503b6ebe753f028ff18e8",
+    "bytes": 24583,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/tenka.md",
+    "upstream_path": "characters/facts/tenka.md",
+    "git_blob_sha1": "789631a16040ea98e5f60a88d97025ad2c4e7620",
+    "kind": "upstream_reference"
+  },
+  "citations": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/tenka.sources.md",
+    "sha256": "b5142c3fd2786a85ceb7e60e57bd136c791b56c4bce05cc143c2b191c49aefad",
+    "bytes": 37847,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/tenka.sources.md",
+    "upstream_path": "characters/facts/tenka.sources.md",
+    "git_blob_sha1": "92bb2601c05ffa7f28425c778bd5585e095b1510",
+    "kind": "upstream_reference"
+  },
+  "topics": [
+    {
+      "heading": "基本信息",
+      "line": 2,
+      "sha256": "52b4068db419c30c14bfb1293ea52bb26e777793c025e0ff561372c2e845ef3e"
+    },
+    {
+      "heading": "兴趣与特技",
+      "line": 4,
+      "sha256": "65a932559991b7a5d2d7069b5fe17c8139e1141c2b2f6da8f6f1b4ecde2892a7"
+    },
+    {
+      "heading": "自称与说话方式",
+      "line": 6,
+      "sha256": "4af2c686406714d15dc04e10ca33f0c64022f791755d249d9908a8e341c862d5"
+    },
+    {
+      "heading": "学校与生活",
+      "line": 8,
+      "sha256": "799d8b545a375b9b4f17713dab40ef9f32f1101ddaf29987b60970bde8d6ac96"
+    },
+    {
+      "heading": "家",
+      "line": 10,
+      "sha256": "e925f5ccd1b3b0f64ba5a3346e5cc4aca203ee3cfb5f3ceb046ee81f8e159b7c"
+    },
+    {
+      "heading": "ALSTROEMERIA",
+      "line": 14,
+      "sha256": "0bc4326a34c0faab85e74804c4796caf51115526941d4bedde6925ab029b0150"
+    },
+    {
+      "heading": "组合成立（よっつのものがたり）",
+      "line": 16,
+      "sha256": "4af2481f19ae8b9d86f2fe90100bf2b7c79be55c8a945a6aa1ef92705256bf36"
+    },
+    {
+      "heading": "感謝祭",
+      "line": 18,
+      "sha256": "24c110caea2259ace7d721b51fc064c5be02d8fb655c63e4b4a9984a7904edc0"
+    },
+    {
+      "heading": "海の家（活动005）",
+      "line": 20,
+      "sha256": "ed4a7417dc815212655187b8e06ab5e20d3fa3f1fd2c9c26b07f4e6c650e0dc2"
+    },
+    {
+      "heading": "习字与贺年卡（活动008）",
+      "line": 22,
+      "sha256": "ca8774684bb5aa3d2e484d8d7b39dc683362b1593445bd1ca69c4643496b7c26"
+    },
+    {
+      "heading": "宝探し（活动011）",
+      "line": 24,
+      "sha256": "07522283d890798f92be5ad8866d0825ea67aebcaf00edc57f2620e9a821d0ae"
+    },
+    {
+      "heading": "作词（活动056・【My lyrics】）",
+      "line": 26,
+      "sha256": "dd15eabc174af643c2c50231b5e0fa201f1c6b456b43632df46a44062bf10724"
+    },
+    {
+      "heading": "网游的朋友（活动064）",
+      "line": 28,
+      "sha256": "f2a7a28aaf2568d081d192e8eb77e517f64dbf1bae09636552a2cbbf8210af3a"
+    },
+    {
+      "heading": "なーちゃんの寂しさ（活动065）",
+      "line": 30,
+      "sha256": "14371d4a9535c60f349ee834d06e402a3ce27afbdf5f9d4eb1881018f3bed834"
+    },
+    {
+      "heading": "直播（活动077）",
+      "line": 32,
+      "sha256": "0b672eed007e24ca2c2517df36152640f5bba690cd9ab12ce2c40c7936cc3ca7"
+    },
+    {
+      "heading": "座谈会与『もしも話』（活动088）",
+      "line": 34,
+      "sha256": "ee4935b39bca803feccd26facb9fd4cfa8224ab6159c49c6792262665bd38250"
+    },
+    {
+      "heading": "一个人生活（活动093）",
+      "line": 36,
+      "sha256": "12b98ba6079b3fe2928c6a103ac27b8a97c27f259eceb4097e011c1c0f186a16"
+    },
+    {
+      "heading": "三人各自的工作（アンカーボルトソング）",
+      "line": 38,
+      "sha256": "6e0ef6ba34b9fd0be94f5df569e9072e053b40bd83575b30f4822bd33a0bde52"
+    },
+    {
+      "heading": "『アプリコット』的选拔（薄桃色にこんがらがって）",
+      "line": 40,
+      "sha256": "31e4eee67de5570a75b826c6796d8cde20ae5b0c82e54775fd01961190dccbcd"
+    },
+    {
+      "heading": "甘奈发烧（流れ星が消えるまでのジャーニー）",
+      "line": 42,
+      "sha256": "3d01ad80177d93b165b756fe477fd74acd02e7fda358a46cea5dab1f7ee97af6"
+    },
+    {
+      "heading": "杂志与缘日（満開、アルストロメリア流幸福論）",
+      "line": 44,
+      "sha256": "01f3f65eddaa1e65f40351f8cea2f200c6b1872854ddade5f074c50f5d0c827c"
+    },
+    {
+      "heading": "骰子旅行（完録、クエストロメリア！ ～サイコロ編～）",
+      "line": 46,
+      "sha256": "d307b90c304ff6dfba48e7985331edae5b388729c727827c24e6147095c361ba"
+    },
+    {
+      "heading": "广播与信（YOUR MY Love letter）",
+      "line": 48,
+      "sha256": "961b22f44f2a10332e5ad76cdf00d42d5c8dd1f15f4c7c5ece675e4f497fb4a0"
+    },
+    {
+      "heading": "制作人",
+      "line": 52,
+      "sha256": "0a5c6b9cc422bc6fd06634b7348948da271c335d0fe08ce1fdb539cfbf2b1aee"
+    },
+    {
+      "heading": "大崎甘奈",
+      "line": 54,
+      "sha256": "12a72e72249a63d5f61178392a9d6b629348b8f420041ec992706bb0c6648e1c"
+    },
+    {
+      "heading": "桑山千雪",
+      "line": 56,
+      "sha256": "1a72e36385f436dfe00bcb8b6764056910c012d4748bdb5964692ac61c9a562f"
+    },
+    {
+      "heading": "其他偶像",
+      "line": 58,
+      "sha256": "f2ec5288a2f916cc95c15bbef05cfc33a36e19af2255521c4bf4edde2d97e97b"
+    },
+    {
+      "heading": "S.T.E.P.",
+      "line": 62,
+      "sha256": "fffa4ce4ab577c39251b4629bcd6686913cdba4c825e76688f9f58e53a1ad42e"
+    },
+    {
+      "heading": "W.I.N.G.",
+      "line": 64,
+      "sha256": "f36b6176bcea3d16118ad7e6326e3ca16eb50104d3dcdba1101328b27011690b"
+    },
+    {
+      "heading": "G.R.A.D.",
+      "line": 66,
+      "sha256": "6d0358e3694fde36d9859f6117c66250960be72ba2969b757ccb64ddd7c9e909"
+    },
+    {
+      "heading": "Landing Point",
+      "line": 68,
+      "sha256": "daf4edde0fe8bb4ed083bf636cbf013050db6023d212a74d9fdaf7084ce338b1"
+    },
+    {
+      "heading": "卡片里的工作与日常",
+      "line": 70,
+      "sha256": "e341bc2e36184d27628963f32c13941faf92914ce16b9f5051e70d16b9cc0bfc"
+    },
+    {
+      "heading": "喜欢的东西",
+      "line": 82,
+      "sha256": "9c24419e7113c6dd63e8f782ceb768928a36f5564967f4c2c0a902cc343cbc58"
+    },
+    {
+      "heading": "吃的东西",
+      "line": 84,
+      "sha256": "2c057b3800089c39144c4e9505eb855024002da9eccc53a5186c446551f8503e"
+    },
+    {
+      "heading": "不擅长的东西",
+      "line": 86,
+      "sha256": "de2172d65c6b709ec5b4ad0c9040cf44f873bf50079f30def3c3f12fcd242bec"
+    }
+  ],
+  "canon_review": "Upstream citations retained; independent official-story verification not claimed."
+}

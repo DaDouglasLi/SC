@@ -1,0 +1,11 @@
+{
+  "schema": "scvideo.flow-policy.v1",
+  "engine": "langgraph",
+  "graph_version": "scvideo.langgraph.v2",
+  "max_script_revisions": 2,
+  "max_voice_attempts_per_group": 3,
+  "auto_director_for_new_script": true,
+  "automatic_retry": false,
+  "checkpoint_backend": "sqlite",
+  "scheduler_processes": 1
+}

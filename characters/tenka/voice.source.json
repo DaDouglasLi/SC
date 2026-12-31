@@ -1,0 +1,43 @@
+{
+  "provider": "fish_audio",
+  "reference_id": "7f50c8ef897c402fa7967a11aa94261e",
+  "page": "https://fish.audio/m/7f50c8ef897c402fa7967a11aa94261e",
+  "metadata_endpoint": "https://api.fish.audio/model/7f50c8ef897c402fa7967a11aa94261e",
+  "weights": {
+    "status": "not_downloaded",
+    "reason": "This public metadata response is not a downloadable checkpoint."
+  },
+  "training_audio": {
+    "status": "not_downloaded",
+    "reason": "Quality filenames/durations are metadata, not training file URLs."
+  },
+  "samples": [
+    {
+      "index": 0,
+      "title": "Default Sample",
+      "text": "ソロ曲、頑張って練習したから、きっと歌いきれるはず！少しドキドキするけど、みんなに喜んでもらいたいな。私もこの歌で、もっと成長したいです。",
+      "kind": "provider_public_preview_not_training_reference",
+      "synthesis_engine": "not_asserted_by_metadata",
+      "path": "characters/library/captures/20261102T031749186737Z/fish-audio/7f50c8ef897c402fa7967a11aa94261e/sample-01.mp3",
+      "sha256": "f4fe4674c6f55c1e7459bfcd4633b4641165943cb1c7b7c06805e54de34c2be2",
+      "bytes": 237399,
+      "status": "downloaded"
+    }
+  ],
+  "status": "captured",
+  "state": "trained",
+  "visibility": "public",
+  "title": "Osaki Tenka",
+  "provider_author": {
+    "_id": "aaf4566adf9a4d549f60fa0282e0cea4",
+    "nickname": "djeud3423j",
+    "avatar": ""
+  },
+  "licensed": false,
+  "dmca_taken_down": false,
+  "metadata": {
+    "path": "characters/library/captures/20261102T031749186737Z/fish-audio/7f50c8ef897c402fa7967a11aa94261e/metadata.json",
+    "sha256": "8847443a78ba423f8ec81033ad23087cff5cd0edd71f61d1735573d1018a771b",
+    "bytes": 2987
+  }
+}

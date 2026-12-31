@@ -1,0 +1,21 @@
+{
+  "schema": "scvideo.character-profile.v1",
+  "id": "amana",
+  "display_name": "大崎甘奈",
+  "status": "working_profile_from_attributed_upstream_reference",
+  "self_reference": "甘奈",
+  "addresses": {
+    "tenka": "甜花ちゃん",
+    "producer": "プロデューサーさん"
+  },
+  "relationship": "younger twin sister of Tenka",
+  "speech": "speech.json",
+  "voice": "voice.json",
+  "reference": "reference.md",
+  "reference_sha256": "88a26428c2aac6bfd0d8ffd02866e523e203dff48019feacb511ca7471acc0bf",
+  "constraints": [
+    "Do not assume the listener is the producer; use episode scene-state.",
+    "Do not promote this episode jokes or knowledge into permanent identity.",
+    "Upstream assertions and numerical mannerism frequencies require source review before being treated as canon."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "provider": "fish_audio",
+  "reference_id": "79e3dd87aa7649dab07350896ce995ae",
+  "page": "https://fish.audio/m/79e3dd87aa7649dab07350896ce995ae",
+  "metadata_endpoint": "https://api.fish.audio/model/79e3dd87aa7649dab07350896ce995ae",
+  "weights": {
+    "status": "not_downloaded",
+    "reason": "This public metadata response is not a downloadable checkpoint."
+  },
+  "training_audio": {
+    "status": "not_downloaded",
+    "reason": "Quality filenames/durations are metadata, not training file URLs."
+  },
+  "samples": [
+    {
+      "index": 0,
+      "title": "Default Sample",
+      "text": "もう、うるさいなぁ。でも、たまにはそういうのも悪くないかもね。別に、あんたのために言ってるんじゃないんだから、勘違いしないでよね。ほら、早く行くわよ。",
+      "kind": "provider_public_preview_not_training_reference",
+      "synthesis_engine": "not_asserted_by_metadata",
+      "path": "characters/library/captures/20261102T031749186737Z/fish-audio/79e3dd87aa7649dab07350896ce995ae/sample-01.mp3",
+      "sha256": "63614f7bfefa0e449e11189ec6d725c2995695e78f0477a8e52d23dd8b3e1ad8",
+      "bytes": 257461,
+      "status": "downloaded"
+    }
+  ],
+  "status": "captured",
+  "state": "trained",
+  "visibility": "public",
+  "title": "Luca Ikaruga",
+  "provider_author": {
+    "_id": "aaf4566adf9a4d549f60fa0282e0cea4",
+    "nickname": "djeud3423j",
+    "avatar": ""
+  },
+  "licensed": false,
+  "dmca_taken_down": false,
+  "metadata": {
+    "path": "characters/library/captures/20261102T031749186737Z/fish-audio/79e3dd87aa7649dab07350896ce995ae/metadata.json",
+    "sha256": "1a6888a2184ef39b29788285489b4a52d3fee8d01ac93972a4b341e3aa9a7868",
+    "bytes": 3101
+  }
+}

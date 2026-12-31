@@ -1,0 +1,43 @@
+{
+  "provider": "fish_audio",
+  "reference_id": "3543f8d3e498439794f14be23dafbe89",
+  "page": "https://fish.audio/m/3543f8d3e498439794f14be23dafbe89",
+  "metadata_endpoint": "https://api.fish.audio/model/3543f8d3e498439794f14be23dafbe89",
+  "weights": {
+    "status": "not_downloaded",
+    "reason": "This public metadata response is not a downloadable checkpoint."
+  },
+  "training_audio": {
+    "status": "not_downloaded",
+    "reason": "Quality filenames/durations are metadata, not training file URLs."
+  },
+  "samples": [
+    {
+      "index": 0,
+      "title": "Default Sample",
+      "text": "自分らしくない、と感じることも時には大切ですね。新しい発見があるかもしれません。あなたの真っ直ぐな気持ち、私も素敵だと思います。",
+      "kind": "provider_public_preview_not_training_reference",
+      "synthesis_engine": "not_asserted_by_metadata",
+      "path": "characters/library/captures/20261102T031749186737Z/fish-audio/3543f8d3e498439794f14be23dafbe89/sample-01.mp3",
+      "sha256": "5fd6399137e7fa6bb248d41c9337443046954695f732f19ddfd95c87e742ebc1",
+      "bytes": 166764,
+      "status": "downloaded"
+    }
+  ],
+  "status": "captured",
+  "state": "trained",
+  "visibility": "public",
+  "title": "Shirase Sakuya",
+  "provider_author": {
+    "_id": "aaf4566adf9a4d549f60fa0282e0cea4",
+    "nickname": "djeud3423j",
+    "avatar": ""
+  },
+  "licensed": false,
+  "dmca_taken_down": false,
+  "metadata": {
+    "path": "characters/library/captures/20261102T031749186737Z/fish-audio/3543f8d3e498439794f14be23dafbe89/metadata.json",
+    "sha256": "039fc067cfcfe2dd959aa9687d506e1dfef1ac67a240f3c5d775d8f5d0068810",
+    "bytes": 2895
+  }
+}

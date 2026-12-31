@@ -1,0 +1,385 @@
+{
+  "purpose": "Before 29-character onboarding; preserved existing production inputs and approved outputs",
+  "files": [
+    {
+      "path": "characters/amana/profile.json",
+      "sha256": "e8697b4aa6dd1c83ea1a75759d4e11ffbb9699ddbf8ebf4df8cd2c86d3ea67cb",
+      "bytes": 832
+    },
+    {
+      "path": "characters/amana/reference.md",
+      "sha256": "88a26428c2aac6bfd0d8ffd02866e523e203dff48019feacb511ca7471acc0bf",
+      "bytes": 9707
+    },
+    {
+      "path": "characters/amana/reference.source.json",
+      "sha256": "73b042cb5d3894e2d3d7f5f079dc5b82d790896de5ed9a59cfa4eef48a267a01",
+      "bytes": 398
+    },
+    {
+      "path": "characters/amana/speech.json",
+      "sha256": "f450d5018269c39aae8dd93bccfa2a721f85881c3f306308bd6ce2d5d8ea38ee",
+      "bytes": 511
+    },
+    {
+      "path": "characters/amana/visuals/1030140010.json",
+      "sha256": "eae747247c49d3a9adb9f04f5e6e6b53805ce89a2f8eeb23f2d4201c25fd061e",
+      "bytes": 1743
+    },
+    {
+      "path": "characters/amana/voice.json",
+      "sha256": "5674437eebf365a1b4d88aba83faa25917999b6c8d6c4cdf8e3187b2352567f2",
+      "bytes": 274
+    },
+    {
+      "path": "characters/registry.json",
+      "sha256": "ac99588f4d2752e492e45819f7299ebb7e51d35185aebeb9b64bb0986769de6f",
+      "bytes": 549
+    },
+    {
+      "path": "characters/tenka/profile.json",
+      "sha256": "4e3618e2d6d50362cd16d31e75be658c3f9f307df314f95a65b9fa7e1111e03b",
+      "bytes": 830
+    },
+    {
+      "path": "characters/tenka/reference.md",
+      "sha256": "26ffe7ba6459d106c1a81cd86ae107aa2aa72ab86484e10f081eb04f14100516",
+      "bytes": 9447
+    },
+    {
+      "path": "characters/tenka/reference.source.json",
+      "sha256": "a898592c4f3ce107cb838f25eb5358c0bb557b5040f6f177f194c6a4646e49a2",
+      "bytes": 393
+    },
+    {
+      "path": "characters/tenka/speech.json",
+      "sha256": "15095091809b03c28ea55243f7a3badbe576100be117bdc970ccc706094e7422",
+      "bytes": 501
+    },
+    {
+      "path": "characters/tenka/visuals/1030150010.json",
+      "sha256": "0b0058115f55d6ced991ecac03c214a1c3837085e9473a2204c8875329adb009",
+      "bytes": 1506
+    },
+    {
+      "path": "characters/tenka/voice.json",
+      "sha256": "23dc3573d04072c09f6df2bdbfc0fd35506e657bfe2edf24ac943c0d467b8a0f",
+      "bytes": 274
+    },
+    {
+      "path": "contracts/native-policy.v1.json",
+      "sha256": "f6c8aa13e72f7a0ff833f100c48dfb2e959af475a900084eddf3064765a06cde",
+      "bytes": 1810
+    },
+    {
+      "path": "episodes/halloween-twins-native/assets/283background.jpeg",
+      "sha256": "09c30c5491138e4b917a1ea57892fd0ff43c8a7b145b06c08093cf4b5c7d4320",
+      "bytes": 41873
+    },
+    {
+      "path": "episodes/halloween-twins-native/assets/actors/amana/data.atlas",
+      "sha256": "e556e5e39b8b00f68089e548c9923e45af76cd1f6966e55ddc71cef2a8b7666f",
+      "bytes": 7485
+    },
+    {
+      "path": "episodes/halloween-twins-native/assets/actors/amana/data.json",
+      "sha256": "84dab9fb85d4e0b89e2713a9fca2818f7b51a8efa7304dea52cf3102b7fa56b4",
+      "bytes": 742463
+    },
+    {
+      "path": "episodes/halloween-twins-native/assets/actors/amana/data.png",
+      "sha256": "5e4bce3244ee04de33e9488fe5453c3d7e3bc7ae7cf065491edae971a9dc25f9",
+      "bytes": 115148
+    },
+    {
+      "path": "episodes/halloween-twins-native/assets/actors/tenka/data.atlas",
+      "sha256": "5df54cf7530d8e95fcd652dc23c5d488a30448aa687171bec82029c05c719d50",
+      "bytes": 6564
+    },
+    {
+      "path": "episodes/halloween-twins-native/assets/actors/tenka/data.json",
+      "sha256": "087f13de3cf50807bd27d1d137e3448bbaaefacf1b9f8d6f2e70c73f8ab8ebc7",
+      "bytes": 916137
+    },
+    {
+      "path": "episodes/halloween-twins-native/assets/actors/tenka/data.png",
+      "sha256": "f67124dab68eb68e9d2812c8c8d8876235df84b45e52fd179d82a9f58474f420",
+      "bytes": 115020
+    },
+    {
+      "path": "episodes/halloween-twins-native/assets/audio/final-mix.m4a",
+      "sha256": "62af2e47944cd3272104cedd4e1fd6a73781aef31956f7e45f5dc0ab31820d52",
+      "bytes": 2055314
+    },
+    {
+      "path": "episodes/halloween-twins-native/assets/audio/preserved.json",
+      "sha256": "c1eebfc79814298008a1d222305e88b925b8e188fdfe12d25a77fb28a13b9a73",
+      "bytes": 606
+    },
+    {
+      "path": "episodes/halloween-twins-native/assets/music/air-usaf.mp3",
+      "sha256": "139e7a43fc39a5502b58a49b0002f96d37875be3794d2f6938ef59c1f35af1cd",
+      "bytes": 7539726
+    },
+    {
+      "path": "episodes/halloween-twins-native/assets/music/source.json",
+      "sha256": "4fa17f7e77f472fbe6e8069c275dbe1f65e9bbabcdc32bc6a9be471366f6d2df",
+      "bytes": 831
+    },
+    {
+      "path": "episodes/halloween-twins-native/assets/sources.json",
+      "sha256": "6268e7e965e9e57b7a75c6a229ee4dc41ba28fbef60c0a288f4a61d393fddd1b",
+      "bytes": 3088
+    },
+    {
+      "path": "episodes/halloween-twins-native/assets/ui/text-frame-001.png",
+      "sha256": "ad7099472832f3dadf4753718a1eb155d45e0bf5e318564c7929332004afdef8",
+      "bytes": 1252
+    },
+    {
+      "path": "episodes/halloween-twins-native/audio/selected/A01.wav",
+      "sha256": "8af66f20def53e7b2ede1f8b4141b682261d3050cb391f88c3696776f387b862",
+      "bytes": 267572
+    },
+    {
+      "path": "episodes/halloween-twins-native/audio/selected/A02.wav",
+      "sha256": "a995a29c731ddeaca4ce74fdd25ab933edda3405ec6e0d7179c9c7047d100c9f",
+      "bytes": 218532
+    },
+    {
+      "path": "episodes/halloween-twins-native/audio/selected/A03.wav",
+      "sha256": "80e2c3a7566b3a24d195efdb6beea7f6a2bad29ab9a98308e01652b323ea6f3e",
+      "bytes": 276490
+    },
+    {
+      "path": "episodes/halloween-twins-native/audio/selected/A04.wav",
+      "sha256": "f68c39af439f78e187782cf0a9993a4f625ea3c5796db84ecb08b3421715051f",
+      "bytes": 231908
+    },
+    {
+      "path": "episodes/halloween-twins-native/audio/selected/A05.wav",
+      "sha256": "e440dfcbe2db7d0b44b51b0d4a52ff7657274a0734eb4462366ee10762ad77e4",
+      "bytes": 156118
+    },
+    {
+      "path": "episodes/halloween-twins-native/audio/selected/R01.wav",
+      "sha256": "1275a7957bd60c5bc6a132f0a2189e7e557d62c3779ab13996b168f81a312a90",
+      "bytes": 726444
+    },
+    {
+      "path": "episodes/halloween-twins-native/audio/selected/R02.wav",
+      "sha256": "8a80e79a3fd98103dd6b81da4e9d5065529e9247d3e9c5d6ccd705fb192c8a6b",
+      "bytes": 932108
+    },
+    {
+      "path": "episodes/halloween-twins-native/audio/selected/R03.wav",
+      "sha256": "c9af9bc7a1f1ed8f1725289b034d9caa54060a43091618be8b9a9ae4ba126164",
+      "bytes": 451244
+    },
+    {
+      "path": "episodes/halloween-twins-native/audio/selected/R04.wav",
+      "sha256": "46d7ed03319da22b23ba3d366e7eb78a56b7099350ae093c699a42d518ca6622",
+      "bytes": 471698
+    },
+    {
+      "path": "episodes/halloween-twins-native/audio/selected/R05.wav",
+      "sha256": "bed8bcdbe59c2e1e47008f2645649a5eba529357ee73175ee649f530db0e09c3",
+      "bytes": 508844
+    },
+    {
+      "path": "episodes/halloween-twins-native/audio/selected/R06.wav",
+      "sha256": "bad53bb9c0dbcd262e38078ba38d8a8ef0ff99e9a357284ccd6e8070d9dae847",
+      "bytes": 816044
+    },
+    {
+      "path": "episodes/halloween-twins-native/audio/selected/R07.wav",
+      "sha256": "acb4f6de34ab843575e0cb961f54a4ab5b7bf488e8aa19d26e8d82c233442264",
+      "bytes": 681644
+    },
+    {
+      "path": "episodes/halloween-twins-native/audio/selected/R08.wav",
+      "sha256": "7097f4c49a1a8a5dfea3e5c465dca8a6c05d18a6fd9fd863689839e442d4363b",
+      "bytes": 451244
+    },
+    {
+      "path": "episodes/halloween-twins-native/audio/selected/T01.wav",
+      "sha256": "7baa5be7c5dcac5aa07b745bdbaff1945eb01d57bba01d8e845e38ba64a0699b",
+      "bytes": 173950
+    },
+    {
+      "path": "episodes/halloween-twins-native/audio/selected/T02.wav",
+      "sha256": "cf469859034902c35dab8d601bb5bf39104013cc938911a7cce8e76b9aa22f41",
+      "bytes": 240824
+    },
+    {
+      "path": "episodes/halloween-twins-native/audio/selected/T03.wav",
+      "sha256": "3426cb3f9804521d65bca6d4b62d7b132bb2b1ab11d7255597191cb6a98c1b4f",
+      "bytes": 927392
+    },
+    {
+      "path": "episodes/halloween-twins-native/audio/selected/T04.wav",
+      "sha256": "871dd459a01b1074fafedc9be377b684604303063b2e7b0084503f84fab990fe",
+      "bytes": 254198
+    },
+    {
+      "path": "episodes/halloween-twins-native/audio/selected/T_read_end.wav",
+      "sha256": "64a6c81ab0df28fe93d3b5e72e4fbe8fe1fed0cb00c45aa6dc72356c05d05519",
+      "bytes": 144032
+    },
+    {
+      "path": "episodes/halloween-twins-native/audio/selected/T_read_resume.wav",
+      "sha256": "b474d336fed47521eab3fff10bfd7a83c4d5a814ad5c2ecb6b62b038057ceaee",
+      "bytes": 153644
+    },
+    {
+      "path": "episodes/halloween-twins-native/audio/sources/G_b_finish_094d69e8f3e0a8585c60.json",
+      "sha256": "6c9d057f160c2c70ce02debcbd9c3ad9e77f107de77f7b50ff3fbe4fa14d573f",
+      "bytes": 1750
+    },
+    {
+      "path": "episodes/halloween-twins-native/audio/sources/G_b_finish_094d69e8f3e0a8585c60.wav",
+      "sha256": "728564f80737f9ceb9620b6431b4563d43c5aca7c448afdceeab896bbb7c1fd1",
+      "bytes": 2755266
+    },
+    {
+      "path": "episodes/halloween-twins-native/audio/sources/G_b_opening_98d6d7af0c855fe2f50c.json",
+      "sha256": "8454e17a89d34ca5d8e5aa7110b2043bfaff4bd97fb12c4908a068e44dae5315",
+      "bytes": 1258
+    },
+    {
+      "path": "episodes/halloween-twins-native/audio/sources/G_b_opening_98d6d7af0c855fe2f50c.wav",
+      "sha256": "872d5306352093792a63e0e50a17f51b42fe72277e0001ba1b000ce319ecc34e",
+      "bytes": 1658542
+    },
+    {
+      "path": "episodes/halloween-twins-native/audio/sources/G_identity_retained_d4518d4d28847307c9da.json",
+      "sha256": "b16358342fac2e3021b2e13348a309b4858300cfd2bf1e1dae656c1df9aade2b",
+      "bytes": 1375
+    },
+    {
+      "path": "episodes/halloween-twins-native/audio/sources/G_identity_retained_d4518d4d28847307c9da.wav",
+      "sha256": "277c9c894f6d2911d45f755d5929332fda42145fea28ec3254fe080860224889",
+      "bytes": 922932
+    },
+    {
+      "path": "episodes/halloween-twins-native/episode.draft.json",
+      "sha256": "e7246e7422ff4ce1575abf55993a45489ad9630001f1113be9f62f680abb0175",
+      "bytes": 21521
+    },
+    {
+      "path": "episodes/halloween-twins-native/FINAL.json",
+      "sha256": "3562cfe49b8d1a7d2776c24eca82e52955fc7655b3c7ca6a00c0205e6d477dcb",
+      "bytes": 2666
+    },
+    {
+      "path": "episodes/halloween-twins-native/output/halloween-native-bgm.mp4.json",
+      "sha256": "f92515aaa26cb6f4177609278016029e621846b96c46beee7229d4535421caec",
+      "bytes": 2150
+    },
+    {
+      "path": "episodes/halloween-twins-native/output/halloween-native-sharp.mp4",
+      "sha256": "79cbdef20f7f392f834bb85af9815ee1c533689d6db6b8fb9e83abd3f72a548a",
+      "bytes": 38729603
+    },
+    {
+      "path": "episodes/halloween-twins-native/output/halloween-native-sharp.mp4.json",
+      "sha256": "a9c243625c55efea0169f34dd63a20efe520eecf0dd831208f0fc8aa972ff089",
+      "bytes": 2775
+    },
+    {
+      "path": "episodes/halloween-twins-native/output/halloween-native-sharp.poster.png",
+      "sha256": "e9e1e4d2946cce32db6b8b3c6746f1d96393f0472e1f1411a90ed51f1d490fe9",
+      "bytes": 2391012
+    },
+    {
+      "path": "episodes/halloween-twins-native/output/halloween-native.mp4.json",
+      "sha256": "def93b81ce95025c47a12d77541d46067f225d9795915964cc12599bac9447a2",
+      "bytes": 1258
+    },
+    {
+      "path": "episodes/halloween-twins-native/output/subtitles.zh.srt",
+      "sha256": "7a635cf03992f351a747ae91f7cc5476bf5bc50f8920be9dfac10ca1f2498ffe",
+      "bytes": 1465
+    },
+    {
+      "path": "episodes/halloween-twins-native/overrides.json",
+      "sha256": "6f0eb4503089ece785c3d1f9ce2e04c4bfd2ace22aa3d1bebe65e709bba29e41",
+      "bytes": 1061
+    },
+    {
+      "path": "episodes/halloween-twins-native/performance.json",
+      "sha256": "64c7292d2193798cb7f3119ae4f4975c0fcd1c02adcdd465052fe697df1e3383",
+      "bytes": 2049
+    },
+    {
+      "path": "episodes/halloween-twins-native/production/cleanup-migration.json",
+      "sha256": "a8b63154e9356220a0836fe0c7ec73d5d115902464ee3a3858e5fbda81c603b4",
+      "bytes": 523
+    },
+    {
+      "path": "episodes/halloween-twins-native/production/final-review.json",
+      "sha256": "29dbb8fcff392f68a70489d1d59d883dbd504d1d2fe254fa48912ea9e871ecb3",
+      "bytes": 458
+    },
+    {
+      "path": "episodes/halloween-twins-native/production/performance-groups.json",
+      "sha256": "e4003ebc25cbd3b6a2fc1b6ae0e77adc95f8e1fab81304b5610a30bb1029383a",
+      "bytes": 1178
+    },
+    {
+      "path": "episodes/halloween-twins-native/production/scene-state.json",
+      "sha256": "40858aea9e14e295ff7476ecf6074fba7e8ef9dae1ebeb90a47383fb2fc9ef67",
+      "bytes": 671
+    },
+    {
+      "path": "episodes/halloween-twins-native/production/source-cuts.json",
+      "sha256": "57797a254a9645739765ff84fafe6b1a39d5f751fb198cdc102ade865800e3e1",
+      "bytes": 1646
+    },
+    {
+      "path": "episodes/halloween-twins-native/project.json",
+      "sha256": "607e0d51c12a896d3de73def54fd7cb85eb90939f9f3e2a4b066d1cfaf28e288",
+      "bytes": 9178
+    },
+    {
+      "path": "episodes/halloween-twins-native/qa/check-native.mjs",
+      "sha256": "de935e26e2603b7961c7c8733d8ee9c9d9f87f5a348c9e0f9a31696a2ad5c847",
+      "bytes": 7431
+    },
+    {
+      "path": "episodes/halloween-twins-native/qa/mux-preserved-audio.py",
+      "sha256": "e86d71e57d432b95ea319d04b8c8e460a9e9f8b904aeae6ae7ca2b47f2b602f9",
+      "bytes": 1304
+    },
+    {
+      "path": "episodes/halloween-twins-native/qa/render-sharp.mjs",
+      "sha256": "d660d76f21e48df87057b5a6387beba0c71773d3f1adb63c2800e704370b9557",
+      "bytes": 2608
+    },
+    {
+      "path": "episodes/halloween-twins-native/qa/verify-final.py",
+      "sha256": "fe6b79a4bfcff672c65c6cc4882a6b96671dc4cc2dc7547caf5274fe696f4f3d",
+      "bytes": 347
+    },
+    {
+      "path": "episodes/halloween-twins-native/reading.original.ja.txt",
+      "sha256": "814c20fff510123539d7cafa43b6806f117f6d3ff368ee1278a20528d4ceeaef",
+      "bytes": 559
+    },
+    {
+      "path": "episodes/halloween-twins-native/README.md",
+      "sha256": "fafc4401b486db21aa58a30b33ada954b5b87c1498276a3e270af3a5f02606ff",
+      "bytes": 2264
+    },
+    {
+      "path": "episodes/halloween-twins-native/selections.json",
+      "sha256": "5c6f1c0c1f4287d75b5b2b55b34933deeacd9e0dce8b41ff4e5bd4af73122eed",
+      "bytes": 6805
+    },
+    {
+      "path": "episodes/halloween-twins-native/voices.json",
+      "sha256": "6b83995623828a2a545fbb8d870edf7f2f5276db315a60bde22a7ee98beeb695",
+      "bytes": 1825
+    }
+  ]
+}

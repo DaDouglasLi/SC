@@ -1,0 +1,180 @@
+{
+  "schema": "scvideo.character-knowledge-index.v1",
+  "id": "yuika",
+  "facts": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/yuika.md",
+    "sha256": "71aca68a6511d925b4860481f1cee691d2fa826be51d4e9869db1c9b0b9e6133",
+    "bytes": 21706,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/yuika.md",
+    "upstream_path": "characters/facts/yuika.md",
+    "git_blob_sha1": "50f5f4b81918e33c14419059b49cf3df1b04cfba",
+    "kind": "upstream_reference"
+  },
+  "citations": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/yuika.sources.md",
+    "sha256": "d4dbe15dee4abb20693ce86557ad14d1b58f5a7301b9e54f0ec4094a12f4e176",
+    "bytes": 42015,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/yuika.sources.md",
+    "upstream_path": "characters/facts/yuika.sources.md",
+    "git_blob_sha1": "d32a8ec57b39d696f77a66e8c84226c811887f00",
+    "kind": "upstream_reference"
+  },
+  "topics": [
+    {
+      "heading": "基本信息",
+      "line": 2,
+      "sha256": "7b1412e42e0a3b54d95ead3bcba7f412c217ae28fd518628487fe511799d79e1"
+    },
+    {
+      "heading": "兴趣与特技",
+      "line": 4,
+      "sha256": "a458a1326372af6828ff5ec74481e41582376843b96e77780e990f2dd90bf979"
+    },
+    {
+      "heading": "眼镜",
+      "line": 6,
+      "sha256": "afe6eb173a24386bcce80f65e358d36e27779a28d77845fec0b1c15a6f2b39ac"
+    },
+    {
+      "heading": "大学",
+      "line": 8,
+      "sha256": "842197bcf23c710c0a87ba46340ad29c0ed8e6f628aedd870464c15d6a46f817"
+    },
+    {
+      "heading": "独居与房间",
+      "line": 10,
+      "sha256": "0ad83d1018b37669c79d6b3311c18dc4ae26919d52cc0d4bc4970114baba2ecb"
+    },
+    {
+      "heading": "出身地与家人",
+      "line": 12,
+      "sha256": "319888143a6fad6e4ae6b8fd02bbe02ae9f8bdb2d00f5c163e791b5f1f64b197"
+    },
+    {
+      "heading": "上京与出道经过",
+      "line": 14,
+      "sha256": "14731b3b91090d6c98b56f2559df18437f67d3858acf37168d27c0eaa3e3fdec"
+    },
+    {
+      "heading": "偶像宅",
+      "line": 16,
+      "sha256": "724a1f71ec2dcb52682057da896ecab4055b0f7666f4946bf9be33c5a165a85e"
+    },
+    {
+      "heading": "自我认知与性格",
+      "line": 18,
+      "sha256": "ab176970b664aae24cd8483818466d285331154d92ddd73072dca52b365cb1fb"
+    },
+    {
+      "heading": "口调",
+      "line": 20,
+      "sha256": "1a68b75031d720dacf0513c9e2f54532060739dffc18c6c6199de1c482f2e793"
+    },
+    {
+      "heading": "L'Antica",
+      "line": 24,
+      "sha256": "2974f485740202f4fcb53a48649185a7478e28d8f460e37d84b9b817b06c96a3"
+    },
+    {
+      "heading": "制作人",
+      "line": 28,
+      "sha256": "d4fd54846494ecca8586d894bde4e11cab69cab3207f94b2ce768ad1bd5940f7"
+    },
+    {
+      "heading": "月岡恋鐘",
+      "line": 30,
+      "sha256": "6412dbf7ac57634171e4dfa018a1576ca27da1a304f906c12e8c449e9c05fd95"
+    },
+    {
+      "heading": "田中摩美々",
+      "line": 32,
+      "sha256": "10827474c0923d9173300386ee04f7d9553dedfa7e2ac64f18f64df5ce91c38b"
+    },
+    {
+      "heading": "白瀬咲耶",
+      "line": 34,
+      "sha256": "f933f425d949d21cb8a3cdc3ab33fe2774bb124c5b2476d14464f90a03f1760c"
+    },
+    {
+      "heading": "幽谷霧子",
+      "line": 36,
+      "sha256": "f32fe65ecd402de1e46f5f3a7fd22160eda58081b3d59097b98ce8f07cb6af7d"
+    },
+    {
+      "heading": "七草はづき",
+      "line": 38,
+      "sha256": "ddc04c65af2b279179a35464ff56aad3197b48ac407242b28ed1d4675723ea02"
+    },
+    {
+      "heading": "父亲",
+      "line": 40,
+      "sha256": "e25b16929f11121944699e49d58c881da796c55975fa95e70bf35bc7ecce5d58"
+    },
+    {
+      "heading": "母亲",
+      "line": 42,
+      "sha256": "74afe90787e48d949f4fac45e1ab3c1ec6dcd266c92cd9f5d00194fe410926af"
+    },
+    {
+      "heading": "兄与弟",
+      "line": 44,
+      "sha256": "934bf98265826dafb3d132f9f6a7e5a7a0922341b376b00d6ec2d5d1003f6c1e"
+    },
+    {
+      "heading": "老家的猫",
+      "line": 46,
+      "sha256": "dbf753caa9232f6bd27393751da6d246f7822a40320ee4fb8a88485e7bf3f586"
+    },
+    {
+      "heading": "大学的朋友",
+      "line": 48,
+      "sha256": "d97fe750a37fdfbcba422f331097624754a8f24293c274b476ee1ae104de2781"
+    },
+    {
+      "heading": "其他偶像",
+      "line": 50,
+      "sha256": "387c17b30fc8458fb9aaf9f748fbfe484251fa7e499935158d93bd062cbe9e44"
+    },
+    {
+      "heading": "黛冬優子",
+      "line": 52,
+      "sha256": "7bf9ffb71d4425d8ab5cea5d88b294da7c2d7ec317e183c688cc719f89af128f"
+    },
+    {
+      "heading": "相机与照片",
+      "line": 56,
+      "sha256": "ee5a455f779b159796902214cf67d3493b17adb1b070cf0f71e38e5cbdddc8e7"
+    },
+    {
+      "heading": "猫",
+      "line": 58,
+      "sha256": "ed54297230e0b01bc16808acc79e3c6db7828b8e77cb7dd47700d7431ea9d678"
+    },
+    {
+      "heading": "游戏、动画与漫画",
+      "line": 60,
+      "sha256": "86b113f0a80ae0d9e6c7b7386eab787c60fe31980c378af50b35f44c1e8d3016"
+    },
+    {
+      "heading": "时尚与私服",
+      "line": 62,
+      "sha256": "4b68323a9298fb5412dd92c41483fe1a1d62b30ff635407db3a88e4ff2821947"
+    },
+    {
+      "heading": "甜食与咖啡",
+      "line": 64,
+      "sha256": "b9648d396b9abf15a07b586613fe929f33cb4fe8a4e3bbb4b8e9cc1bd5312bcf"
+    },
+    {
+      "heading": "恐怖与惊悚",
+      "line": 66,
+      "sha256": "f6b5e109c9a303220b547100ce08d0fcb376d9afb42958c453e1d3a459ed9230"
+    },
+    {
+      "heading": "雨天",
+      "line": 68,
+      "sha256": "f3e0e8658b3ef3fdbc3b7d229539e3c426c071b82c25709c0dec5c5289bf63f5"
+    }
+  ],
+  "canon_review": "Upstream citations retained; independent official-story verification not claimed."
+}

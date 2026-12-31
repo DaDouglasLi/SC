@@ -1,0 +1,611 @@
+{
+  "schema": "sc.pilot.script.draft.v1",
+  "fps": 60,
+  "actors": [
+    "amana",
+    "tenka"
+  ],
+  "planning": {
+    "status": "Native choreography revision; speech PCM unchanged",
+    "duration": "natural; target frames only storyboard budgets",
+    "approved_insertions": [
+      "T_read_resume: えっと once",
+      "T_read_end: にへへ once"
+    ],
+    "quote_body_unchanged": true
+  },
+  "scenes": [
+    {
+      "id": "halloween_001",
+      "layout": "original_galgame_two_person",
+      "background": "user_provided_283background",
+      "pre_ms": 0,
+      "post_ms": 0,
+      "lines": [
+        {
+          "id": "A01",
+          "speaker": "amana",
+          "status": "draft",
+          "kind": "original_dialogue",
+          "text_ja": "甜花ちゃん、撮るよ。どうぞ☆",
+          "tts_text_ja": "てんかちゃん、撮るよ。どうぞ",
+          "text_zh": "甜花，要开拍啦。请开始☆",
+          "audio": "audio/selected/A01.wav",
+          "target_start_frame": 0,
+          "target_end_frame": 168,
+          "pre_ms": 0,
+          "post_ms": 250,
+          "direction": {
+            "addressed_to": "tenka",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "B",
+            "face_semantic": "friendly",
+            "listener": {
+              "tenka": "calm"
+            },
+            "notes": "Native full intro; authored breath; verified relay/loop; no synthetic bone offsets.",
+            "body_pose": "friendly",
+            "listener_body": {
+              "tenka": "attentive"
+            }
+          }
+        },
+        {
+          "id": "T01",
+          "speaker": "tenka",
+          "status": "draft",
+          "kind": "original_dialogue",
+          "text_ja": "う、うん……。",
+          "tts_text_ja": "う、うん……。",
+          "text_zh": "嗯、嗯……。",
+          "audio": "audio/selected/T01.wav",
+          "target_start_frame": 168,
+          "target_end_frame": 240,
+          "pre_ms": 0,
+          "post_ms": 550,
+          "direction": {
+            "addressed_to": "amana",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "B",
+            "face_semantic": "nervous",
+            "listener": {
+              "amana": "friendly"
+            },
+            "notes": "Native full intro; authored breath; verified relay/loop; no synthetic bone offsets.",
+            "body_pose": "attentive",
+            "listener_body": {
+              "amana": "friendly"
+            }
+          }
+        },
+        {
+          "id": "R01",
+          "speaker": "tenka",
+          "status": "draft",
+          "kind": "verbatim_reading",
+          "text_ja": "人間の三大欲求は、食欲、性欲、睡眠欲。",
+          "tts_text_ja": "人間の三大欲求は、食欲、性欲、睡眠欲。",
+          "text_zh": "人类的三大欲望是食欲、性欲和睡眠欲。",
+          "audio": "audio/selected/R01.wav",
+          "target_start_frame": 240,
+          "target_end_frame": 552,
+          "pre_ms": 0,
+          "post_ms": 250,
+          "direction": {
+            "addressed_to": "amana",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "C",
+            "face_semantic": "serious",
+            "listener": {
+              "amana": "attentive"
+            },
+            "notes": "Native full intro; authored breath; verified relay/loop; no synthetic bone offsets.",
+            "body_pose": "reading",
+            "listener_body": {
+              "amana": "recording"
+            }
+          }
+        },
+        {
+          "id": "R02",
+          "speaker": "tenka",
+          "status": "draft",
+          "kind": "verbatim_reading",
+          "text_ja": "その中でも、えー食欲は人によって生命維持の為に必要な行動であり、",
+          "tts_text_ja": "その中でも、えー食欲は人によって生命維持の為に必要な行動であり、",
+          "text_zh": "其中，呃，食欲是人类为了维持生命所必需的行为，",
+          "audio": "audio/selected/R02.wav",
+          "target_start_frame": 552,
+          "target_end_frame": 984,
+          "pre_ms": 0,
+          "post_ms": 250,
+          "direction": {
+            "addressed_to": "amana",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "C",
+            "face_semantic": "serious",
+            "listener": {
+              "amana": "attentive"
+            },
+            "notes": "Native full intro; authored breath; verified relay/loop; no synthetic bone offsets.",
+            "body_pose": "reading",
+            "listener_body": {
+              "amana": "recording"
+            }
+          }
+        },
+        {
+          "id": "R03",
+          "speaker": "tenka",
+          "status": "draft",
+          "kind": "verbatim_reading",
+          "text_ja": "動物系においては、快感をもたらし、",
+          "tts_text_ja": "動物系においては、快感をもたらし、",
+          "text_zh": "在动物中，它会带来快感，",
+          "audio": "audio/selected/R03.wav",
+          "target_start_frame": 984,
+          "target_end_frame": 1176,
+          "pre_ms": 0,
+          "post_ms": 250,
+          "direction": {
+            "addressed_to": "amana",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "C",
+            "face_semantic": "serious",
+            "listener": {
+              "amana": "attentive"
+            },
+            "notes": "Native full intro; authored breath; verified relay/loop; no synthetic bone offsets.",
+            "body_pose": "guilty",
+            "listener_body": {
+              "amana": "recording"
+            }
+          }
+        },
+        {
+          "id": "R04",
+          "speaker": "tenka",
+          "status": "draft",
+          "kind": "verbatim_reading",
+          "text_ja": "優先して行動するようプログラムされております。",
+          "tts_text_ja": "優先して行動するようプログラムされております。",
+          "text_zh": "使其被设定为优先采取这一行为。",
+          "audio": "audio/selected/R04.wav",
+          "target_start_frame": 1176,
+          "target_end_frame": 1458,
+          "pre_ms": 0,
+          "post_ms": 0,
+          "direction": {
+            "addressed_to": "amana",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "A",
+            "face_semantic": "suppressed_smile",
+            "listener": {
+              "amana": "attentive"
+            },
+            "notes": "Place brief laughter after the sentence, not over its words. Native full intro; authored breath; verified relay/loop; no synthetic bone offsets.",
+            "body_pose": "guilty",
+            "listener_body": {
+              "amana": "recording"
+            }
+          }
+        },
+        {
+          "id": "T_read_resume",
+          "speaker": "tenka",
+          "status": "draft",
+          "kind": "original_dialogue",
+          "text_ja": "えっと……。",
+          "text_zh": "呃……。",
+          "post_ms": 0,
+          "direction": {
+            "addressed_to": "amana",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "B",
+            "face_semantic": "guilty",
+            "body_pose": "guilty",
+            "listener": {
+              "amana": "slightly_confused"
+            },
+            "listener_body": {
+              "amana": "curious"
+            },
+            "notes": "Native full intro; authored breath; verified relay/loop; no synthetic bone offsets."
+          },
+          "target_start_frame": 1458,
+          "target_end_frame": 1498
+        },
+        {
+          "id": "R05",
+          "speaker": "tenka",
+          "status": "draft",
+          "kind": "verbatim_reading",
+          "text_ja": "食事を摂る事により、満足感、また、",
+          "tts_text_ja": "食事を摂る事により、満足感、また、",
+          "text_zh": "进食带来满足感；此外，",
+          "audio": "audio/selected/R05.wav",
+          "target_start_frame": 1498,
+          "target_end_frame": 1708,
+          "pre_ms": 0,
+          "post_ms": 0,
+          "direction": {
+            "addressed_to": "amana",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "C",
+            "face_semantic": "regain_composure",
+            "listener": {
+              "amana": "slightly_confused"
+            },
+            "notes": "Native full intro; authored breath; verified relay/loop; no synthetic bone offsets.",
+            "body_pose": "guilty",
+            "listener_body": {
+              "amana": "curious"
+            }
+          }
+        },
+        {
+          "id": "R06",
+          "speaker": "tenka",
+          "status": "draft",
+          "kind": "verbatim_reading",
+          "text_ja": "美味しいものを食べる事により、喜びは精神上、好ましい影響を与えます。",
+          "tts_text_ja": "美味しいものを食べる事により、喜びは精神上、好ましい影響を与えます。",
+          "text_zh": "吃到美味食物的喜悦，\n也会对精神产生积极影响。",
+          "audio": "audio/selected/R06.wav",
+          "target_start_frame": 1708,
+          "target_end_frame": 2128,
+          "pre_ms": 0,
+          "post_ms": 350,
+          "direction": {
+            "addressed_to": "amana",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "C",
+            "face_semantic": "restrained_smile",
+            "listener": {
+              "amana": "confused"
+            },
+            "notes": "Native full intro; authored breath; verified relay/loop; no synthetic bone offsets.",
+            "body_pose": "guilty",
+            "listener_body": {
+              "amana": "curious"
+            }
+          }
+        },
+        {
+          "id": "R07",
+          "speaker": "tenka",
+          "status": "draft",
+          "kind": "verbatim_reading",
+          "text_ja": "また、その飽くなき追求に情熱を傾ける方々が存在します。",
+          "tts_text_ja": "また、その飽くなき追求に情熱を傾ける方々が存在します。",
+          "text_zh": "也有人怀着热情，\n不知满足地追求这些美味。",
+          "audio": "audio/selected/R07.wav",
+          "target_start_frame": 2128,
+          "target_end_frame": 2410,
+          "pre_ms": 0,
+          "post_ms": 250,
+          "direction": {
+            "addressed_to": "amana",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "C",
+            "face_semantic": "trying_to_finish",
+            "listener": {
+              "amana": "confused"
+            },
+            "notes": "Native full intro; authored breath; verified relay/loop; no synthetic bone offsets.",
+            "body_pose": "guilty",
+            "listener_body": {
+              "amana": "curious"
+            }
+          }
+        },
+        {
+          "id": "R08",
+          "speaker": "tenka",
+          "status": "draft",
+          "kind": "verbatim_reading",
+          "text_ja": "それを、一般的に、食通と呼びます。",
+          "tts_text_ja": "それを、一般的に、食通と呼びます。",
+          "text_zh": "这样的人，一般被称为“美食家”。",
+          "audio": "audio/selected/R08.wav",
+          "target_start_frame": 2410,
+          "target_end_frame": 2680,
+          "pre_ms": 0,
+          "post_ms": 0,
+          "direction": {
+            "addressed_to": "amana",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "A",
+            "face_semantic": "trying_to_finish",
+            "listener": {
+              "amana": "confused"
+            },
+            "notes": "Finish all supplied words before laughing; laughter is part of selected final WAV. Native full intro; authored breath; verified relay/loop; no synthetic bone offsets.",
+            "body_pose": "holding_laugh",
+            "listener_body": {
+              "amana": "curious"
+            }
+          }
+        },
+        {
+          "id": "T_read_end",
+          "speaker": "tenka",
+          "status": "draft",
+          "kind": "original_dialogue",
+          "text_ja": "にへへ……。",
+          "text_zh": "嘿嘿……。",
+          "post_ms": 650,
+          "direction": {
+            "addressed_to": "amana",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "B",
+            "face_semantic": "shy_smile",
+            "body_pose": "holding_laugh",
+            "listener": {
+              "amana": "confused"
+            },
+            "listener_body": {
+              "amana": "curious"
+            },
+            "notes": "Native full intro; authored breath; verified relay/loop; no synthetic bone offsets."
+          },
+          "target_start_frame": 2680,
+          "target_end_frame": 2720
+        },
+        {
+          "id": "A02",
+          "speaker": "amana",
+          "status": "draft",
+          "kind": "original_dialogue",
+          "text_ja": "……今の、何の文章？",
+          "tts_text_ja": "……今の、何の文章？",
+          "text_zh": "……刚才那段，是什么文章呀？",
+          "audio": "audio/selected/A02.wav",
+          "target_start_frame": 2720,
+          "target_end_frame": 2900,
+          "pre_ms": 0,
+          "post_ms": 450,
+          "direction": {
+            "addressed_to": "tenka",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "B",
+            "face_semantic": "curious",
+            "listener": {
+              "tenka": "guilty"
+            },
+            "notes": "REC off; begin post-recording conversation. Native full intro; authored breath; verified relay/loop; no synthetic bone offsets.",
+            "body_pose": "thoughtful",
+            "listener_body": {
+              "tenka": "guilty"
+            }
+          }
+        },
+        {
+          "id": "T02",
+          "speaker": "tenka",
+          "status": "draft",
+          "kind": "original_dialogue",
+          "text_ja": "な、なんでもない……。",
+          "tts_text_ja": "な、なんでもない……。",
+          "text_zh": "没、没什么……。",
+          "audio": "audio/selected/T02.wav",
+          "target_start_frame": 2900,
+          "target_end_frame": 3050,
+          "pre_ms": 0,
+          "post_ms": 380,
+          "direction": {
+            "addressed_to": "amana",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "B",
+            "face_semantic": "guilty_averted_gaze",
+            "listener": {
+              "amana": "curious"
+            },
+            "notes": "Native full intro; authored breath; verified relay/loop; no synthetic bone offsets.",
+            "body_pose": "guilty",
+            "listener_body": {
+              "amana": "thoughtful"
+            }
+          }
+        },
+        {
+          "id": "A03",
+          "speaker": "amana",
+          "status": "draft",
+          "kind": "original_dialogue",
+          "text_ja": "甘奈にも教えてよー。",
+          "tts_text_ja": "あまなにも教えてよー。",
+          "text_zh": "也告诉甘奈嘛。",
+          "audio": "audio/selected/A03.wav",
+          "target_start_frame": 3050,
+          "target_end_frame": 3230,
+          "pre_ms": 0,
+          "post_ms": 250,
+          "direction": {
+            "addressed_to": "tenka",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "B",
+            "face_semantic": "playfully_persistent",
+            "listener": {
+              "tenka": "guilty"
+            },
+            "notes": "Move Amana about 24px toward Tenka once; manual scene event. Native full intro; authored breath; verified relay/loop; no synthetic bone offsets.",
+            "body_pose": "playfully_persistent",
+            "listener_body": {
+              "tenka": "guilty"
+            }
+          }
+        },
+        {
+          "id": "T03",
+          "speaker": "tenka",
+          "status": "draft",
+          "kind": "original_dialogue",
+          "text_ja": "あ……甜花、思い出した……。冷蔵庫にプリン、あるんだった……。食べる……？",
+          "tts_text_ja": "あ……てんか、思い出した……。冷蔵庫にぷりん、あるんだった……。食べる……？",
+          "text_zh": "啊……甜花想起来了……。\n冰箱里有布丁……要吃吗……？",
+          "audio": "audio/selected/T03.wav",
+          "target_start_frame": 3230,
+          "target_end_frame": 3410,
+          "pre_ms": 0,
+          "post_ms": 450,
+          "direction": {
+            "addressed_to": "amana",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "B",
+            "face_semantic": "changing_subject",
+            "listener": {
+              "amana": "curious"
+            },
+            "notes": "Native full intro; authored breath; verified relay/loop; no synthetic bone offsets.",
+            "body_pose": "changing_subject",
+            "listener_body": {
+              "amana": "playfully_persistent"
+            }
+          }
+        },
+        {
+          "id": "A04",
+          "speaker": "amana",
+          "status": "draft",
+          "kind": "original_dialogue",
+          "text_ja": "その前に、教えて？",
+          "tts_text_ja": "その前に、教えて？",
+          "text_zh": "吃之前，先告诉我嘛？",
+          "audio": "audio/selected/A04.wav",
+          "target_start_frame": 3410,
+          "target_end_frame": 3530,
+          "pre_ms": 0,
+          "post_ms": 250,
+          "direction": {
+            "addressed_to": "tenka",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "B",
+            "face_semantic": "gently_persistent",
+            "listener": {
+              "tenka": "shy_smile"
+            },
+            "notes": "Native full intro; authored breath; verified relay/loop; no synthetic bone offsets.",
+            "body_pose": "gently_persistent",
+            "listener_body": {
+              "tenka": "changing_subject"
+            }
+          }
+        },
+        {
+          "id": "T04",
+          "speaker": "tenka",
+          "status": "draft",
+          "kind": "original_dialogue",
+          "text_ja": "ひ、秘密……。",
+          "tts_text_ja": "ひ、秘密……。",
+          "text_zh": "秘、秘密……。",
+          "audio": "audio/selected/T04.wav",
+          "target_start_frame": 3530,
+          "target_end_frame": 3620,
+          "pre_ms": 0,
+          "post_ms": 250,
+          "direction": {
+            "addressed_to": "amana",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "B",
+            "face_semantic": "shy_smile",
+            "listener": {
+              "amana": "playfully_puzzled"
+            },
+            "notes": "Native full intro; authored breath; verified relay/loop; no synthetic bone offsets.",
+            "body_pose": "changing_subject",
+            "listener_body": {
+              "amana": "playfully_puzzled"
+            }
+          }
+        },
+        {
+          "id": "A05",
+          "speaker": "amana",
+          "status": "draft",
+          "kind": "original_dialogue",
+          "text_ja": "もー！",
+          "tts_text_ja": "もー！",
+          "text_zh": "真是的——！",
+          "audio": "audio/selected/A05.wav",
+          "target_start_frame": 3620,
+          "target_end_frame": 3680,
+          "pre_ms": 0,
+          "post_ms": 1400,
+          "direction": {
+            "addressed_to": "tenka",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "B",
+            "face_semantic": "mock_pout",
+            "listener": {
+              "tenka": "shy_smile"
+            },
+            "notes": "Finish voice before target end; retain short visual tail. Native full intro; authored breath; verified relay/loop; no synthetic bone offsets.",
+            "body_pose": "playfully_puzzled",
+            "listener_body": {
+              "tenka": "shy_smile"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

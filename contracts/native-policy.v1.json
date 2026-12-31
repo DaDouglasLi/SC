@@ -1,0 +1,48 @@
+{
+  "schema": "scvideo.native-policy.v1",
+  "id": "official-3.6-verified-2026-11-01",
+  "spine_major_minor": "3.6",
+  "mix_seconds": 0.3,
+  "overlay_alpha": 0.99,
+  "body_entry": "play_from_zero_then_authored_loop_start",
+  "relay": "read_from_previous_animation",
+  "breathing": "authored_only",
+  "bone_overrides": false,
+  "independent_blink": "not_in_examined_adv_chain",
+  "mouth": "authored_curve_and_verified_closed_attachment",
+  "protected_files": [
+    {
+      "path": "pipeline/renderer/native-control.mjs",
+      "sha256": "7eb9190a7305826e44991ff9cacdbf7ea74e35cb7d6e76038232eeb0c6915601"
+    },
+    {
+      "path": "pipeline/renderer/native-actor.mjs",
+      "sha256": "c43d091700c32778264ad345f82e6f28d569f1a12499cbe097a3de1dc7a67680"
+    },
+    {
+      "path": "pipeline/renderer/native-scene.mjs",
+      "sha256": "eefa662a60917d9dcbf6a9c460bebca5211538648bea4bdc4d3eda97b9eb0fec"
+    },
+    {
+      "path": "pipeline/renderer/index-native.html",
+      "sha256": "3ad350d1c43596c31c05fdb1c4e0c6bfbbce188161b9426d91df30a79c1d96c2"
+    },
+    {
+      "path": "pipeline/renderer/shiny-globals.js",
+      "sha256": "613454417c01794b4802dd703d560981374d93b37b6cb87966556c44b023998c"
+    },
+    {
+      "path": "pipeline/renderer/vendor/shiny-scenario/ScenarioPlayer.js",
+      "sha256": "145d243282da3827539f26ff587e419bbc5b2d0e9f082a5878d2ae8e67c721f8"
+    },
+    {
+      "path": "pipeline/renderer/vendor/shiny-scenario/TextPlayer.js",
+      "sha256": "8c3c88748c21e93940245c2b1cbb684d48001beb6764fd5d54e166b15bb66a10"
+    },
+    {
+      "path": "pipeline/renderer/vendor/enza-native/live-engine.js",
+      "sha256": "d19cf67b77d42419a82b77af4fc33e958f7c62ab9da33f5a9e1a34fa6fb053fd"
+    }
+  ],
+  "evidence": "research/game-controller/README.md"
+}

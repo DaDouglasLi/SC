@@ -1,0 +1,145 @@
+{
+  "schema": "scvideo.character-knowledge-index.v1",
+  "id": "kogane",
+  "facts": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/kogane.md",
+    "sha256": "2d06fe0d262ccbb3fc8107eae04e90ab4ef0039af7c6f2b9647b204e0d13779c",
+    "bytes": 9678,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/kogane.md",
+    "upstream_path": "characters/facts/kogane.md",
+    "git_blob_sha1": "4b264f0c21bb3c591be474fb102bcd8fc099bbd7",
+    "kind": "upstream_reference"
+  },
+  "citations": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/kogane.sources.md",
+    "sha256": "a4b7933be9d8b5e5e93d5b1ef1bf3cc5a1a18c04cba743e69ade24931f3e6bba",
+    "bytes": 15457,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/kogane.sources.md",
+    "upstream_path": "characters/facts/kogane.sources.md",
+    "git_blob_sha1": "eb51991f8006bcf05a65506f33c061b40033304c",
+    "kind": "upstream_reference"
+  },
+  "topics": [
+    {
+      "heading": "基本信息",
+      "line": 2,
+      "sha256": "37e803bb4df7fb32c8fd03b2cfb72381cd5ce5799f7ccee3298f447d504d3291"
+    },
+    {
+      "heading": "兴趣与特技",
+      "line": 4,
+      "sha256": "79114fb241e008a5802f0f912bf0623a56db5d4a91f7fcd9891c47c936f876e1"
+    },
+    {
+      "heading": "学校与家庭",
+      "line": 6,
+      "sha256": "5166b60048c1c0ddb7a8cc41f63661c6aed604804ea34981583276e41e9774ff"
+    },
+    {
+      "heading": "名字的由来",
+      "line": 8,
+      "sha256": "023ed7d3484b7d45275b89007b81b303a64680467727a475113aed228c9f2886"
+    },
+    {
+      "heading": "上京与出道前",
+      "line": 10,
+      "sha256": "5a5f90b7bfe0b4236df7c4f27a7634bfbe4b1df8346115e1f43061ccb0d29ca1"
+    },
+    {
+      "heading": "宿舍与房间",
+      "line": 12,
+      "sha256": "5ce3fdf3de0d442e099986b28ae4992e1e5626f6ce4c80f711ce4fa8c9eeedaf"
+    },
+    {
+      "heading": "长崎方言",
+      "line": 14,
+      "sha256": "4b0d85e7f070f1a2566dfde058facb8f6bd97d08bbb9439013a1bc12b2068e8c"
+    },
+    {
+      "heading": "口头禅",
+      "line": 16,
+      "sha256": "85ea59ff7eacebdc1cc36d39ad58e5b55b643878157b178b1b6b4086184434f2"
+    },
+    {
+      "heading": "L'Antica",
+      "line": 20,
+      "sha256": "9f98633eed2ac8db4983b9a50b5539b49936022ed5b2b532e22dd91eb52a84ff"
+    },
+    {
+      "heading": "制作人",
+      "line": 24,
+      "sha256": "abd9021f0e3fed863efc6a50d5ede6cfabbc6b1d0caa1e7cfaa8ab62c142c0cd"
+    },
+    {
+      "heading": "田中摩美々",
+      "line": 26,
+      "sha256": "b09be79840478a5685e4cb6c411ba211b8292e6519eb6c74704d60be60d997db"
+    },
+    {
+      "heading": "白瀬咲耶",
+      "line": 28,
+      "sha256": "3d78b018717bf997bcb2b43f61411c0ca2e60192d72252a24237a0c93b11a07b"
+    },
+    {
+      "heading": "三峰結華",
+      "line": 30,
+      "sha256": "0cf34d3a8afc433b61b4c73b9e2cba324640efac76107ce52356b598c2f26b0a"
+    },
+    {
+      "heading": "幽谷霧子",
+      "line": 32,
+      "sha256": "ef05f41e074506b3fa62348eb7a8115376a8a32b908d3b834ab24198ea0d2058"
+    },
+    {
+      "heading": "七草はづき",
+      "line": 34,
+      "sha256": "ab4261acb98235b3f12bf2fbc1c4858d96ba6acf529198422d70005efe29b087"
+    },
+    {
+      "heading": "父亲",
+      "line": 36,
+      "sha256": "0051b00c9717ed3bdd4214e248876fc6c1a7260f33e044a368476d9f96607c32"
+    },
+    {
+      "heading": "母亲",
+      "line": 38,
+      "sha256": "4fbaa1a6d1f599ec2161ed8cd2905e7cf8860b961f5ead73929cbdec8e3ca07a"
+    },
+    {
+      "heading": "老家的朋友",
+      "line": 40,
+      "sha256": "9b63e92fbb9a3524c9c08939a5ba748caa9ba8a67944f8f8904780eb7c9c5759"
+    },
+    {
+      "heading": "其他偶像",
+      "line": 42,
+      "sha256": "0eeaacd3ebe9659c1c48999afd011e5c50324b57a1eb03f98711c06ecb0a09a4"
+    },
+    {
+      "heading": "料理",
+      "line": 46,
+      "sha256": "2bf2506076bb967acfa653c3436d3b62d0371c7586fe2b1acb3d7086fb0f4fad"
+    },
+    {
+      "heading": "拿手菜与家乡味",
+      "line": 48,
+      "sha256": "10fad02fe087414818a32eff03c79d84f7bdb6a7bef98c3fd35ba91d9f3a0787"
+    },
+    {
+      "heading": "爱吃的东西",
+      "line": 50,
+      "sha256": "4204c1f95292a68070dd24c14c2b539b3c497a716aede37901761b9617e6a194"
+    },
+    {
+      "heading": "故乡长崎",
+      "line": 52,
+      "sha256": "dd778c6b236658bc87cc1919d4691e77551f82b5a3df850e95cbfb69fcbd8026"
+    },
+    {
+      "heading": "害怕的东西",
+      "line": 54,
+      "sha256": "8f63e9ea24beb71d28ace7a184a2dff9b9a5637754be3c3b76b1662c1c8361a6"
+    }
+  ],
+  "canon_review": "Upstream citations retained; independent official-story verification not claimed."
+}

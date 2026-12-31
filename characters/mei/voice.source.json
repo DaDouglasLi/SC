@@ -1,0 +1,43 @@
+{
+  "provider": "fish_audio",
+  "reference_id": "1f0033aac5b34d478ec975114c845bf9",
+  "page": "https://fish.audio/m/1f0033aac5b34d478ec975114c845bf9",
+  "metadata_endpoint": "https://api.fish.audio/model/1f0033aac5b34d478ec975114c845bf9",
+  "weights": {
+    "status": "not_downloaded",
+    "reason": "This public metadata response is not a downloadable checkpoint."
+  },
+  "training_audio": {
+    "status": "not_downloaded",
+    "reason": "Quality filenames/durations are metadata, not training file URLs."
+  },
+  "samples": [
+    {
+      "index": 0,
+      "title": "Default Sample",
+      "text": "プロデューサー、おはよう！オファーの話、考えたんだけど、私、ライブハウスのイベント、出るよ！まだまだだけど、今の私なら気持ちを伝えられるって思うから。私のステージが超うまくいくように、毎日思ってほしい！",
+      "kind": "provider_public_preview_not_training_reference",
+      "synthesis_engine": "not_asserted_by_metadata",
+      "path": "characters/library/captures/20261102T031749186737Z/fish-audio/1f0033aac5b34d478ec975114c845bf9/sample-01.mp3",
+      "sha256": "2cefca1f2333b98a8035ff5a5610da210c402900b1b80e6cc8693437a93691c3",
+      "bytes": 275016,
+      "status": "downloaded"
+    }
+  ],
+  "status": "captured",
+  "state": "trained",
+  "visibility": "public",
+  "title": "Izumi Mei",
+  "provider_author": {
+    "_id": "aaf4566adf9a4d549f60fa0282e0cea4",
+    "nickname": "djeud3423j",
+    "avatar": ""
+  },
+  "licensed": false,
+  "dmca_taken_down": false,
+  "metadata": {
+    "path": "characters/library/captures/20261102T031749186737Z/fish-audio/1f0033aac5b34d478ec975114c845bf9/metadata.json",
+    "sha256": "1c2977925a3adcc01f7aa6269bce8834b3e5eb572934a9409642b886b1190c8c",
+    "bytes": 3107
+  }
+}

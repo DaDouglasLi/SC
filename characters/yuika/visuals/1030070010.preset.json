@@ -1,0 +1,28 @@
+{
+  "schema": "scvideo.character-stage-template.v1",
+  "actor": {
+    "name": "三峰結華",
+    "asset_dir": "characters/yuika/visuals/1030070010",
+    "poses": {
+      "friendly": {
+        "body": "smile1",
+        "face": "face_smile",
+        "mouth": "lip_smile",
+        "mouth_closed": "lip_smile_s"
+      },
+      "neutral": {
+        "body": "wait",
+        "face": "face_smile",
+        "mouth": "lip_smile",
+        "mouth_closed": "lip_smile_s"
+      }
+    },
+    "initial_pose": "friendly",
+    "initial_body": "neutral",
+    "stage_x": 568,
+    "stage_y": 430,
+    "stage_scale": 0.7
+  },
+  "scope": "Explicit smoke-tested action subset; stage composition must be checked in each scene.",
+  "builtin_diagnostics_compatible": true
+}

@@ -1,0 +1,4 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>SC Native Motion</title><link rel="stylesheet" href="/scene.css"><style>#native-layer{position:absolute;inset:0}#native-layer canvas{width:1920px;height:1080px;display:block}</style></head>
+<body><main id="viewport"><div id="stage"><div id="native-layer"></div><div id="rec"><i></i> REC</div></div></main>
+<footer id="controls"><button id="play">播放</button><input id="seek" type="range" min="0" value="0"><span id="position"></span><select id="line-jump"></select><span id="status">正在加载原生演出…</span><a href="/review">试听</a></footer>
+<script src="/runtime/enza-game.js"></script><script>PIXI.Loader={shared:PIXI.loader};PIXI.utils.skipHello();</script><script src="/shiny-globals.js"></script><script src="/vendor/shiny-scenario/TextPlayer.js"></script><script src="/vendor/shiny-scenario/ScenarioPlayer.js"></script><script type="module" src="/native-scene.mjs"></script></body></html>

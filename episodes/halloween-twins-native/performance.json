@@ -1,0 +1,27 @@
+{
+  "b_opening": {
+    "lines": [
+      "R01",
+      "R02"
+    ],
+    "text": "[Keep the reference voice small, close and shy, as in everyday conversation. Read an unfamiliar formal script with soft sentence endings. Only a tiny hesitant inhale at the start; do not project a narrator voice.]人間の三大欲求は、食欲、性欲、睡眠欲。その中でも、[a tiny hesitant breath, then softly says the filler]えー食欲は人によって生命維持の為に必要な行動であり、"
+  },
+  "b_finish": {
+    "lines": [
+      "T_read_resume",
+      "R05",
+      "R06",
+      "R07",
+      "R08",
+      "T_read_end"
+    ],
+    "text": "[Keep the reference voice small, close and shy, as in everyday conversation. Read an unfamiliar formal script with soft sentence endings. Only a tiny hesitant inhale at the start; do not project a narrator voice.][a small embarrassed hesitation, same everyday voice]えっと……。[gently resumes, keeping the same soft close voice]食事を摂る事により、満足感、また、美味しいものを食べる事により、[a short audible breathy laugh escapes; tries to stop it, then continues in the same soft voice]喜びは精神上、好ましい影響を与えます。また、その飽くなき追求に情熱を傾ける方々が存在します。[a smile in the voice, still clearly saying the final sentence]それを、一般的に、食通と呼びます。[speaks this little phrase clearly with a shy smile]にへへ……。"
+  },
+  "accepted_b": {
+    "lines": [
+      "R03",
+      "R04"
+    ],
+    "text": "[Keep the reference voice small, close and shy, as in everyday conversation. Read an unfamiliar formal script with soft sentence endings. Only a tiny hesitant inhale at the start; do not project a narrator voice.]動物系においては、快感をもたらし、[A smile almost escapes; gently hold it back, keeping the same voice.]優先して行動するようプログラムされております。[one small breathy chuckle]"
+  }
+}

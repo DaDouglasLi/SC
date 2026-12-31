@@ -1,0 +1,170 @@
+{
+  "schema": "scvideo.character-knowledge-index.v1",
+  "id": "mikoto",
+  "facts": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/mikoto.md",
+    "sha256": "b00d788b5a39be1e04a791e7fb9fe2ec6659b89c8c03146c0a0e56594b898cfa",
+    "bytes": 25829,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/mikoto.md",
+    "upstream_path": "characters/facts/mikoto.md",
+    "git_blob_sha1": "98fafa975da391163f2ac4d17d8630f305f6c2c7",
+    "kind": "upstream_reference"
+  },
+  "citations": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/mikoto.sources.md",
+    "sha256": "730fda04f662f445c2d1bd49ffd5acc2bc15806cc5d9810124ee221bf94f260a",
+    "bytes": 34274,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/mikoto.sources.md",
+    "upstream_path": "characters/facts/mikoto.sources.md",
+    "git_blob_sha1": "4a2e50ce59047bfa051f44717b315e4ddb0b7a70",
+    "kind": "upstream_reference"
+  },
+  "topics": [
+    {
+      "heading": "基本信息",
+      "line": 2,
+      "sha256": "c8c5cf3d02be328ded124b0f19ee2f5a691ffdd241236353c74596ae7fa901e0"
+    },
+    {
+      "heading": "兴趣与特技",
+      "line": 4,
+      "sha256": "786ce46af3e17eb1ac82d6752901cbb990b091fa599733127d013b263f3e46c3"
+    },
+    {
+      "heading": "自称与说话方式",
+      "line": 6,
+      "sha256": "97b2ad6069bca5f301b343de5048469004e475479452221acd603a69bc566509"
+    },
+    {
+      "heading": "小时候与老家",
+      "line": 8,
+      "sha256": "82ea8cd24dabb760ba360ef68665fbab72eb7e5b4bbad4039337e93c31b721ea"
+    },
+    {
+      "heading": "研究生时代与斑鳩ルカ",
+      "line": 10,
+      "sha256": "0bd35233e2a9e8ef209d4d49b72fe68d5a7ec15c0b175a7073e2261cf59c5c30"
+    },
+    {
+      "heading": "来到283プロ",
+      "line": 12,
+      "sha256": "4af7c13f4b0d60604045f3e534ef9368ca240e85e9cc070c358ea07fc5552f4e"
+    },
+    {
+      "heading": "练习与生活习惯",
+      "line": 14,
+      "sha256": "2d79deefd79851c948bf72da166d060253a38ec1ea56ab04a4cd93d76ae073e4"
+    },
+    {
+      "heading": "SHHis",
+      "line": 18,
+      "sha256": "1a2e0c448b01b906d44e09e16f4f41c5c4f5bf28c622d7f943e94ea217e12ca4"
+    },
+    {
+      "heading": "感謝祭とコンテンポラリー",
+      "line": 20,
+      "sha256": "6aa4e323845114d13402a19f51f5d63d23dd669f8bc09e267e3b6b70c15a097d"
+    },
+    {
+      "heading": "夏フェスとペンシルターン（OO-ct.）",
+      "line": 22,
+      "sha256": "8e82cbd4b897b6e0d1f52c0402748420916ca0eca993eda98d5be8df78dc6d94"
+    },
+    {
+      "heading": "伝えるレッスン（モノラル・ダイアローグス）",
+      "line": 24,
+      "sha256": "d95ff86ba5553f374d8ba1f821b0310e6867a30a15995c425b244d40890528af"
+    },
+    {
+      "heading": "トリビュートギグ（セヴン＃ス）",
+      "line": 26,
+      "sha256": "0c0ded7d044c6f673f6c903c48b74150ce15b831a8e875d3c3c62339e2ba0c90"
+    },
+    {
+      "heading": "ダンスコンテスト（それはとても青く。）",
+      "line": 28,
+      "sha256": "a91a2f80ba4e2edc62bed35036f3c2badab7ddb2990386a518b3b0c7858d32e9"
+    },
+    {
+      "heading": "視線を交わす（Eyes to SHHis）",
+      "line": 30,
+      "sha256": "2cf2c26b0f9681f7c154a03717772dc255033a717cb83b8d2fce6627dc667093"
+    },
+    {
+      "heading": "ふたり芝居（镜像·活动）",
+      "line": 32,
+      "sha256": "5eb3e61f44ab9ff2a54c209157ad8b8652f4ab10ddb84d623e1dae47536fee79"
+    },
+    {
+      "heading": "制作人",
+      "line": 36,
+      "sha256": "1c1e7c84bdba33cd0c79a0337bf7a2d1076ebd9c18ed21af6968121e7bcbf3f2"
+    },
+    {
+      "heading": "七草にちか",
+      "line": 38,
+      "sha256": "7ec6d3ae222a84df65d99c8ecf13d8c546586635f80f72cb0714f93eebcb474f"
+    },
+    {
+      "heading": "斑鳩ルカ",
+      "line": 40,
+      "sha256": "e0872c9fc77a6032c568b365de8e31c71ed86ed9a592e25432fe80f87cb2114e"
+    },
+    {
+      "heading": "七草はづき",
+      "line": 42,
+      "sha256": "64d5b5719581e33acb1597d5d6ebac350e76b4f98f31af2130fbf6a5c7dd670e"
+    },
+    {
+      "heading": "其他偶像",
+      "line": 44,
+      "sha256": "8423fa27c598bcef95c04af4cb8d94f6a56e309de78b38a516ab984aec2ff9eb"
+    },
+    {
+      "heading": "父母",
+      "line": 46,
+      "sha256": "ee18d9abfffad11e9d136880818308421e6b4bd8f63b595904f4e144e989b9bc"
+    },
+    {
+      "heading": "W.I.N.G.",
+      "line": 50,
+      "sha256": "0990524321a82466bf5ec3bdff90ae3e619f4f738fe99fc2e6f1d8190edd9951"
+    },
+    {
+      "heading": "G.R.A.D.",
+      "line": 52,
+      "sha256": "c396bf1e95a08240664ba2248e594a52d7b26dcf2efd8dfe93b83cbe287f8ce8"
+    },
+    {
+      "heading": "Landing Point",
+      "line": 54,
+      "sha256": "3cdd4a4f5f28378cc077bc11bda6931b28b918a097487c174ab1716a525f166f"
+    },
+    {
+      "heading": "演技与模特工作",
+      "line": 56,
+      "sha256": "0259dc778d2c9e759777650337c4dbcb830fdbc9b34ad7e0150708caddf5b16f"
+    },
+    {
+      "heading": "吃的东西",
+      "line": 60,
+      "sha256": "8cb425c2d565e89c2596bdd8f2f433b3f82f354f1c110a393604ffddd7fb7113"
+    },
+    {
+      "heading": "音乐与杂志",
+      "line": 62,
+      "sha256": "a04e31fbd911d12208dcb0564cd750c73d49ea178a021a75c308205d2d9b1e69"
+    },
+    {
+      "heading": "时间与休息",
+      "line": 64,
+      "sha256": "111890c1a6bb809552e1c4bd20b393f3fec49bd5cb708c7ce27274b2d8798bba"
+    },
+    {
+      "heading": "怕的东西",
+      "line": 66,
+      "sha256": "647279f799475c8bac6d125f519803312047823ad3705f69690de90a750928ea"
+    }
+  ],
+  "canon_review": "Upstream citations retained; independent official-story verification not claimed."
+}

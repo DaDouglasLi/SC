@@ -1,0 +1,27 @@
+{
+  "outfit": "stand/1030110010",
+  "files": [
+    {
+      "path": "characters/juri/visuals/1030110010/data.json",
+      "sha256": "16055abc20c29e0487adc9594b84a593f022b950fa93d231c675efa0b3d3e1ce",
+      "bytes": 728073,
+      "url": "https://cf-static.shinycolors.moe/spine/idols/stand/1030110010/data.json",
+      "source_kind": "community mirror of original game asset; not a re-export"
+    },
+    {
+      "path": "characters/juri/visuals/1030110010/data.atlas",
+      "sha256": "1e94a8873efcad9a35f226cd8e657458de3da09a480d94c270cbe7079c7f76fe",
+      "bytes": 8880,
+      "url": "https://cf-static.shinycolors.moe/spine/idols/stand/1030110010/data.atlas",
+      "source_kind": "community mirror of original game asset; not a re-export"
+    },
+    {
+      "path": "characters/juri/visuals/1030110010/data.png",
+      "sha256": "e0ce047084cfcca89fe75be9171f85dfe87b799e33ca37918c7ab190eca5f8f2",
+      "bytes": 120946,
+      "url": "https://cf-static.shinycolors.moe/spine/idols/stand/1030110010/data.png",
+      "source_kind": "community mirror of original game asset; not a re-export"
+    }
+  ],
+  "original_assets_unmodified": true
+}

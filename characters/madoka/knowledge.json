@@ -1,0 +1,160 @@
+{
+  "schema": "scvideo.character-knowledge-index.v1",
+  "id": "madoka",
+  "facts": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/madoka.md",
+    "sha256": "06529f8cd8535a862668fd68fbd01673ca1a90b49fa4f72893dff57767463b77",
+    "bytes": 27139,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/madoka.md",
+    "upstream_path": "characters/facts/madoka.md",
+    "git_blob_sha1": "1150e84bc5bc71c01b283c302202bbf53471bc7d",
+    "kind": "upstream_reference"
+  },
+  "citations": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/madoka.sources.md",
+    "sha256": "1d2cb1bcae39a67801cd5c14317bcaf70dd33b3d0d1079a530cc6eb9818f7ee6",
+    "bytes": 31088,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/madoka.sources.md",
+    "upstream_path": "characters/facts/madoka.sources.md",
+    "git_blob_sha1": "7cc79dca3dad681cdb806747257a13f1ad508e7c",
+    "kind": "upstream_reference"
+  },
+  "topics": [
+    {
+      "heading": "基本信息",
+      "line": 2,
+      "sha256": "66a2a5f991d99957744c0c9c93abf62a8810fb1f0cf9c9da3dc8d87bfec5a7d9"
+    },
+    {
+      "heading": "自称与口吻",
+      "line": 4,
+      "sha256": "ae4d4244e852070987113f2f20f9e76cd78985966e1aac2c7d17c5d1ea8a596a"
+    },
+    {
+      "heading": "「ミスター・〇〇」",
+      "line": 6,
+      "sha256": "792d18cf576d73f1d3a3a93920e33da371247a8be2c4a9a7331a86b68f7bdd80"
+    },
+    {
+      "heading": "学校与日常",
+      "line": 8,
+      "sha256": "e0270f68777167b8424d0ef6dffdd213c8b2bd1da9cc57ed54895a548e3eccb6"
+    },
+    {
+      "heading": "家与家人",
+      "line": 10,
+      "sha256": "670d5d63023e9c81966cc634c8378d2ffd0959ca490a734a3a9e7c6bc8bda077"
+    },
+    {
+      "heading": "成为偶像的经过",
+      "line": 12,
+      "sha256": "e0d5528ecd08e8a79687632277b9dd2389e68381b905042e19dfc5258631bf86"
+    },
+    {
+      "heading": "「アイドルとは？」",
+      "line": 14,
+      "sha256": "877759041a57e26c91c3f3423712ef56bf89595d87de001eb609403c8cfc9f1b"
+    },
+    {
+      "heading": "W.I.N.G.",
+      "line": 16,
+      "sha256": "32e27c8f50f9d9d2f608cd0d8de667a04d8f528fc26f6854708c71c504dcfd12"
+    },
+    {
+      "heading": "G.R.A.D.",
+      "line": 18,
+      "sha256": "d4bce4e94c930878721f19718bb830499d02a43231f1e08aa4eae09765045593"
+    },
+    {
+      "heading": "Landing Point と ソロライブ",
+      "line": 20,
+      "sha256": "b6ede40151dc5203a5b5dd5008774131feae004d9b18e22e9f9a65808f04a8fa"
+    },
+    {
+      "heading": "歌",
+      "line": 22,
+      "sha256": "da055305613dc11a1f0184552987786f94a73beaacbdf9af9ee0a45694970fb9"
+    },
+    {
+      "heading": "演技、模特与其他工作",
+      "line": 24,
+      "sha256": "298dfae4e04f6b2e7969f7bfeddad3d394da9d1a7572a899de54bcd85ef26adf"
+    },
+    {
+      "heading": "美しいもの",
+      "line": 26,
+      "sha256": "fd9b7d552e319c8258ec193c1573cf9d5eb4ab8345d585efc2a349288876b78a"
+    },
+    {
+      "heading": "noctchill",
+      "line": 30,
+      "sha256": "8399309810b13d7b364f1f24803aab431871b01f1df4003b452afd9286419a53"
+    },
+    {
+      "heading": "noctchill 的工作",
+      "line": 32,
+      "sha256": "6cac0cdf79501ebf346e290a2a5e24187a789a29bd81de4a260091d3217b11a1"
+    },
+    {
+      "heading": "继续当偶像的理由",
+      "line": 39,
+      "sha256": "b84a7b944e7b560a43bf1fa33451cfb13377a747f07ca5f2798436d3a0cf0838"
+    },
+    {
+      "heading": "制作人",
+      "line": 43,
+      "sha256": "02611643f263640cde886c86dff3bb798ed5da9ae0a9b81b049333ebd0a3cf01"
+    },
+    {
+      "heading": "浅倉透",
+      "line": 45,
+      "sha256": "8a1bc7bc675392341d29d06aec8e7e5101ed7a822635e3cb6c7513833bbf53d9"
+    },
+    {
+      "heading": "福丸小糸",
+      "line": 47,
+      "sha256": "163f9ce7b51cfada867274f975bb91eabbb248a42314ce8d98f1963837457595"
+    },
+    {
+      "heading": "市川雛菜",
+      "line": 49,
+      "sha256": "fca199d74d1e81e6d2dcafdc4032dc7fdd6b2ba2f465963fd9a2e96f71cc96e8"
+    },
+    {
+      "heading": "母亲",
+      "line": 51,
+      "sha256": "f8dc268e0f914710e8ddc720cd7f31bb86b9eae14c3d3eceb893c38440a18130"
+    },
+    {
+      "heading": "父亲",
+      "line": 53,
+      "sha256": "098955da22ac43d13fc45c0ff1a45ec8fd8bed4ab96d76bbd31f09b3e5d99304"
+    },
+    {
+      "heading": "七草はづき",
+      "line": 55,
+      "sha256": "4e2af8548a2f90d511ce652cfcec9ff818c3ca9bf6d9fb466a6997ba62116b60"
+    },
+    {
+      "heading": "其他偶像",
+      "line": 57,
+      "sha256": "4c6b78db8ea85a866a8322e842f61eca3c939e3e8e5aed21768348dc68f9bc22"
+    },
+    {
+      "heading": "吃的喝的",
+      "line": 61,
+      "sha256": "51970abfa7ae0bef7611b4df4b80299e89f5bd493c43011cec9e63f1f6a931f8"
+    },
+    {
+      "heading": "苦手なもの",
+      "line": 63,
+      "sha256": "f11334c85f396b026ef27a057e487ce7beba32489fc8b777aba0718cec32efc9"
+    },
+    {
+      "heading": "小东西",
+      "line": 65,
+      "sha256": "e205a6750db622c75aa52561d6ba470c44bee636e326edf4f0b2c63b5d56a652"
+    }
+  ],
+  "canon_review": "Upstream citations retained; independent official-story verification not claimed."
+}

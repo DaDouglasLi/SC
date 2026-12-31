@@ -1,0 +1,84 @@
+{
+  "schema": "scvideo.performance-groups.v1",
+  "groups": [
+    {
+      "id": "b_opening",
+      "line_ids": [
+        "R01",
+        "R02"
+      ]
+    },
+    {
+      "id": "accepted_b",
+      "line_ids": [
+        "R03",
+        "R04"
+      ]
+    },
+    {
+      "id": "b_finish",
+      "line_ids": [
+        "T_read_resume",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "T_read_end"
+      ]
+    },
+    {
+      "id": "A01",
+      "line_ids": [
+        "A01"
+      ]
+    },
+    {
+      "id": "T01",
+      "line_ids": [
+        "T01"
+      ]
+    },
+    {
+      "id": "A02",
+      "line_ids": [
+        "A02"
+      ]
+    },
+    {
+      "id": "T02",
+      "line_ids": [
+        "T02"
+      ]
+    },
+    {
+      "id": "A03",
+      "line_ids": [
+        "A03"
+      ]
+    },
+    {
+      "id": "T03",
+      "line_ids": [
+        "T03"
+      ]
+    },
+    {
+      "id": "A04",
+      "line_ids": [
+        "A04"
+      ]
+    },
+    {
+      "id": "T04",
+      "line_ids": [
+        "T04"
+      ]
+    },
+    {
+      "id": "A05",
+      "line_ids": [
+        "A05"
+      ]
+    }
+  ]
+}

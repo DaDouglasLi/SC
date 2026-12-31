@@ -1,0 +1,12 @@
+{
+  "schema": "scvideo.preserved-audio.v1",
+  "path": "assets/audio/final-mix.m4a",
+  "sha256": "62af2e47944cd3272104cedd4e1fd6a73781aef31956f7e45f5dc0ab31820d52",
+  "audio_adts_sha256": "9744e3ddcc912902809bf725b7d91111093ead4e2a097f1ff12cb96a82ee2d5c",
+  "decoded_pcm_sha256": "923c77b959566fdc76f17e4e89dba25fa1a26d2ff19d5fbeb0ba5fed396c3002",
+  "source_video": "output/halloween-native-sharp.mp4",
+  "source_video_sha256": "79cbdef20f7f392f834bb85af9815ee1c533689d6db6b8fb9e83abd3f72a548a",
+  "encoded_and_decoded_identical_to_previous_bgm": true,
+  "sample_rate": 48000,
+  "channels": 2
+}

@@ -1,0 +1,50 @@
+{
+  "status": "final",
+  "user_approved": true,
+  "approval_date": "2026-11-01",
+  "approval_scope": "The completed video as delivered, including selected voices, choreography, BGM and clarity revision",
+  "approval_instruction": "将这一版作为最终版",
+  "video": "output/halloween-native-sharp.mp4",
+  "sha256": "79cbdef20f7f392f834bb85af9815ee1c533689d6db6b8fb9e83abd3f72a548a",
+  "duration_seconds": 97.55,
+  "frames": 5853,
+  "fps": "60",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "logical_canvas": [
+    1136,
+    640
+  ],
+  "physical_canvas": [
+    2272,
+    1280
+  ],
+  "media_receipt": "output/halloween-native-sharp.mp4.json",
+  "render_input_receipt": ".build/render-inputs.json",
+  "render_input_receipt_sha256": "615a8fb921b4438db3ed7acaf20ba0cf699be488203ea98a09a19c189ec73ffd",
+  "timeline_sha256": "1edff49e5c1920a66741a19a2c962bd206623d239bd02d3895eece056c6e0712",
+  "selected_audio_sha256": {
+    "A01": "8af66f20def53e7b2ede1f8b4141b682261d3050cb391f88c3696776f387b862",
+    "T01": "7baa5be7c5dcac5aa07b745bdbaff1945eb01d57bba01d8e845e38ba64a0699b",
+    "A02": "a995a29c731ddeaca4ce74fdd25ab933edda3405ec6e0d7179c9c7047d100c9f",
+    "T02": "cf469859034902c35dab8d601bb5bf39104013cc938911a7cce8e76b9aa22f41",
+    "A03": "80e2c3a7566b3a24d195efdb6beea7f6a2bad29ab9a98308e01652b323ea6f3e",
+    "T03": "3426cb3f9804521d65bca6d4b62d7b132bb2b1ab11d7255597191cb6a98c1b4f",
+    "A04": "f68c39af439f78e187782cf0a9993a4f625ea3c5796db84ecb08b3421715051f",
+    "T04": "871dd459a01b1074fafedc9be377b684604303063b2e7b0084503f84fab990fe",
+    "A05": "e440dfcbe2db7d0b44b51b0d4a52ff7657274a0734eb4462366ee10762ad77e4",
+    "R01": "1275a7957bd60c5bc6a132f0a2189e7e557d62c3779ab13996b168f81a312a90",
+    "R02": "8a80e79a3fd98103dd6b81da4e9d5065529e9247d3e9c5d6ccd705fb192c8a6b",
+    "R03": "c9af9bc7a1f1ed8f1725289b034d9caa54060a43091618be8b9a9ae4ba126164",
+    "R04": "46d7ed03319da22b23ba3d366e7eb78a56b7099350ae093c699a42d518ca6622",
+    "T_read_resume": "b474d336fed47521eab3fff10bfd7a83c4d5a814ad5c2ecb6b62b038057ceaee",
+    "R05": "bed8bcdbe59c2e1e47008f2645649a5eba529357ee73175ee649f530db0e09c3",
+    "R06": "bad53bb9c0dbcd262e38078ba38d8a8ef0ff99e9a357284ccd6e8070d9dae847",
+    "R07": "acb4f6de34ab843575e0cb961f54a4ab5b7bf488e8aa19d26e8d82c233442264",
+    "R08": "7097f4c49a1a8a5dfea3e5c465dca8a6c05d18a6fd9fd863689839e442d4363b",
+    "T_read_end": "64a6c81ab0df28fe93d3b5e72e4fbe8fe1fed0cb00c45aa6dc72356c05d05519"
+  },
+  "note": "Final approval is recorded here without changing historical selections or pinned production inputs. Future experiments should use a separate output or episode."
+}

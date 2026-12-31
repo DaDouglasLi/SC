@@ -1,0 +1,43 @@
+{
+  "provider": "fish_audio",
+  "reference_id": "bf578eec18ca49daaf9216f5df3fabd4",
+  "page": "https://fish.audio/m/bf578eec18ca49daaf9216f5df3fabd4",
+  "metadata_endpoint": "https://api.fish.audio/model/bf578eec18ca49daaf9216f5df3fabd4",
+  "weights": {
+    "status": "not_downloaded",
+    "reason": "This public metadata response is not a downloadable checkpoint."
+  },
+  "training_audio": {
+    "status": "not_downloaded",
+    "reason": "Quality filenames/durations are metadata, not training file URLs."
+  },
+  "samples": [
+    {
+      "index": 0,
+      "title": "Default Sample",
+      "text": "結婚式の撮影、少し緊張するけれど、幸せな瞬間を表現できるように頑張ります。大切な日を、最高の形で残せるよう、心を込めてお手伝いさせてください。この声が、あなたの特別な記憶に寄り添えたら嬉しいです。",
+      "kind": "provider_public_preview_not_training_reference",
+      "synthesis_engine": "not_asserted_by_metadata",
+      "path": "characters/library/captures/20261102T031749186737Z/fish-audio/bf578eec18ca49daaf9216f5df3fabd4/sample-01.mp3",
+      "sha256": "c8d801c03592fe69c0ed3de5b4b3228574f5ee9ffb67de90e05dafafc53b3947",
+      "bytes": 258715,
+      "status": "downloaded"
+    }
+  ],
+  "status": "captured",
+  "state": "trained",
+  "visibility": "public",
+  "title": "Aketa Mikoto",
+  "provider_author": {
+    "_id": "aaf4566adf9a4d549f60fa0282e0cea4",
+    "nickname": "djeud3423j",
+    "avatar": ""
+  },
+  "licensed": false,
+  "dmca_taken_down": false,
+  "metadata": {
+    "path": "characters/library/captures/20261102T031749186737Z/fish-audio/bf578eec18ca49daaf9216f5df3fabd4/metadata.json",
+    "sha256": "ee8b38091c9dffc28b1b18b5c9783e0519e48269cceaf9ed6dc7d90d45f1773e",
+    "bytes": 3119
+  }
+}

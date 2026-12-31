@@ -1,0 +1,200 @@
+{
+  "schema": "scvideo.character-knowledge-index.v1",
+  "id": "rinze",
+  "facts": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/rinze.md",
+    "sha256": "9b869cec83112d18ef00c5b916d3747f0921fe17764b3512c134b3851d93e513",
+    "bytes": 34545,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/rinze.md",
+    "upstream_path": "characters/facts/rinze.md",
+    "git_blob_sha1": "09cff19ec77f9f1e35b7e97eeb26d2e38484388b",
+    "kind": "upstream_reference"
+  },
+  "citations": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/rinze.sources.md",
+    "sha256": "e6368ae28eb373c2c0502f00e31f4ed4cf21f8be5cbc870c10c19ace678bfcf6",
+    "bytes": 40042,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/rinze.sources.md",
+    "upstream_path": "characters/facts/rinze.sources.md",
+    "git_blob_sha1": "44e5a0220cc17f2f05c62238e0e44a98336f25a6",
+    "kind": "upstream_reference"
+  },
+  "topics": [
+    {
+      "heading": "基本信息",
+      "line": 2,
+      "sha256": "5d4920de19ecc592918a119a8fea02a676eb5fe61e5f8bd97e9a8bccff9307ba"
+    },
+    {
+      "heading": "兴趣与特技",
+      "line": 4,
+      "sha256": "9b649e8b45c68967d7640f1805b8a3aa81d886ec7d3a332c84b376f98a8ae569"
+    },
+    {
+      "heading": "自称与说话方式",
+      "line": 6,
+      "sha256": "56d21840b8497599edd020621a2ed0dffeed22fc80c21dfddc018ffa11dfcc1b"
+    },
+    {
+      "heading": "学校",
+      "line": 8,
+      "sha256": "2333c1cb342e606ba0bed55b23f102891239b884812d418ac527f56a07f9446d"
+    },
+    {
+      "heading": "宿舍",
+      "line": 10,
+      "sha256": "90065a11c93ad884700d99fd85b470e3ff6a7a33c2fbb42cb54cb521fe55ecdb"
+    },
+    {
+      "heading": "舞与「型」",
+      "line": 12,
+      "sha256": "a39110c8b6492409a5341b689f0cb42de23c157be3fa02c3ac10f37047d28941"
+    },
+    {
+      "heading": "放課後クライマックスガールズ",
+      "line": 16,
+      "sha256": "a792649d3ef4f6cca9187e4f2102c7b9a90792cc5748075350cef2e6c4af9965"
+    },
+    {
+      "heading": "感謝祭と秘密基地（ファン感謝祭編）",
+      "line": 18,
+      "sha256": "e1eef9c751d76eab1b2d6c6bb9d786bcc8fb1e1115f89643e818783efb4c2819"
+    },
+    {
+      "heading": "学校合宿（活动003）",
+      "line": 20,
+      "sha256": "a683ce618d7d1e4ebb7579f4ae4ca852590059827617bfbd8731135de0d0825f"
+    },
+    {
+      "heading": "海の家（活动005）",
+      "line": 22,
+      "sha256": "a011034229b7d89f4a89531a00090949ce3647b61b82d33b14869e0ad31f60f8"
+    },
+    {
+      "heading": "かるた大会（活动008）",
+      "line": 24,
+      "sha256": "21837511c445ab97fafaacf252ab74d97532604d02abefc1ee3d57d99781f925"
+    },
+    {
+      "heading": "新年配信と秘密任務（くつろぎクライマックスガールズ）",
+      "line": 26,
+      "sha256": "ad4bfbf576583bd2d4d15ea4ac53dc9f1959ae7d832aa655d31e9c20b8f203e8"
+    },
+    {
+      "heading": "『死神』（many screens）",
+      "line": 28,
+      "sha256": "09f51e97905494b7fad58968a5007edd1d181c9b6cb9dcfc87f54ee7e2658c48"
+    },
+    {
+      "heading": "商店街（階段の先の君へ）",
+      "line": 30,
+      "sha256": "b4211e9be8d887231c066e0f680f7d42ddda8228f087b226690ed897eca64705"
+    },
+    {
+      "heading": "先生へのサプライズ（アフター・スクール・タイム）",
+      "line": 32,
+      "sha256": "038926440e9c69be17e2fd20e2a5d368fde0e7cd49fbc7cc9b01b324dcbecc5f"
+    },
+    {
+      "heading": "ドッキリ（ミッション・コンプリート！）",
+      "line": 34,
+      "sha256": "57eb3c78a9d492915f9d86c3c5fc34ca9b32d8d07a44c735555ad18bbe3867af"
+    },
+    {
+      "heading": "憧れ（夢色ストライド、どこまでも）",
+      "line": 36,
+      "sha256": "fd94bdc26440a16b0fe59b3bc04b5a706110b05593d23fffccf74778452c793e"
+    },
+    {
+      "heading": "ホップ・ステップ・ジャーニー（活动062）",
+      "line": 38,
+      "sha256": "3ef9bf7329d121fded6cfb9e8de10f843b3f092014cbd53eb4c6e8ddc382052b"
+    },
+    {
+      "heading": "鳥取の美術館（活动092）",
+      "line": 40,
+      "sha256": "2dea27519fad70cd62bc2725ba172cc012ae3e43c424423944038ee68fe5de59"
+    },
+    {
+      "heading": "制作人",
+      "line": 44,
+      "sha256": "e36d0b8eac62c8d82c1fff9818750478f54c67f5fc4b9aae7f256bf6f284b63b"
+    },
+    {
+      "heading": "小宮果穂",
+      "line": 46,
+      "sha256": "0621f453c9c71a35afbf44b9b7c269fbf678484330f74768852f0dd3c83669e3"
+    },
+    {
+      "heading": "園田智代子",
+      "line": 48,
+      "sha256": "d8a65b01de9519cb93abfc3bac868612c8a7131fcbdf15661fbfbfebe19b0751"
+    },
+    {
+      "heading": "西城樹里",
+      "line": 50,
+      "sha256": "07122302cbee54f539a8f819e8719a7cdf3b380ed4147ead3801f3234b14b2fb"
+    },
+    {
+      "heading": "有栖川夏葉",
+      "line": 52,
+      "sha256": "08373bac5c1ef8664d8a156eae3f42f2a4754a39ef3b3d39c5584b9d956020e8"
+    },
+    {
+      "heading": "其他偶像",
+      "line": 54,
+      "sha256": "65c5e4783d9f6bb855c0288662a4cc0247f6977eff3779441f1c335f72455fa4"
+    },
+    {
+      "heading": "七草はづき、社长",
+      "line": 56,
+      "sha256": "1780582cdf3affdc46a0565060775488b26edc3eaa78344961dd46b588c4126e"
+    },
+    {
+      "heading": "家人",
+      "line": 58,
+      "sha256": "ae68fbcdb758c3271b13f108cec2bfeb6569bff4edf00117003ea0ecdb651965"
+    },
+    {
+      "heading": "W.I.N.G.",
+      "line": 68,
+      "sha256": "74cc062298b90a88af24aff14cc69f93e32f41f2835b09fe482b6e074873c34e"
+    },
+    {
+      "heading": "S.T.E.P.",
+      "line": 70,
+      "sha256": "1ddc65e0844675efc84334bed74079293475b0bf6000500d1738d9abfe05cd11"
+    },
+    {
+      "heading": "G.R.A.D.",
+      "line": 72,
+      "sha256": "b9773541050ff74a9f805ee425383f9239d1fb32e50aac2de9ce2554bda2d8d3"
+    },
+    {
+      "heading": "Landing Point",
+      "line": 74,
+      "sha256": "1e70a42a6858e35df00a53fa795f9ebfa0a33f5b5ba9a09b4a040aa7285381e0"
+    },
+    {
+      "heading": "卡片里的工作与日常",
+      "line": 76,
+      "sha256": "2787fda7ca15b3052d1c274a3087a8666da92035ae35cbc5de6a3e9f7c39de44"
+    },
+    {
+      "heading": "喜欢的东西",
+      "line": 90,
+      "sha256": "fba48a5292f140fb1e18dc84feeafdb4d19f52cec6b2019ba7aea2a8038077d9"
+    },
+    {
+      "heading": "吃的东西",
+      "line": 92,
+      "sha256": "1f521c0781d45170342bcafca402adf54dbd0891b718782849857b50dbd2cd3d"
+    },
+    {
+      "heading": "不熟悉的东西",
+      "line": 94,
+      "sha256": "01d1d6c0128151584a9afed22edf259ad14704cfb334ccf314b97afacb27c106"
+    }
+  ],
+  "canon_review": "Upstream citations retained; independent official-story verification not claimed."
+}

@@ -1,0 +1,175 @@
+{
+  "schema": "scvideo.character-knowledge-index.v1",
+  "id": "amana",
+  "facts": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/amana.md",
+    "sha256": "3f62b2f531e40d4169cec1eee1a5aa8456bfc496a520e0716b96bf0ffbd52d2c",
+    "bytes": 30831,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/amana.md",
+    "upstream_path": "characters/facts/amana.md",
+    "git_blob_sha1": "232d9d42c537031c697623fae7d95eda46bc9884",
+    "kind": "upstream_reference"
+  },
+  "citations": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/amana.sources.md",
+    "sha256": "29e7c78bb8e88c1a3974dfe4c007371134c141a1425abca570998b06e672fe38",
+    "bytes": 41178,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/amana.sources.md",
+    "upstream_path": "characters/facts/amana.sources.md",
+    "git_blob_sha1": "3d2d4e30aa4e3327498d3e80d5cf953fab8e267e",
+    "kind": "upstream_reference"
+  },
+  "topics": [
+    {
+      "heading": "基本信息",
+      "line": 2,
+      "sha256": "dfe119c78f7a1b41aa8bf34267912e72dec2970ba0c7c5d4b34f3832109eb0df"
+    },
+    {
+      "heading": "兴趣与特技",
+      "line": 4,
+      "sha256": "7ea39c8d7a2dc66107366ea02607d7edde8879e9625e7753c6ce0a7c5c24e307"
+    },
+    {
+      "heading": "自称与说话方式",
+      "line": 6,
+      "sha256": "fa0c2e15934974491ad923054cae03c82b52ba83e447314937965d6643012c99"
+    },
+    {
+      "heading": "家人",
+      "line": 8,
+      "sha256": "2ddb960ab091740983e637fd54fc8c3158bad3a6cb44e30b8b024c1ab1aa3c19"
+    },
+    {
+      "heading": "搬家与地元",
+      "line": 10,
+      "sha256": "b9110861f2a045c8c3f27f6979c3b1c9b1a6243733b446412209a7101af366fb"
+    },
+    {
+      "heading": "学校与朋友",
+      "line": 12,
+      "sha256": "1238a93aade282acce3cdb8aeffcc03a9a6e93cc4b52c2b36c49e52890bf3688"
+    },
+    {
+      "heading": "ALSTROEMERIA",
+      "line": 16,
+      "sha256": "8e1c91b29540b180e1d363276d6dde6de47b1478e61c7048e5454916d2bea374"
+    },
+    {
+      "heading": "组合的结成（よっつのものがたり）",
+      "line": 18,
+      "sha256": "157f745bed9dabe6ff5ab6aa78e9bb5b2309cd1b8df6cc349634d7af24934974"
+    },
+    {
+      "heading": "感謝祭（私たちの未来）",
+      "line": 20,
+      "sha256": "8ccafb9851120d8473a492cd607f09390b4cf1955dff763e6c80ed10dc3ff322"
+    },
+    {
+      "heading": "アンカーボルトソング",
+      "line": 22,
+      "sha256": "80c9c62bc015e0e0bf834d8650e12dc07f8542b258e75e990a818f1a58279b3c"
+    },
+    {
+      "heading": "『アプリコット』（薄桃色にこんがらがって）",
+      "line": 24,
+      "sha256": "e81a9d4aa053f28df61841d7a1ce65549329cf6f5cd3bff1b80e09b08cd31e2a"
+    },
+    {
+      "heading": "満開、アルストロメリア流幸福論",
+      "line": 26,
+      "sha256": "9b788f77485ff60a081c043c5485b2358048ec817065aa39b99ee90a64f8a9f5"
+    },
+    {
+      "heading": "流れ星が消えるまでのジャーニー",
+      "line": 28,
+      "sha256": "3441d1dbeee432c81a92a324afe8b7d5ee2da1cce501d540eb69ae4eb152e3b3"
+    },
+    {
+      "heading": "完録、クエストロメリア！（サイコロ編）",
+      "line": 30,
+      "sha256": "f73f4b187106fa862d7eb9b0fde3a930d18b8e6572111beb26ddfd1e64233604"
+    },
+    {
+      "heading": "「好き」はわがまま（镜像·活动065）",
+      "line": 32,
+      "sha256": "8333bda02cfafb91b8abc030a72d82f8a6056ef49f55e334faf9b2d14345934b"
+    },
+    {
+      "heading": "期間限定配信（镜像·活动077）",
+      "line": 34,
+      "sha256": "1c6c8b33bd23874ffd1617535e8373d0d058b7ba079095c00d59cafaf0919da6"
+    },
+    {
+      "heading": "其他组合活动",
+      "line": 36,
+      "sha256": "cb446c2b8badc98041e8739bdb0fcd07c57eed84047adefd5fb27ec017616ece"
+    },
+    {
+      "heading": "制作人",
+      "line": 44,
+      "sha256": "ced05f066afeebe5b3f8a6b980ec20809e013d55044041775c099a08f90d6a45"
+    },
+    {
+      "heading": "大崎甜花",
+      "line": 46,
+      "sha256": "ca66e9f58e840ba8ea5601c4167f2bb2a7db8e24e642136345c0c5b389ec6993"
+    },
+    {
+      "heading": "桑山千雪",
+      "line": 48,
+      "sha256": "759a4fdbd94033613fd0c711ecc7e23c34203addb797929188283beef65c483f"
+    },
+    {
+      "heading": "其他偶像",
+      "line": 50,
+      "sha256": "9f0aeb142b3162a19109cbb9f7417f4570beff61775521159e73f51a40bcd768"
+    },
+    {
+      "heading": "被发掘（S.T.E.P.）",
+      "line": 54,
+      "sha256": "df0144e521b6ca2c4d9f9f27674385756ad8c100d17a45fb976851b5f1fbd2b9"
+    },
+    {
+      "heading": "W.I.N.G.",
+      "line": 56,
+      "sha256": "41ef52f4ffc6d2bcc5d6b0c50dd51faf275903325f0ec805adc23f83b73f7580"
+    },
+    {
+      "heading": "G.R.A.D.",
+      "line": 58,
+      "sha256": "db9b016ad39a8ac6005735f7ce25881ba7b64d96fad4083d72062bff68d1b57a"
+    },
+    {
+      "heading": "Landing Point",
+      "line": 60,
+      "sha256": "f2b8b56c1356d5b013a1c5476091b9e071b504716d595df7a072f1286c19e293"
+    },
+    {
+      "heading": "卡片里的工作与日常",
+      "line": 62,
+      "sha256": "08e47947542116cd53eaa360243abac6c3925836887bdd8fba205f0e5c1cf53f"
+    },
+    {
+      "heading": "时尚与美容",
+      "line": 75,
+      "sha256": "739da5228203972c924ecd452763a0c4639633ef11412837f15285e2bfd55628"
+    },
+    {
+      "heading": "吃的东西",
+      "line": 77,
+      "sha256": "759ee0549619ebdf6149f9c3b25ece94defc4dc229ef96ff8760ef623471ddd5"
+    },
+    {
+      "heading": "读书与写东西",
+      "line": 79,
+      "sha256": "da96c1b7300e7d3984d95fb4a1e46501579f2ac1893275c5fcac451092254383"
+    },
+    {
+      "heading": "怕的东西",
+      "line": 81,
+      "sha256": "e726701cc45e59a4793dc23e8cd2b5b8a36e5e6e79fed187ccb5bfd3575069ea"
+    }
+  ],
+  "canon_review": "Upstream citations retained; independent official-story verification not claimed."
+}

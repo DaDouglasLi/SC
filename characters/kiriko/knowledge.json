@@ -1,0 +1,170 @@
+{
+  "schema": "scvideo.character-knowledge-index.v1",
+  "id": "kiriko",
+  "facts": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/kiriko.md",
+    "sha256": "54f4fdc56f7d9d59df189ece8a00169fa77a3962fc69281012195e10ce3b0343",
+    "bytes": 20188,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/kiriko.md",
+    "upstream_path": "characters/facts/kiriko.md",
+    "git_blob_sha1": "6a0b9e07e390b77b4aa4c5ffa2b38548315b3a92",
+    "kind": "upstream_reference"
+  },
+  "citations": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/kiriko.sources.md",
+    "sha256": "ff43b51682db6ddd04d7fe6fd7ae290f6dc442645a551436b038a6d388ea391d",
+    "bytes": 51866,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/kiriko.sources.md",
+    "upstream_path": "characters/facts/kiriko.sources.md",
+    "git_blob_sha1": "686e4d0a3f44d5f839a38738c6cb1d9a576cebe3",
+    "kind": "upstream_reference"
+  },
+  "topics": [
+    {
+      "heading": "基本信息",
+      "line": 2,
+      "sha256": "34bb82ca5c386dde316d9a3c22ee1b8d92961d1ef01b5efe015dc77ae3c88664"
+    },
+    {
+      "heading": "兴趣与特技",
+      "line": 4,
+      "sha256": "57cc981215979b84c8e963be9898ab7aae029b921925f090059be75ccdbd81b6"
+    },
+    {
+      "heading": "绷带",
+      "line": 6,
+      "sha256": "237c48ec91ef8424a72d8723d1e7f27da2d9e7b32d35d14b149311fae187668d"
+    },
+    {
+      "heading": "学校",
+      "line": 8,
+      "sha256": "7ac85554f733870de3a00142824c7a05d467d2249511647d4a78aaf5306d1422"
+    },
+    {
+      "heading": "家庭",
+      "line": 10,
+      "sha256": "ead65f7d5fbf2836587e3a33ea60d3c5b5b354bb4fd053649494aba220d8d4ce"
+    },
+    {
+      "heading": "医院与志愿者",
+      "line": 12,
+      "sha256": "5d9969699aeb2b04e0030a6a0c09e797c514de2593d76ac9025805cb2c9a2914"
+    },
+    {
+      "heading": "小时候的游戏",
+      "line": 14,
+      "sha256": "1ffe6249576a47b991d97a7bc4e9af931b8f30d81318090d8c5ff94d30a2cc0b"
+    },
+    {
+      "heading": "成为偶像的经过",
+      "line": 16,
+      "sha256": "316e71ad0376839db3045a8335343fc703c9e6f902b7ec08a3fbb5aa9a985959"
+    },
+    {
+      "heading": "医生与偶像",
+      "line": 18,
+      "sha256": "f6dab3322ccd62238c973b5008808519678ddeadae1fde35b11281ea155c545b"
+    },
+    {
+      "heading": "家用机器人「霧ちゃん」",
+      "line": 20,
+      "sha256": "01e8e0e857f3fa091598d3235ede5c7af2edb8959e0704cbf00226ee5d8f805c"
+    },
+    {
+      "heading": "说话方式",
+      "line": 22,
+      "sha256": "7ba6661795f5fd7bde34845f6e59c298c9ad24017a01918802d64920fbcb0d13"
+    },
+    {
+      "heading": "L'Antica",
+      "line": 26,
+      "sha256": "e83a7e4ace7f1edfb7a54b914edbb80932a1e178d911e3c006d1d8e9e7086201"
+    },
+    {
+      "heading": "制作人",
+      "line": 30,
+      "sha256": "c3fe8d21b5befd7e352215c1b229ee6af3f119fde7efe692d44c462236a2fb84"
+    },
+    {
+      "heading": "月岡恋鐘",
+      "line": 32,
+      "sha256": "ac502db425773c39f5ba8211958183f0a18b93e876eca63b04bac20bcc65a960"
+    },
+    {
+      "heading": "田中摩美々",
+      "line": 34,
+      "sha256": "9cdcf25298d98c8ef5968e3269ccf32600cc68b17d0ce32329f6cbaee9ff30db"
+    },
+    {
+      "heading": "白瀬咲耶",
+      "line": 36,
+      "sha256": "e6a8e621091729dadd688b3a387e706662bacd047f141abee7f79fc00d2d057a"
+    },
+    {
+      "heading": "三峰結華",
+      "line": 38,
+      "sha256": "5c5cde658c97b902135700c432f66d5e1bc998b43ae882ee67c48d1a1ad75f92"
+    },
+    {
+      "heading": "七草はづき",
+      "line": 40,
+      "sha256": "17aa4ec30f09349853fb030715a4f4737f5b7ea1dc015e706e70183fd19f8b13"
+    },
+    {
+      "heading": "父亲",
+      "line": 42,
+      "sha256": "65da0f916e3b1e6419531b45abb905c8019f68b2659db60bf55bd7ff47cde6ad"
+    },
+    {
+      "heading": "母亲",
+      "line": 44,
+      "sha256": "b1024bf4ce0fb9c55e12e88cc9e0f845c6a2c46d5b6bda67ef37cc21c8be76dd"
+    },
+    {
+      "heading": "哥哥",
+      "line": 46,
+      "sha256": "a6a03916d37d17b920ea2938ef831236c45de9b8dafbf7d58e416e2d264923e8"
+    },
+    {
+      "heading": "祖母",
+      "line": 48,
+      "sha256": "2726b9222f5db7030528ee8198b17bd8990a4ae693931ff084bbc6fe3fcd547a"
+    },
+    {
+      "heading": "其他偶像",
+      "line": 50,
+      "sha256": "6ef26d84d1ad849fddb065b460d355d1f7d9321488d8af194e83bfc2fd36b2e0"
+    },
+    {
+      "heading": "可爱的东西与手工艺",
+      "line": 54,
+      "sha256": "136541c40c5be5697825c8f1a601a8983f1bd3a65732215d5e327ca00c48662c"
+    },
+    {
+      "heading": "花与植物",
+      "line": 56,
+      "sha256": "bd773ee1e98752a8a2a17a0f35b6e9e4e69c9593beb6dac38a2ead38b59f26f1"
+    },
+    {
+      "heading": "声音与天空",
+      "line": 58,
+      "sha256": "b2ae89cbd71d1c813932534720c6553c9efea3fc8157314ab0e18bb680b58559"
+    },
+    {
+      "heading": "吃的与做饭",
+      "line": 60,
+      "sha256": "af8ac96793ffb612e4cf2ab1f6c1dd62dbb02a15c03b6ef1e8680f687bf48140"
+    },
+    {
+      "heading": "唱歌",
+      "line": 62,
+      "sha256": "17a8ef38e4d7219f52a4d379ebb8c527f7506adf8fb9ad8ef2ccab0ae54bccf5"
+    },
+    {
+      "heading": "怕的东西",
+      "line": 64,
+      "sha256": "567661e5b5b73a5234ceb2cd33b28736bbff0b3521c2add77c27ee2ca0401f59"
+    }
+  ],
+  "canon_review": "Upstream citations retained; independent official-story verification not claimed."
+}

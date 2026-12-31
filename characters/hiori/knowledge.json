@@ -1,0 +1,145 @@
+{
+  "schema": "scvideo.character-knowledge-index.v1",
+  "id": "hiori",
+  "facts": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/hiori.md",
+    "sha256": "80440494b0948258814c3e7af9b55eae49ff1a9198982a5744570ac97d6f882c",
+    "bytes": 10560,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/hiori.md",
+    "upstream_path": "characters/facts/hiori.md",
+    "git_blob_sha1": "d6849fb69145e637c9cfe8c0ad167127005e3672",
+    "kind": "upstream_reference"
+  },
+  "citations": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/hiori.sources.md",
+    "sha256": "931dab9ec7476811b3a72275cc9d2c7eafdf4174452d264351e1de1c0ce64f78",
+    "bytes": 17831,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/hiori.sources.md",
+    "upstream_path": "characters/facts/hiori.sources.md",
+    "git_blob_sha1": "f7e65c043fcc99b358edce100f110f2793845a5d",
+    "kind": "upstream_reference"
+  },
+  "topics": [
+    {
+      "heading": "基本信息",
+      "line": 2,
+      "sha256": "615b4f865a7790cb45ae103401689e4335f6fb54bdfffc115e788640747cd6d1"
+    },
+    {
+      "heading": "兴趣与特技",
+      "line": 4,
+      "sha256": "415b1ee3770362b00a8829761bf4443a4de74a4bb7b9ac05308c22f8d6587b04"
+    },
+    {
+      "heading": "学校",
+      "line": 6,
+      "sha256": "e717d3bba5efcd7e5901edd3df252075e8802354c10c28e360ffd9a1924e8fef"
+    },
+    {
+      "heading": "家人与家务",
+      "line": 8,
+      "sha256": "927cd19d10935e6d64bb4a353f0abc3fdb7fe22c23c394d667dc01213b7ac9d9"
+    },
+    {
+      "heading": "成为偶像的经过",
+      "line": 10,
+      "sha256": "14d4b2c915835fc15a084967a0deba1d3797d19e9c5beeb043024f94114611b2"
+    },
+    {
+      "heading": "讨厌自己的女孩",
+      "line": 12,
+      "sha256": "d33a8fd117ddfb660c46b66405ba56e3fb03a4947f9b3a0e6ec5723fc0086762"
+    },
+    {
+      "heading": "「好きなもの」",
+      "line": 14,
+      "sha256": "15e4587c5ebbf1c8b01fa32c12bedbfd34bdf5082e4f9af8718a2f91ab1faf17"
+    },
+    {
+      "heading": "自主练习与反省",
+      "line": 16,
+      "sha256": "e927d8f546c62d1e63d271d44b034578fa3fde1cdeb5bb35151e5770fa58546a"
+    },
+    {
+      "heading": "illumination STARS",
+      "line": 20,
+      "sha256": "c949f3a11615115af344522795e98d30c4169b4ed0e3d1ab32829756a86c136f"
+    },
+    {
+      "heading": "刚组成时",
+      "line": 22,
+      "sha256": "c4f2dc531c9cf8b323f1e14a3b11da1ce9139ddfcc0baa076d5f5cccca95780d"
+    },
+    {
+      "heading": "三人的日常",
+      "line": 24,
+      "sha256": "de195912e522d8961b0f9ed9b858604c993d48ac06a7d259bd5a1286ee465970"
+    },
+    {
+      "heading": "单独演唱会",
+      "line": 26,
+      "sha256": "8f48ed303849bf7035e679243169e22b8a729fd87776f2ca61474a2b7b43c3b0"
+    },
+    {
+      "heading": "プロデューサー",
+      "line": 30,
+      "sha256": "ae38627994962a475d0348a803d84b7879cf0e5a97497c8048d23daf8d40eee1"
+    },
+    {
+      "heading": "櫻木真乃",
+      "line": 32,
+      "sha256": "6b0c36028d266895897bda07d11149ed49b1f24d63c577bccb75815ddebea28a"
+    },
+    {
+      "heading": "八宮めぐる",
+      "line": 34,
+      "sha256": "7ba492e323f613f02aa9ca6aa3f25ce0e876e4d437890b0dbb124840ba53340a"
+    },
+    {
+      "heading": "七草はづき",
+      "line": 36,
+      "sha256": "0ff7113a6c8a154507e363709d005a0886025c95bfb1bdbd1fae1517cafadc11"
+    },
+    {
+      "heading": "天井社長",
+      "line": 38,
+      "sha256": "acac11404febb2e6ec7cb551f49ef235815b860a12f93f009c177a78ea7041d7"
+    },
+    {
+      "heading": "小宮果穂・大崎甘奈（チーム一番星）",
+      "line": 40,
+      "sha256": "d5e47285c24e47d8eaecdfdb08cbad571dbe29b7c3261304865085578d0e9b6f"
+    },
+    {
+      "heading": "283プロ的其他偶像",
+      "line": 42,
+      "sha256": "6c4528a442878659254aad2b67494dd4e055f23140dca3078a927ade426b924c"
+    },
+    {
+      "heading": "料理",
+      "line": 46,
+      "sha256": "671e05ad08725ab8c3f2853cd71c82aabe170319100bc38ac893dc1f0bcc4c68"
+    },
+    {
+      "heading": "咖啡与红茶",
+      "line": 48,
+      "sha256": "8b702fc1205156a72bd06e42839c5e5b939dde116f2f10029a06af990d52f7c0"
+    },
+    {
+      "heading": "占卜与ジンクス",
+      "line": 50,
+      "sha256": "5ac6c72dea3f0716cb4ee041efb9ef8190f17aa9e35fcd8e22dcbf25125a6e89"
+    },
+    {
+      "heading": "音乐与风景",
+      "line": 52,
+      "sha256": "57283fa46bf57d5e27b5abe2b966831c43de5458f1ec42e6a4b971507e74b569"
+    },
+    {
+      "heading": "不喜欢的",
+      "line": 54,
+      "sha256": "7ca492fd7b2c5a58692a48d0d66a349ab7c936440781b836cf842b8d48ab718a"
+    }
+  ],
+  "canon_review": "Upstream citations retained; independent official-story verification not claimed."
+}

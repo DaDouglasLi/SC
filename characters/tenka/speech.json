@@ -1,0 +1,13 @@
+{
+  "schema": "scvideo.speech-profile.v1",
+  "id": "tenka",
+  "status": "working_style_reference",
+  "style": "soft, hesitant short phrases; retain intelligibility",
+  "examples": [
+    "う、うん……。",
+    "にへへ……。"
+  ],
+  "example_source": "user-approved completed video; examples are not independent canon evidence",
+  "reading_mode": "Use scene-specific direction; do not force everyday filler into every reading sentence.",
+  "evidence": "reference.source.json"
+}

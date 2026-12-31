@@ -1,0 +1,43 @@
+{
+  "provider": "fish_audio",
+  "reference_id": "8875da3542374b18a29b85fbf48f0de2",
+  "page": "https://fish.audio/m/8875da3542374b18a29b85fbf48f0de2",
+  "metadata_endpoint": "https://api.fish.audio/model/8875da3542374b18a29b85fbf48f0de2",
+  "weights": {
+    "status": "not_downloaded",
+    "reason": "This public metadata response is not a downloadable checkpoint."
+  },
+  "training_audio": {
+    "status": "not_downloaded",
+    "reason": "Quality filenames/durations are metadata, not training file URLs."
+  },
+  "samples": [
+    {
+      "index": 0,
+      "title": "Default Sample",
+      "text": "いつだって全力で、目標に向かって進むんだ！諦めずに、自分の力を信じて挑めば、きっと最高の未来が待っているはず！さあ、一緒に頑張ろう！",
+      "kind": "provider_public_preview_not_training_reference",
+      "synthesis_engine": "not_asserted_by_metadata",
+      "path": "characters/library/captures/20261102T031749186737Z/fish-audio/8875da3542374b18a29b85fbf48f0de2/sample-01.mp3",
+      "sha256": "ea1d66467e96991fd8247a050ac9867edcc1a5e7c9c60c93f524bf9fb864d7e9",
+      "bytes": 173452,
+      "status": "downloaded"
+    }
+  ],
+  "status": "captured",
+  "state": "trained",
+  "visibility": "public",
+  "title": "Saijo Juri",
+  "provider_author": {
+    "_id": "aaf4566adf9a4d549f60fa0282e0cea4",
+    "nickname": "djeud3423j",
+    "avatar": ""
+  },
+  "licensed": false,
+  "dmca_taken_down": false,
+  "metadata": {
+    "path": "characters/library/captures/20261102T031749186737Z/fish-audio/8875da3542374b18a29b85fbf48f0de2/metadata.json",
+    "sha256": "99b60c80da5c7ef99052746f15dd2e673ca2008e3d2bb688ecf5c3dc3eb605a2",
+    "bytes": 2983
+  }
+}

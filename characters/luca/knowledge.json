@@ -1,0 +1,185 @@
+{
+  "schema": "scvideo.character-knowledge-index.v1",
+  "id": "luca",
+  "facts": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/luca.md",
+    "sha256": "765ee3fb633f9c80be685f73e774b8a4d835c7206086a051321b3be78130c2b9",
+    "bytes": 27978,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/luca.md",
+    "upstream_path": "characters/facts/luca.md",
+    "git_blob_sha1": "c22abfbd540a4cf7e2de06c4ac06e02b52351bf6",
+    "kind": "upstream_reference"
+  },
+  "citations": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/luca.sources.md",
+    "sha256": "f67203b1eb41f64a29c4dcde858d070ba49a9b7621f25f316bb3cb4950b25a07",
+    "bytes": 43648,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/luca.sources.md",
+    "upstream_path": "characters/facts/luca.sources.md",
+    "git_blob_sha1": "7ca8d7377140de172ef1cb2c0bcada920828a70a",
+    "kind": "upstream_reference"
+  },
+  "topics": [
+    {
+      "heading": "基本信息",
+      "line": 2,
+      "sha256": "efe13c63ebf6a1b90717d700415c96e6579132fd0671f10518fe62ef5d8e0145"
+    },
+    {
+      "heading": "兴趣与特技",
+      "line": 4,
+      "sha256": "a5858f993a0007fceebf46bdd87973266e29719cf87b0fb3894914e3cdbf6da1"
+    },
+    {
+      "heading": "自称与说话方式",
+      "line": 6,
+      "sha256": "573073993e45b9f0f791cf3751331b237acae30be01625208ceb580fc38ad8e5"
+    },
+    {
+      "heading": "ママ与小时候",
+      "line": 8,
+      "sha256": "6cca9ee3dc86d27101dca5010c7b452466b7c56e31c63d8f833da174e254473d"
+    },
+    {
+      "heading": "生活与习惯",
+      "line": 10,
+      "sha256": "140906edd1f170961a9f79ade2c87d5d793fc59ffdca1043240772a9264ff44a"
+    },
+    {
+      "heading": "CoMETIK",
+      "line": 14,
+      "sha256": "d98a7e5609f6e7d0245e0bf4f526f011a334f5e7bbb85de9fe7c70f56322ac96"
+    },
+    {
+      "heading": "组合成立（黑色彗星）",
+      "line": 16,
+      "sha256": "81e23b9153493c32f90302dced6bc774ebda987c15f76fa41cfcfa949de5f442"
+    },
+    {
+      "heading": "感謝祭",
+      "line": 18,
+      "sha256": "7db94bde777583ce54a4244ab0937810340dd2868f023146ce6fc711dd760390"
+    },
+    {
+      "heading": "和SHHis同台（THE（CoMETIK）EPISODE）",
+      "line": 20,
+      "sha256": "cadfe98c6e528e9f166e7c796fd7a9288e527d49c6ee8632ec6896bb7f61d531"
+    },
+    {
+      "heading": "一泊二日的旅行（活动090・【Three Captures】）",
+      "line": 22,
+      "sha256": "d229ec622ca9e0bae268448c5b4867f1e89f92a129547ad2d28eb960eb2affe5"
+    },
+    {
+      "heading": "制作人",
+      "line": 26,
+      "sha256": "a8b8c66c5622e2dc4901a0c5d4cde7fc15d3326efbe1024eea27c782d02967c3"
+    },
+    {
+      "heading": "ママ（八雲なみ）",
+      "line": 28,
+      "sha256": "59e9dda48de7cbfe965450b102cb1585b03a36d8900e4613d72d9eba1cb7b252"
+    },
+    {
+      "heading": "緋田美琴",
+      "line": 30,
+      "sha256": "5f6732b7f1f422abc594ec11342f601cc457f34d8feb775c6ca058a26fcdf9fd"
+    },
+    {
+      "heading": "鈴木羽那",
+      "line": 32,
+      "sha256": "7c7cb592d7cd70e2f1b60795d76ea5938ab5c0f7b47472dd8224c00d8d7cc506"
+    },
+    {
+      "heading": "郁田はるき",
+      "line": 34,
+      "sha256": "3c741d4d0d662ef8cf83cbea197b329f062e5260a13296bfeccc993476c43753"
+    },
+    {
+      "heading": "前经纪人",
+      "line": 36,
+      "sha256": "4717e00f2338783d553930b765e65a3d68541a6fa8d8a100d886fef8c95d9c6a"
+    },
+    {
+      "heading": "七草にちか",
+      "line": 38,
+      "sha256": "51437fdf96267cca63770b31ffe0f1b86c1bdc33589e93444365e1eeaff1522a"
+    },
+    {
+      "heading": "風野灯織",
+      "line": 40,
+      "sha256": "b8c68b8bf1a1ffb4b8b79218965326893098c34f8d1ab51f57c183f9de53ca39"
+    },
+    {
+      "heading": "其他偶像",
+      "line": 42,
+      "sha256": "d42011a40dca5b6735c168a81f23322c1d8ad2df4d5e224153c15094a7dd41af"
+    },
+    {
+      "heading": "粉丝",
+      "line": 44,
+      "sha256": "4123166cf748411700951378a90577eeea568d0e6a4770129bb26abcacd3c276"
+    },
+    {
+      "heading": "S.T.E.P.",
+      "line": 48,
+      "sha256": "e9a8301d19a69ae16ddd7285e9f604978aced775590d33b484709aa4d1bee591"
+    },
+    {
+      "heading": "前事务所的最后",
+      "line": 50,
+      "sha256": "94668ef0bc89cf02533f90846328867dc1c531168d2b4aa6cb5b3b137704e33a"
+    },
+    {
+      "heading": "来到283",
+      "line": 52,
+      "sha256": "4ea7d3245732e3855d762c62148575243ac9fe7f043358612519ccf000701626"
+    },
+    {
+      "heading": "W.I.N.G.",
+      "line": 54,
+      "sha256": "66b7af8b674b6508da031262364b7f74e374b42f6f22ae39820127718ca3f3d4"
+    },
+    {
+      "heading": "刚到283（活动064・【杖たちの足跡】）",
+      "line": 56,
+      "sha256": "6ebce27fde80b045dfa048460f112553b7165c126362879cd5ab65f7263ac1f8"
+    },
+    {
+      "heading": "G.R.A.D.",
+      "line": 58,
+      "sha256": "69e4afe2e08d4c9aa4ad5f790f485af6f18c16913253fd999627d9f0e9c79086"
+    },
+    {
+      "heading": "Landing Point",
+      "line": 60,
+      "sha256": "3603df6a3043dfa9c7a502461d9a495c1116af7c461908ead651da71fecf197e"
+    },
+    {
+      "heading": "大人组的圣诞（冬が灯る先）",
+      "line": 62,
+      "sha256": "d82ec3eb5b1f7948d3f2f39cbf5c46751559c4ebf0f33590310516380f8ed392"
+    },
+    {
+      "heading": "卡片里的工作与日常",
+      "line": 64,
+      "sha256": "60c9833b822decaac10c2f973314a808362f7aaa95b3bffac4f73216947a25a4"
+    },
+    {
+      "heading": "喜欢的东西",
+      "line": 82,
+      "sha256": "fa7b2fd51d67f19c400bb16daa42002e95d50060eff401df772b0eefcb63fe56"
+    },
+    {
+      "heading": "吃的东西",
+      "line": 84,
+      "sha256": "9c70894fcf1b23a3d145f6fd7ef3d70e7b808d7ca601d8a0c2681165f1a09bd6"
+    },
+    {
+      "heading": "不喜欢的东西",
+      "line": 86,
+      "sha256": "fec03ace86e741a9d9c1c271b5f5efbe51dd3cf7ea69cd23687cd5fdb9ad54bf"
+    }
+  ],
+  "canon_review": "Upstream citations retained; independent official-story verification not claimed."
+}

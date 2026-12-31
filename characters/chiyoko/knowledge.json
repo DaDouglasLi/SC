@@ -1,0 +1,210 @@
+{
+  "schema": "scvideo.character-knowledge-index.v1",
+  "id": "chiyoko",
+  "facts": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/chiyoko.md",
+    "sha256": "edbe9c86c327da635a89256d0911f8b1c35e937251200325f094d724bc5e2155",
+    "bytes": 39444,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/chiyoko.md",
+    "upstream_path": "characters/facts/chiyoko.md",
+    "git_blob_sha1": "25d60479197b4c925242beb1902a0f1ff0bf97f5",
+    "kind": "upstream_reference"
+  },
+  "citations": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/chiyoko.sources.md",
+    "sha256": "2c1689122337367d365a8ce2e224d8024cc9cdb4f2e6efcbcde8c0820c9fa6c0",
+    "bytes": 49495,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/chiyoko.sources.md",
+    "upstream_path": "characters/facts/chiyoko.sources.md",
+    "git_blob_sha1": "a46785a3e57302681ece752d9dfd350f5ec6b1e3",
+    "kind": "upstream_reference"
+  },
+  "topics": [
+    {
+      "heading": "基本信息",
+      "line": 2,
+      "sha256": "3b43a0f0c48884907e013295017bbf138cf14517088e5a608f2c37e20d20de4b"
+    },
+    {
+      "heading": "兴趣与特技",
+      "line": 4,
+      "sha256": "655ba723223186a64cc6e568c05a61057d31ab31b19cf3776cc8a4a8d09ea4e6"
+    },
+    {
+      "heading": "自称与说话方式",
+      "line": 6,
+      "sha256": "e21d79a8d9a6311da9d7790562eb4f8feabc62220f56acc7b779e86a91ed83cf"
+    },
+    {
+      "heading": "学校",
+      "line": 8,
+      "sha256": "1113521df3b80b3faa0e62d1dab90a5821cba359d9cfe351fac18503f444a1bc"
+    },
+    {
+      "heading": "「普通」と「チョコアイドル」",
+      "line": 10,
+      "sha256": "e41458880206a9d13ab9b42d6a813eccf4bb11196339952b6e9b46e3ad4dccf6"
+    },
+    {
+      "heading": "放課後クライマックスガールズ",
+      "line": 14,
+      "sha256": "41c323362eccd109eb8aff7e1bc8c44755931a311c0c981426101a225dc5f4b4"
+    },
+    {
+      "heading": "心底的「遠慮」（【かきまぜたら＊ミルク】）",
+      "line": 16,
+      "sha256": "be316523bfa084566998769c431d29e981a04461aa7d3a230282a8b550487f5e"
+    },
+    {
+      "heading": "放クラ合宿（活动003）",
+      "line": 18,
+      "sha256": "7f380610fc0896e40a9191fb500c8fda6e4f1a9dbf24660504e9f444eb8a041d"
+    },
+    {
+      "heading": "many screens",
+      "line": 20,
+      "sha256": "a558aca3fd2cf826446592145b95d4a685ce4056b8735ef94499516eff13bb77"
+    },
+    {
+      "heading": "くつろぎクライマックスガールズ",
+      "line": 22,
+      "sha256": "c7fbdc3aa91a06ce86beeb9c593d001f76b01d6adc7f7d85212d20a00b5ac86e"
+    },
+    {
+      "heading": "ミッション・コンプリート！",
+      "line": 24,
+      "sha256": "55a2bfaa44d88ab3dacbd4bd2c0ac25ae320b626825cdd8b322d8279528f7b63"
+    },
+    {
+      "heading": "アフター・スクール・タイム",
+      "line": 26,
+      "sha256": "d7ef8ac714eeaa4f209f538be2eb4412e5c365c44d07c28b7d715defdad1da37"
+    },
+    {
+      "heading": "夢色ストライド、どこまでも",
+      "line": 28,
+      "sha256": "0d4385f14ad09ab49082ad6cad9b3f9d74b988f3bf1817353994a5443de27f1d"
+    },
+    {
+      "heading": "旅番組とちょこ先輩（活动062）",
+      "line": 30,
+      "sha256": "e5e072f56fc1547793dd95091c58765c34d28d134502ee9c3a8a5a533c23f355"
+    },
+    {
+      "heading": "其他组合工作",
+      "line": 32,
+      "sha256": "25ddaeabec16caba0f765cd10a198977c4d289009cea1114c9bc4695b1ca83fb"
+    },
+    {
+      "heading": "制作人",
+      "line": 41,
+      "sha256": "6b906f475bb1a94a9fb2b906067b1c7272cb002860dbb1019c375cbcf2e544b6"
+    },
+    {
+      "heading": "小宮果穂",
+      "line": 43,
+      "sha256": "2434a9f1d1c09d1be1cc8e5c8b4d70c08a0dd9207ff3520876cfe56ceaa8555b"
+    },
+    {
+      "heading": "西城樹里",
+      "line": 45,
+      "sha256": "8591d526464b4246aefd8b71adb86b2b325d754f1c25b10430d3119b91ce7368"
+    },
+    {
+      "heading": "杜野凛世",
+      "line": 47,
+      "sha256": "95a6133eed00d926478c86ecd75c19ea2ca33b31c0845efb7339b43bd5fd7b18"
+    },
+    {
+      "heading": "有栖川夏葉",
+      "line": 49,
+      "sha256": "0908d4cdc2bdc234eddfe50a016a1d767f92f3edd2c029c81cbe8f04820f915d"
+    },
+    {
+      "heading": "瀬野あすみ",
+      "line": 51,
+      "sha256": "79241856f87aae092087348a5e731619a7b9b4e95eef50a827f3c678c8af1b74"
+    },
+    {
+      "heading": "其他偶像",
+      "line": 53,
+      "sha256": "6e1f5d466e5c12a4fb107bbb8e99bddbc494b5595ca57a1707a637e781ee7fbd"
+    },
+    {
+      "heading": "七草はづき、社长",
+      "line": 55,
+      "sha256": "47e6f51f2f93d64ed879a0d91681a569452b81c9025fe7f84c2c565c997eb53a"
+    },
+    {
+      "heading": "家人",
+      "line": 57,
+      "sha256": "72a822013bd9254f206cd1e381d254a6e9c0ffe8aa022b6b2dab99662d5b9199"
+    },
+    {
+      "heading": "S.T.E.P.（入行）",
+      "line": 61,
+      "sha256": "d3e98b149d688d4b1c554b48bc9ca21b1323e63add77c9679797c46d0d6d7a9a"
+    },
+    {
+      "heading": "W.I.N.G.",
+      "line": 63,
+      "sha256": "fae70d21180e7efd03e9ba954b3ba5390943607a5613e3851da5de7f80fd5a7c"
+    },
+    {
+      "heading": "感謝祭",
+      "line": 65,
+      "sha256": "21f821a8f3dc474e6b5872186f4ab9b070c776d83835bb38f848301a0bb2aa24"
+    },
+    {
+      "heading": "G.R.A.D.",
+      "line": 67,
+      "sha256": "985ffec9134c6e57bcd9de46b27ae2a43602e70f6415e878ab82b7b3e6a29c6d"
+    },
+    {
+      "heading": "Landing Point",
+      "line": 69,
+      "sha256": "9636865d7a6642b89180a73325b06ddd5e036d2bd589bf31ddbb2e1d51edf0c5"
+    },
+    {
+      "heading": "替え玉報道（【うつくしいあした】）",
+      "line": 71,
+      "sha256": "304afb4125a685e54e62e974ca742619c334988c957151b28247467b52025046"
+    },
+    {
+      "heading": "舞台『森の少女』代役（【砂糖づけ・ビターエンド】）",
+      "line": 73,
+      "sha256": "5f65515aa9d05d996390301d56a6b8f0238d6699db875be17a1ba1490929ab9d"
+    },
+    {
+      "heading": "常驻名额（【Candyならいらない】）",
+      "line": 75,
+      "sha256": "33f0492852883e5cb8322794c43e6c4a41045dc6f7cb80b4d9c3abc46d0a6923"
+    },
+    {
+      "heading": "其他工作",
+      "line": 77,
+      "sha256": "e7efdaf4441271b54e06c79ddee761dfbb589735303e6b19da687070a02df173"
+    },
+    {
+      "heading": "喜欢的东西",
+      "line": 87,
+      "sha256": "f7b96dc8aeb3024479ca6353ac97a4fabd6dbfc74a348993f78d39fd0c103aa7"
+    },
+    {
+      "heading": "吃的东西",
+      "line": 89,
+      "sha256": "700e298bc3d56ad924ecc8836df38e3ae6ca307ba51366f988563840e080aafc"
+    },
+    {
+      "heading": "不喜欢的东西",
+      "line": 91,
+      "sha256": "42acca5e1b0ad42a831621e85c52d6619273108f1fa732d93e9e63b08c4ed975"
+    },
+    {
+      "heading": "生日",
+      "line": 93,
+      "sha256": "0c4b352d44617feae46c7fb8042edcddbfb53024f3b9af96f5647f4b3e2c58bc"
+    }
+  ],
+  "canon_review": "Upstream citations retained; independent official-story verification not claimed."
+}

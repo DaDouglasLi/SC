@@ -1,0 +1,43 @@
+{
+  "provider": "fish_audio",
+  "reference_id": "a1150f3d14ac46fb8ea59c7803cd8357",
+  "page": "https://fish.audio/m/a1150f3d14ac46fb8ea59c7803cd8357",
+  "metadata_endpoint": "https://api.fish.audio/model/a1150f3d14ac46fb8ea59c7803cd8357",
+  "weights": {
+    "status": "not_downloaded",
+    "reason": "This public metadata response is not a downloadable checkpoint."
+  },
+  "training_audio": {
+    "status": "not_downloaded",
+    "reason": "Quality filenames/durations are metadata, not training file URLs."
+  },
+  "samples": [
+    {
+      "index": 0,
+      "title": "Default Sample",
+      "text": "私、今日もレッスン頑張ってきました。でも、まだまだ上手くできない部分があって...でも、めぐるちゃんと日和ちゃんが励ましてくれて。イルミネーションスターズのみんなと一緒なら、きっと私も成長できると思います。もっと頑張らないと！",
+      "kind": "provider_public_preview_not_training_reference",
+      "synthesis_engine": "not_asserted_by_metadata",
+      "path": "characters/library/captures/20261102T031749186737Z/fish-audio/a1150f3d14ac46fb8ea59c7803cd8357/sample-01.mp3",
+      "sha256": "e90abb6664c7d3ceb7ac1d6816448326a89b0abeb598328efff90f35cd137cf0",
+      "bytes": 309707,
+      "status": "downloaded"
+    }
+  ],
+  "status": "captured",
+  "state": "trained",
+  "visibility": "public",
+  "title": "櫻木真乃",
+  "provider_author": {
+    "_id": "4b16f1e1f8f5405497d3dc56e9f755a2",
+    "nickname": "Rutan Jack",
+    "avatar": "avatars/4b16f1e1f8f5405497d3dc56e9f755a2.jpg"
+  },
+  "licensed": false,
+  "dmca_taken_down": false,
+  "metadata": {
+    "path": "characters/library/captures/20261102T031749186737Z/fish-audio/a1150f3d14ac46fb8ea59c7803cd8357/metadata.json",
+    "sha256": "d7432a84fd69029bcebc0666900e78d0b7cff7173df8ae7621b82f2962909ce9",
+    "bytes": 2449
+  }
+}

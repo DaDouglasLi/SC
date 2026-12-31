@@ -1,0 +1,170 @@
+{
+  "schema": "scvideo.character-knowledge-index.v1",
+  "id": "koito",
+  "facts": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/koito.md",
+    "sha256": "4e26963e7d2d16d908d18fecacdfe0a85abf2f7187ed4ab94f69ba1c9b12944d",
+    "bytes": 27038,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/koito.md",
+    "upstream_path": "characters/facts/koito.md",
+    "git_blob_sha1": "44fed92f5e336713c836088f402f210ab241b66f",
+    "kind": "upstream_reference"
+  },
+  "citations": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/koito.sources.md",
+    "sha256": "070ed549df2022dd45552b535f177e60bcf640cbf326ea0c24a1b2f106f44bd7",
+    "bytes": 39328,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/koito.sources.md",
+    "upstream_path": "characters/facts/koito.sources.md",
+    "git_blob_sha1": "52f2aa7c6a72214acc2c0a473272e361782a14a2",
+    "kind": "upstream_reference"
+  },
+  "topics": [
+    {
+      "heading": "基本信息",
+      "line": 2,
+      "sha256": "627e0d88f7259c275d8c09c1f5fa1e8e0018c799eef5e4970eebc0392c4719f9"
+    },
+    {
+      "heading": "兴趣与特技",
+      "line": 5,
+      "sha256": "086cceeca8160f34a2989833d10adc21df2b3a18e23af9e759f5fe2c03eb96e3"
+    },
+    {
+      "heading": "自称与说话方式",
+      "line": 8,
+      "sha256": "a3f80e65bae49e04255cd155e18abf2bd928651d0a6b04e5a961a8bbd4e82aa9"
+    },
+    {
+      "heading": "学校与成绩",
+      "line": 11,
+      "sha256": "6ab70b9911897ae77ef6bfeed02ed7bcf68f4a1fea4631baa8e97419faa3344f"
+    },
+    {
+      "heading": "高中生活",
+      "line": 14,
+      "sha256": "91ad11e7123647cdf4a9e17f72b0084d23e4727e8223268f013f1b37d6c4083f"
+    },
+    {
+      "heading": "家庭",
+      "line": 17,
+      "sha256": "527c724cd758fa74fc75de940bd5da475c10417b198a6cb3bd44f87f9940f4a5"
+    },
+    {
+      "heading": "成为偶像的经过",
+      "line": 20,
+      "sha256": "2c451d1826f22ebea13996a53e74364df01fa622c62bb2f917d31317719ec253"
+    },
+    {
+      "heading": "第一个课题与它的答案",
+      "line": 23,
+      "sha256": "5cff604a68f119341369267b403b170c5b23054766886488dda16313e1db201f"
+    },
+    {
+      "heading": "G.R.A.D.",
+      "line": 26,
+      "sha256": "0f99cd70aaee85664de78208e0758d15eeee8ac55625486d2afa42a431bed799"
+    },
+    {
+      "heading": "ワンマンライブ",
+      "line": 29,
+      "sha256": "49110be4d1e8ce75316199f2d6a5372df9e158b324f9751b59df1550887e9615"
+    },
+    {
+      "heading": "工作",
+      "line": 32,
+      "sha256": "5ec5a37aef1bce939b6ec2f27b5223ad184971b52b41a18d11a623fa7137a16f"
+    },
+    {
+      "heading": "粉丝来信",
+      "line": 41,
+      "sha256": "73aedb8e252f1721a3e482a6393bb6dba0b4c7422810e65eeff39f228cc531fd"
+    },
+    {
+      "heading": "SNS",
+      "line": 44,
+      "sha256": "02cc14a2df382eb2978d8057be99467ca22264ef2bbcce2eaeae6d70c33ed1ed"
+    },
+    {
+      "heading": "noctchill",
+      "line": 48,
+      "sha256": "726a0187214e21080ac31fca5e5ec730b08945c1ea913ec580d459d82649ee49"
+    },
+    {
+      "heading": "小时候的约定和第一次工作",
+      "line": 51,
+      "sha256": "2e28cfb65806ca316a8b6d08a2f9d85854f667e57556ce37239d3781374dfd39"
+    },
+    {
+      "heading": "组合里的她",
+      "line": 54,
+      "sha256": "17cb39c7f1d334b7b410496d144a3786b7aaf2da921e341b3609b9559546e8be"
+    },
+    {
+      "heading": "制作人",
+      "line": 58,
+      "sha256": "6d059cd9b65dfe25be1322331a1a89bcbf0d5af5fcdc503c8ce14968196ad6d2"
+    },
+    {
+      "heading": "浅倉透",
+      "line": 61,
+      "sha256": "a42fac99adbcd95112119c392067048e89517eb26a9e0dbd7fd7ab3adfea6648"
+    },
+    {
+      "heading": "樋口円香",
+      "line": 64,
+      "sha256": "c84f824aead7780261b91d46e5555d1e8f9cee6e8bb43e3dde8220d648d0843f"
+    },
+    {
+      "heading": "市川雛菜",
+      "line": 67,
+      "sha256": "1697731fb01fd54db584656a3a4a22beaad01c58dfec606998c3b9c18d726d0f"
+    },
+    {
+      "heading": "母亲",
+      "line": 70,
+      "sha256": "5d54e24b162f06b663295961c2a2c0d1f9f5bd9f95b1a16ac56d0d366a7d50d7"
+    },
+    {
+      "heading": "父亲与妹妹",
+      "line": 73,
+      "sha256": "f1a963fdf9955f3c193d1187e87eeb690cd4d5c8afad12a4bd38972684d72fc1"
+    },
+    {
+      "heading": "七草はづき与社长",
+      "line": 76,
+      "sha256": "e6acebb8d716bc41aad30f91587ac64ffc3bd8bf495bd68d25f1f8734af09fec"
+    },
+    {
+      "heading": "其他偶像",
+      "line": 79,
+      "sha256": "9f6e35fc1ab67737838fe314c959e4d1a6ea54f6d4fd7af5a4f24f576274c8e8"
+    },
+    {
+      "heading": "飴和甜的东西",
+      "line": 83,
+      "sha256": "3390cf03cc2960d2bdd810b99f6d3c865fa459363e2cb9f60f7ce879b082bd4b"
+    },
+    {
+      "heading": "做点心",
+      "line": 86,
+      "sha256": "499a182be991b2f32e4849f05eb4eced6d7a43777a6fab6325734c6b58021a49"
+    },
+    {
+      "heading": "自己的名字",
+      "line": 89,
+      "sha256": "d8b2d67727cc29a20e88f88c600f7108e0b69465b10b79b354e67b56c6345e7e"
+    },
+    {
+      "heading": "东西和习惯",
+      "line": 92,
+      "sha256": "cf353b593c7c46a33c6008ef438c898d16b21860413c7135370dfe30e4653a44"
+    },
+    {
+      "heading": "苦手なもの",
+      "line": 95,
+      "sha256": "e5a6400d1f4ae24d3ce544d9b2abf82b6e236a10c62ec54cb6660a7f353fe941"
+    }
+  ],
+  "canon_review": "Upstream citations retained; independent official-story verification not claimed."
+}

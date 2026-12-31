@@ -1,0 +1,70 @@
+{
+  "schema": "scvideo.character-capabilities.v1",
+  "id": "haruki",
+  "outfit_id": "1030280010",
+  "spine_version": "3.6.53",
+  "files": [
+    {
+      "name": "data.json",
+      "sha256": "8d57ce4d75348fdfb1505b4009ba01084afbf7e1130df9d837c733e20831a681"
+    },
+    {
+      "name": "data.atlas",
+      "sha256": "db41aca760094bad280cbf7de6d70d57d507e3e874be2816aa5008f23d78c223"
+    },
+    {
+      "name": "data.png",
+      "sha256": "85ec760db0da83f88516c7e08aa9cb7b1e83f730689868002b29b41d326432d4"
+    }
+  ],
+  "animations": [
+    "anger1",
+    "anger2",
+    "arm_down_R1",
+    "arm_down_R2",
+    "blank",
+    "eye_front",
+    "eye_left",
+    "eye_right",
+    "face_anger",
+    "face_close",
+    "face_close2",
+    "face_close3",
+    "face_close4",
+    "face_sad",
+    "face_sad2",
+    "face_serious",
+    "face_shy",
+    "face_smile",
+    "face_tear",
+    "face_wait",
+    "lip_anger",
+    "lip_anger_s",
+    "lip_sad",
+    "lip_sad_s",
+    "lip_shy",
+    "lip_smile",
+    "lip_surp",
+    "lip_surp_s",
+    "lip_wait",
+    "lip_wait_s",
+    "no",
+    "off",
+    "on",
+    "sad1",
+    "sad2",
+    "skill1",
+    "smile1",
+    "smile2",
+    "surp1",
+    "surp2",
+    "think",
+    "touch",
+    "wait",
+    "wait1",
+    "wait2",
+    "wait3",
+    "wait4",
+    "yes"
+  ]
+}

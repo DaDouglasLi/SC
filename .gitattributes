@@ -1,0 +1,3 @@
+# Preserve exact bytes. Hash-checked files currently mix LF and CRLF;
+# Git must not rewrite line endings on checkout or commit.
+* -text

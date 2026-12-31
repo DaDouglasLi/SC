@@ -1,0 +1,27 @@
+{
+  "outfit": "stand/1940210010",
+  "files": [
+    {
+      "path": "characters/madoka/visuals/1940210010/data.json",
+      "sha256": "27ed2a1683cf0ad34748b6340369fe3d37816fffc469b55f3386a6264c5d1bbb",
+      "bytes": 803098,
+      "url": "https://cf-static.shinycolors.moe/spine/idols/stand/1940210010/data.json",
+      "source_kind": "community mirror of original game asset; not a re-export"
+    },
+    {
+      "path": "characters/madoka/visuals/1940210010/data.atlas",
+      "sha256": "da9e0402c90d0f79c20f242154bd0c294204c709bd767fe21eca7523cffb245f",
+      "bytes": 9450,
+      "url": "https://cf-static.shinycolors.moe/spine/idols/stand/1940210010/data.atlas",
+      "source_kind": "community mirror of original game asset; not a re-export"
+    },
+    {
+      "path": "characters/madoka/visuals/1940210010/data.png",
+      "sha256": "673857d3bbe69106ea2fd8ece152592943421117272f3cf167107b1894411701",
+      "bytes": 90868,
+      "url": "https://cf-static.shinycolors.moe/spine/idols/stand/1940210010/data.png",
+      "source_kind": "community mirror of original game asset; not a re-export"
+    }
+  ],
+  "original_assets_unmodified": true
+}

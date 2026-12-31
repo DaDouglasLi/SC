@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object", "additionalProperties": false,
+  "required": ["idempotency_key", "wait_id", "action"],
+  "properties": {
+    "idempotency_key": {"type": "string", "pattern": "^[A-Za-z0-9_-]{1,80}$"},
+    "wait_id": {"type": "string", "minLength": 1, "maxLength": 100},
+    "action": {"enum": ["continue", "revise", "new_candidate", "stop"]},
+    "feedback": {"type": "string", "maxLength": 8000}
+  }
+}

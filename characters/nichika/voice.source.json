@@ -1,0 +1,43 @@
+{
+  "provider": "fish_audio",
+  "reference_id": "b3757a5a71ba4078be1e25b446190975",
+  "page": "https://fish.audio/m/b3757a5a71ba4078be1e25b446190975",
+  "metadata_endpoint": "https://api.fish.audio/model/b3757a5a71ba4078be1e25b446190975",
+  "weights": {
+    "status": "not_downloaded",
+    "reason": "This public metadata response is not a downloadable checkpoint."
+  },
+  "training_audio": {
+    "status": "not_downloaded",
+    "reason": "Quality filenames/durations are metadata, not training file URLs."
+  },
+  "samples": [
+    {
+      "index": 0,
+      "title": "Default Sample",
+      "text": "はい、どうもです～。七草にちかです！つばさプロ所属、シーズの……「ちょっとうまくないほう」ってやつですね。じゅうろくさい、しちがつにじゅうろくにち生まれのししざです。埼玉県出身で、料理はそこそこできますよ。お姉ちゃんが家を支えてくれてたんで、小さい頃からやってましたからねー。",
+      "kind": "provider_public_preview_not_training_reference",
+      "synthesis_engine": "not_asserted_by_metadata",
+      "path": "characters/library/captures/20261102T031749186737Z/fish-audio/b3757a5a71ba4078be1e25b446190975/sample-01.mp3",
+      "sha256": "213ceb5d613cf4efb7218656d57f354b22500ac3139c47a7ba65b2724a356047",
+      "bytes": 359861,
+      "status": "downloaded"
+    }
+  ],
+  "status": "captured",
+  "state": "trained",
+  "visibility": "public",
+  "title": "Nanakusa Nichika",
+  "provider_author": {
+    "_id": "3a9f14905983485d83055917ed868a17",
+    "nickname": "Sallyn",
+    "avatar": "avatars/3a9f14905983485d83055917ed868a17.jpg"
+  },
+  "licensed": false,
+  "dmca_taken_down": false,
+  "metadata": {
+    "path": "characters/library/captures/20261102T031749186737Z/fish-audio/b3757a5a71ba4078be1e25b446190975/metadata.json",
+    "sha256": "9ae4e1f2cb9c252bb6cfebf80df77a3b99638e20a238594db529bba94d22dfb5",
+    "bytes": 3420
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "schema": "scvideo.review-decision.v1",
+  "scope": "completed_video",
+  "subject": {
+    "path": "episodes/halloween-twins-native/output/halloween-native-sharp.mp4",
+    "sha256": "79cbdef20f7f392f834bb85af9815ee1c533689d6db6b8fb9e83abd3f72a548a",
+    "bytes": 38729603
+  },
+  "decision": "approved",
+  "source": "User confirmation recorded in original FINAL.json on 2026-11-01",
+  "note": "No retrospective per-take approval is inferred."
+}

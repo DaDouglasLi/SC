@@ -1,0 +1,64 @@
+{
+  "schema": "scvideo.character-capabilities.v1",
+  "id": "hinana",
+  "outfit_id": "1030230010",
+  "spine_version": "3.6.53",
+  "files": [
+    {
+      "name": "data.json",
+      "sha256": "9aeef9804582de46394af33abd1fc3100ee3fc226913d82248391e746d367ef0"
+    },
+    {
+      "name": "data.atlas",
+      "sha256": "dbc6ec2fb4e35c7c1d5ffe88b5850ea5e0af7ae451beb18c0614f6f7c04a5d4e"
+    },
+    {
+      "name": "data.png",
+      "sha256": "432d044d3f2d308c71abb552806b14c7545a993fee0aeb9a8d43cf1ddd426185"
+    }
+  ],
+  "animations": [
+    "anger1",
+    "anger2",
+    "arm_down_R",
+    "blank",
+    "eye_front",
+    "eye_left",
+    "eye_right",
+    "face_anger1",
+    "face_anger2",
+    "face_close",
+    "face_close2",
+    "face_sad",
+    "face_serious",
+    "face_shy",
+    "face_smile",
+    "face_wait",
+    "lip_anger1",
+    "lip_anger2",
+    "lip_anger_s",
+    "lip_anger_s2",
+    "lip_sad",
+    "lip_serious",
+    "lip_shy",
+    "lip_shy_s",
+    "lip_smile1",
+    "lip_smile2",
+    "lip_smile_s",
+    "lip_surp",
+    "no",
+    "sad1",
+    "sad2",
+    "skill1",
+    "smile1",
+    "smile2",
+    "surp1",
+    "touch",
+    "wait",
+    "wait1",
+    "wait2",
+    "wait3",
+    "wait4",
+    "yes"
+  ]
+}

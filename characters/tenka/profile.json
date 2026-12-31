@@ -1,0 +1,21 @@
+{
+  "schema": "scvideo.character-profile.v1",
+  "id": "tenka",
+  "display_name": "大崎甜花",
+  "status": "working_profile_from_attributed_upstream_reference",
+  "self_reference": "甜花",
+  "addresses": {
+    "amana": "なーちゃん",
+    "producer": "プロデューサーさん"
+  },
+  "relationship": "elder twin sister of Amana",
+  "speech": "speech.json",
+  "voice": "voice.json",
+  "reference": "reference.md",
+  "reference_sha256": "26ffe7ba6459d106c1a81cd86ae107aa2aa72ab86484e10f081eb04f14100516",
+  "constraints": [
+    "Do not assume the listener is the producer; use episode scene-state.",
+    "Do not promote this episode jokes or knowledge into permanent identity.",
+    "Upstream assertions and numerical mannerism frequencies require source review before being treated as canon."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "provider": "fish_audio",
+  "reference_id": "ccfce7160c664853813988cea175d1ab",
+  "page": "https://fish.audio/m/ccfce7160c664853813988cea175d1ab",
+  "metadata_endpoint": "https://api.fish.audio/model/ccfce7160c664853813988cea175d1ab",
+  "weights": {
+    "status": "not_downloaded",
+    "reason": "This public metadata response is not a downloadable checkpoint."
+  },
+  "training_audio": {
+    "status": "not_downloaded",
+    "reason": "Quality filenames/durations are metadata, not training file URLs."
+  },
+  "samples": [
+    {
+      "index": 0,
+      "title": "Default Sample",
+      "text": "うん！次からは、島くんとのシーンを撮るんだ！また王子くんと一緒にドラマに出れて、嬉しい！ 私のこと、忘れちゃった？",
+      "kind": "provider_public_preview_not_training_reference",
+      "synthesis_engine": "not_asserted_by_metadata",
+      "path": "characters/library/captures/20261102T031749186737Z/fish-audio/ccfce7160c664853813988cea175d1ab/sample-01.mp3",
+      "sha256": "c68aa45aa035da5a368397fc6ac7c995c387ab478642bee9723445ceb95d8c74",
+      "bytes": 159241,
+      "status": "downloaded"
+    }
+  ],
+  "status": "captured",
+  "state": "trained",
+  "visibility": "public",
+  "title": "Suzuki Hana",
+  "provider_author": {
+    "_id": "aaf4566adf9a4d549f60fa0282e0cea4",
+    "nickname": "djeud3423j",
+    "avatar": ""
+  },
+  "licensed": false,
+  "dmca_taken_down": false,
+  "metadata": {
+    "path": "characters/library/captures/20261102T031749186737Z/fish-audio/ccfce7160c664853813988cea175d1ab/metadata.json",
+    "sha256": "fc03aa7a86e1e6b55ba27b56c95754079b676226cabf6b69331229f363175571",
+    "bytes": 2879
+  }
+}

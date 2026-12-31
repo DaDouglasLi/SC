@@ -1,0 +1,588 @@
+{
+  "schema": "sc.pilot.script.draft.v1",
+  "fps": 30,
+  "actors": [
+    "amana",
+    "tenka"
+  ],
+  "planning": {
+    "target_seconds": 60,
+    "target_frames": 1800,
+    "status": "draft_not_synthesized",
+    "warning": "target_start_frame and target_end_frame are design budgets; compile_timing.py ignores them and calculates timing from actual selected WAVs. Direction fields are metadata, not executable animation events.",
+    "premise_source": "User-authored fan scenario; Tenka's knowledge of the meme is not asserted as canon.",
+    "quote_sha256_status": "Validated by exact string concatenation; audio fidelity not yet tested."
+  },
+  "scenes": [
+    {
+      "id": "halloween_001",
+      "layout": "original_galgame_two_person",
+      "background": "original_lounge_halloween",
+      "pre_ms": 0,
+      "post_ms": 0,
+      "lines": [
+        {
+          "id": "A01",
+          "speaker": "amana",
+          "status": "draft",
+          "kind": "original_dialogue",
+          "text_ja": "甜花ちゃん、撮るよ。どうぞ☆",
+          "tts_text_ja": "甜花ちゃん、撮るよ。どうぞ",
+          "text_zh": "甜花，要开拍啦。请开始☆",
+          "audio": "audio/selected/A01.wav",
+          "target_start_frame": 0,
+          "target_end_frame": 84,
+          "pre_ms": 0,
+          "post_ms": 250,
+          "direction": {
+            "addressed_to": "tenka",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "B",
+            "body_semantic": "hold_current_unless_manually_mapped",
+            "face_semantic": "friendly",
+            "listener": {
+              "tenka": "calm"
+            },
+            "tts_caption": "明るく自然に、姉の動画撮影を手伝う。親しい相手への軽い話し方。",
+            "notes": "",
+            "body_pose": "friendly",
+            "listener_body": {
+              "tenka": "attentive"
+            }
+          }
+        },
+        {
+          "id": "T01",
+          "speaker": "tenka",
+          "status": "draft",
+          "kind": "original_dialogue",
+          "text_ja": "う、うん……。",
+          "tts_text_ja": "う、うん……。",
+          "text_zh": "嗯、嗯……。",
+          "audio": "audio/selected/T01.wav",
+          "target_start_frame": 84,
+          "target_end_frame": 120,
+          "pre_ms": 0,
+          "post_ms": 550,
+          "direction": {
+            "addressed_to": "amana",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "B",
+            "body_semantic": "hold_current_unless_manually_mapped",
+            "face_semantic": "nervous",
+            "listener": {
+              "amana": "friendly"
+            },
+            "tts_caption": "小さめの柔らかい声。親しい妹に話す。少しためらうが、言葉は聞き取れるように。",
+            "notes": "",
+            "body_pose": "attentive",
+            "listener_body": {
+              "amana": "friendly"
+            }
+          }
+        },
+        {
+          "id": "R01",
+          "speaker": "tenka",
+          "status": "draft",
+          "kind": "verbatim_reading",
+          "text_ja": "人間の三大欲求は、食欲、性欲、睡眠欲。",
+          "tts_text_ja": "人間の三大欲求は、食欲、性欲、睡眠欲。",
+          "text_zh": "人类的三大欲望是食欲、性欲和睡眠欲。",
+          "audio": "audio/selected/R01.wav",
+          "target_start_frame": 120,
+          "target_end_frame": 276,
+          "pre_ms": 0,
+          "post_ms": 250,
+          "direction": {
+            "addressed_to": "amana",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "C",
+            "body_semantic": "hold_current_unless_manually_mapped",
+            "face_semantic": "serious",
+            "listener": {
+              "amana": "attentive"
+            },
+            "tts_caption": "渡された文章を、まじめに読み上げようとしている。普段より文を続けて読む。小声でも明瞭に。",
+            "notes": "",
+            "body_pose": "attentive",
+            "listener_body": {
+              "amana": "friendly"
+            }
+          }
+        },
+        {
+          "id": "R02",
+          "speaker": "tenka",
+          "status": "draft",
+          "kind": "verbatim_reading",
+          "text_ja": "その中でも、えー食欲は人によって生命維持の為に必要な行動であり、",
+          "tts_text_ja": "その中でも、えー食欲は人によって生命維持の為に必要な行動であり、",
+          "text_zh": "其中，呃，食欲是人类为了维持生命所必需的行为，",
+          "audio": "audio/selected/R02.wav",
+          "target_start_frame": 276,
+          "target_end_frame": 492,
+          "pre_ms": 0,
+          "post_ms": 250,
+          "direction": {
+            "addressed_to": "amana",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "C",
+            "body_semantic": "hold_current_unless_manually_mapped",
+            "face_semantic": "serious",
+            "listener": {
+              "amana": "attentive"
+            },
+            "tts_caption": "渡された文章を、まじめに読み上げようとしている。普段より文を続けて読む。小声でも明瞭に。",
+            "notes": "",
+            "body_pose": "attentive",
+            "listener_body": {
+              "amana": "friendly"
+            }
+          }
+        },
+        {
+          "id": "R03",
+          "speaker": "tenka",
+          "status": "draft",
+          "kind": "verbatim_reading",
+          "text_ja": "動物系においては、快感をもたらし、",
+          "tts_text_ja": "動物系においては、快感をもたらし、",
+          "text_zh": "在动物中，它会带来快感，",
+          "audio": "audio/selected/R03.wav",
+          "target_start_frame": 492,
+          "target_end_frame": 588,
+          "pre_ms": 0,
+          "post_ms": 250,
+          "direction": {
+            "addressed_to": "amana",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "C",
+            "body_semantic": "hold_current_unless_manually_mapped",
+            "face_semantic": "serious",
+            "listener": {
+              "amana": "attentive"
+            },
+            "tts_caption": "渡された文章を、まじめに読み上げようとしている。普段より文を続けて読む。小声でも明瞭に。",
+            "notes": "",
+            "body_pose": "attentive",
+            "listener_body": {
+              "amana": "friendly"
+            }
+          }
+        },
+        {
+          "id": "R04",
+          "speaker": "tenka",
+          "status": "draft",
+          "kind": "verbatim_reading",
+          "text_ja": "優先して行動するようプログラムされております。",
+          "tts_text_ja": "優先して行動するようプログラムされております。",
+          "text_zh": "使其被设定为优先采取这一行为。",
+          "audio": "audio/selected/R04.wav",
+          "target_start_frame": 588,
+          "target_end_frame": 729,
+          "pre_ms": 0,
+          "post_ms": 0,
+          "direction": {
+            "addressed_to": "amana",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "A",
+            "body_semantic": "hold_current_unless_manually_mapped",
+            "face_semantic": "suppressed_smile",
+            "listener": {
+              "amana": "slightly_confused"
+            },
+            "tts_caption": "まじめに読み切ろうとするが、文末で一瞬だけ笑いが漏れる。すぐに口を閉じてこらえる。",
+            "notes": "Place brief laughter after the sentence, not over its words.",
+            "body_pose": "attentive",
+            "listener_body": {
+              "amana": "curious"
+            }
+          }
+        },
+        {
+          "id": "R05",
+          "speaker": "tenka",
+          "status": "draft",
+          "kind": "verbatim_reading",
+          "text_ja": "食事を摂る事により、満足感、また、",
+          "tts_text_ja": "食事を摂る事により、満足感、また、",
+          "text_zh": "进食带来满足感；此外，",
+          "audio": "audio/selected/R05.wav",
+          "target_start_frame": 729,
+          "target_end_frame": 834,
+          "pre_ms": 0,
+          "post_ms": 0,
+          "direction": {
+            "addressed_to": "amana",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "C",
+            "body_semantic": "hold_current_unless_manually_mapped",
+            "face_semantic": "regain_composure",
+            "listener": {
+              "amana": "slightly_confused"
+            },
+            "tts_caption": "渡された文章を、まじめに読み上げようとしている。普段より文を続けて読む。小声でも明瞭に。",
+            "notes": "",
+            "body_pose": "attentive",
+            "listener_body": {
+              "amana": "curious"
+            }
+          }
+        },
+        {
+          "id": "R06",
+          "speaker": "tenka",
+          "status": "draft",
+          "kind": "verbatim_reading",
+          "text_ja": "美味しいものを食べる事により、喜びは精神上、好ましい影響を与えます。",
+          "tts_text_ja": "美味しいものを食べる事により、喜びは精神上、好ましい影響を与えます。",
+          "text_zh": "吃到美味食物的喜悦，\n也会对精神产生积极影响。",
+          "audio": "audio/selected/R06.wav",
+          "target_start_frame": 834,
+          "target_end_frame": 1044,
+          "pre_ms": 0,
+          "post_ms": 350,
+          "direction": {
+            "addressed_to": "amana",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "C",
+            "body_semantic": "hold_current_unless_manually_mapped",
+            "face_semantic": "restrained_smile",
+            "listener": {
+              "amana": "confused"
+            },
+            "tts_caption": "文章は明瞭に読み上げる。途中で一瞬だけ声が揺れるが、大きく笑わずに読み続ける。",
+            "notes": "",
+            "body_pose": "guilty",
+            "listener_body": {
+              "amana": "curious"
+            }
+          }
+        },
+        {
+          "id": "R07",
+          "speaker": "tenka",
+          "status": "draft",
+          "kind": "verbatim_reading",
+          "text_ja": "また、その飽くなき追求に情熱を傾ける方々が存在します。",
+          "tts_text_ja": "また、その飽くなき追求に情熱を傾ける方々が存在します。",
+          "text_zh": "也有人怀着热情，\n不知满足地追求这些美味。",
+          "audio": "audio/selected/R07.wav",
+          "target_start_frame": 1044,
+          "target_end_frame": 1185,
+          "pre_ms": 0,
+          "post_ms": 250,
+          "direction": {
+            "addressed_to": "amana",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "C",
+            "body_semantic": "hold_current_unless_manually_mapped",
+            "face_semantic": "trying_to_finish",
+            "listener": {
+              "amana": "confused"
+            },
+            "tts_caption": "渡された文章を、まじめに読み上げようとしている。普段より文を続けて読む。小声でも明瞭に。",
+            "notes": "",
+            "body_pose": "guilty",
+            "listener_body": {
+              "amana": "curious"
+            }
+          }
+        },
+        {
+          "id": "R08",
+          "speaker": "tenka",
+          "status": "draft",
+          "kind": "verbatim_reading",
+          "text_ja": "それを、一般的に、食通と呼びます。",
+          "tts_text_ja": "それを、一般的に、食通と呼びます。",
+          "text_zh": "这样的人，一般被称为“美食家”。",
+          "audio": "audio/selected/R08.wav",
+          "target_start_frame": 1185,
+          "target_end_frame": 1320,
+          "pre_ms": 0,
+          "post_ms": 650,
+          "direction": {
+            "addressed_to": "amana",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "A",
+            "body_semantic": "hold_current_unless_manually_mapped",
+            "face_semantic": "trying_to_finish",
+            "listener": {
+              "amana": "confused"
+            },
+            "tts_caption": "最後の「呼びます」までは明瞭に読み切る。その後、こらえていた小さな笑いが漏れる。大笑いはしない。",
+            "notes": "Finish all supplied words before laughing; laughter is part of selected final WAV.",
+            "body_pose": "guilty",
+            "listener_body": {
+              "amana": "curious"
+            }
+          }
+        },
+        {
+          "id": "A02",
+          "speaker": "amana",
+          "status": "draft",
+          "kind": "original_dialogue",
+          "text_ja": "……今の、何の文章？",
+          "tts_text_ja": "……今の、何の文章？",
+          "text_zh": "……刚才那段，是什么文章呀？",
+          "audio": "audio/selected/A02.wav",
+          "target_start_frame": 1320,
+          "target_end_frame": 1410,
+          "pre_ms": 0,
+          "post_ms": 450,
+          "direction": {
+            "addressed_to": "tenka",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "B",
+            "body_semantic": "hold_current_unless_manually_mapped",
+            "face_semantic": "curious",
+            "listener": {
+              "tenka": "guilty"
+            },
+            "tts_caption": "不思議そうに、でも優しく。姉に答えてほしくて少し甘える。怒鳴らない。",
+            "notes": "REC off; begin post-recording conversation.",
+            "body_pose": "curious",
+            "listener_body": {
+              "tenka": "guilty"
+            }
+          }
+        },
+        {
+          "id": "T02",
+          "speaker": "tenka",
+          "status": "draft",
+          "kind": "original_dialogue",
+          "text_ja": "な、なんでもない……。",
+          "tts_text_ja": "な、なんでもない……。",
+          "text_zh": "没、没什么……。",
+          "audio": "audio/selected/T02.wav",
+          "target_start_frame": 1410,
+          "target_end_frame": 1485,
+          "pre_ms": 0,
+          "post_ms": 380,
+          "direction": {
+            "addressed_to": "amana",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "B",
+            "body_semantic": "hold_current_unless_manually_mapped",
+            "face_semantic": "guilty_averted_gaze",
+            "listener": {
+              "amana": "curious"
+            },
+            "tts_caption": "小さめの柔らかい声。親しい妹に話す。少しためらうが、言葉は聞き取れるように。",
+            "notes": "",
+            "body_pose": "guilty",
+            "listener_body": {
+              "amana": "curious"
+            }
+          }
+        },
+        {
+          "id": "A03",
+          "speaker": "amana",
+          "status": "draft",
+          "kind": "original_dialogue",
+          "text_ja": "甘奈にも教えてよー。",
+          "tts_text_ja": "甘奈にも教えてよー。",
+          "text_zh": "也告诉甘奈嘛。",
+          "audio": "audio/selected/A03.wav",
+          "target_start_frame": 1485,
+          "target_end_frame": 1575,
+          "pre_ms": 0,
+          "post_ms": 250,
+          "direction": {
+            "addressed_to": "tenka",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "B",
+            "body_semantic": "hold_current_unless_manually_mapped",
+            "face_semantic": "playfully_persistent",
+            "listener": {
+              "tenka": "guilty"
+            },
+            "tts_caption": "不思議そうに、でも優しく。姉に答えてほしくて少し甘える。怒鳴らない。",
+            "notes": "Move Amana about 24px toward Tenka once; manual scene event.",
+            "body_pose": "curious",
+            "listener_body": {
+              "tenka": "guilty"
+            }
+          }
+        },
+        {
+          "id": "T03",
+          "speaker": "tenka",
+          "status": "draft",
+          "kind": "original_dialogue",
+          "text_ja": "あ……甜花、思い出した……。冷蔵庫にプリン、あるんだった……。食べる……？",
+          "tts_text_ja": "あ……てんか、思い出した……。冷蔵庫にプリン、あるんだった……。食べる……？",
+          "text_zh": "啊……甜花想起来了……。\n冰箱里有布丁……要吃吗……？",
+          "audio": "audio/selected/T03.wav",
+          "target_start_frame": 1575,
+          "target_end_frame": 1665,
+          "pre_ms": 0,
+          "post_ms": 450,
+          "direction": {
+            "addressed_to": "amana",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "B",
+            "body_semantic": "hold_current_unless_manually_mapped",
+            "face_semantic": "changing_subject",
+            "listener": {
+              "amana": "curious"
+            },
+            "tts_caption": "小さめの柔らかい声。親しい妹に話す。少しためらうが、言葉は聞き取れるように。",
+            "notes": "",
+            "body_pose": "changing_subject",
+            "listener_body": {
+              "amana": "curious"
+            }
+          }
+        },
+        {
+          "id": "A04",
+          "speaker": "amana",
+          "status": "draft",
+          "kind": "original_dialogue",
+          "text_ja": "その前に、教えて？",
+          "tts_text_ja": "その前に、教えて？",
+          "text_zh": "吃之前，先告诉我嘛？",
+          "audio": "audio/selected/A04.wav",
+          "target_start_frame": 1665,
+          "target_end_frame": 1725,
+          "pre_ms": 0,
+          "post_ms": 250,
+          "direction": {
+            "addressed_to": "tenka",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "B",
+            "body_semantic": "hold_current_unless_manually_mapped",
+            "face_semantic": "gently_persistent",
+            "listener": {
+              "tenka": "shy_smile"
+            },
+            "tts_caption": "不思議そうに、でも優しく。姉に答えてほしくて少し甘える。怒鳴らない。",
+            "notes": "",
+            "body_pose": "curious",
+            "listener_body": {
+              "tenka": "guilty"
+            }
+          }
+        },
+        {
+          "id": "T04",
+          "speaker": "tenka",
+          "status": "draft",
+          "kind": "original_dialogue",
+          "text_ja": "ひ、秘密……。",
+          "tts_text_ja": "ひ、秘密……。",
+          "text_zh": "秘、秘密……。",
+          "audio": "audio/selected/T04.wav",
+          "target_start_frame": 1725,
+          "target_end_frame": 1770,
+          "pre_ms": 0,
+          "post_ms": 250,
+          "direction": {
+            "addressed_to": "amana",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "B",
+            "body_semantic": "hold_current_unless_manually_mapped",
+            "face_semantic": "shy_smile",
+            "listener": {
+              "amana": "playfully_puzzled"
+            },
+            "tts_caption": "小さめの柔らかい声。親しい妹に話す。少しためらうが、言葉は聞き取れるように。",
+            "notes": "",
+            "body_pose": "guilty",
+            "listener_body": {
+              "amana": "curious"
+            }
+          }
+        },
+        {
+          "id": "A05",
+          "speaker": "amana",
+          "status": "draft",
+          "kind": "original_dialogue",
+          "text_ja": "もー！",
+          "tts_text_ja": "もー！",
+          "text_zh": "真是的——！",
+          "audio": "audio/selected/A05.wav",
+          "target_start_frame": 1770,
+          "target_end_frame": 1800,
+          "pre_ms": 0,
+          "post_ms": 1400,
+          "direction": {
+            "addressed_to": "tenka",
+            "audience": [
+              "amana",
+              "tenka"
+            ],
+            "importance": "B",
+            "body_semantic": "hold_current_unless_manually_mapped",
+            "face_semantic": "mock_pout",
+            "listener": {
+              "tenka": "shy_smile"
+            },
+            "tts_caption": "少しすねたように、短く。怒鳴らず、親しい姉への軽い抗議。",
+            "notes": "Finish voice before target end; retain short visual tail.",
+            "body_pose": "curious",
+            "listener_body": {
+              "tenka": "guilty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "schema": "scvideo.character-knowledge-index.v1",
+  "id": "mano",
+  "facts": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/mano.md",
+    "sha256": "77052bb6d6249b4197acc5c5b37c92bf66740010eb8eedb64ba435ef22a95edf",
+    "bytes": 8372,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/mano.md",
+    "upstream_path": "characters/facts/mano.md",
+    "git_blob_sha1": "63da1bf2f902c7a537482e26c6809f7316e1eaeb",
+    "kind": "upstream_reference"
+  },
+  "citations": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/mano.sources.md",
+    "sha256": "ba20ab17d8a74d120b5b529cdc73aa58f8d501c375367fa62cd13e078e5532a4",
+    "bytes": 14033,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/mano.sources.md",
+    "upstream_path": "characters/facts/mano.sources.md",
+    "git_blob_sha1": "b7d0a3657fedd231b6aad97fef96ade04c564277",
+    "kind": "upstream_reference"
+  },
+  "topics": [
+    {
+      "heading": "基本信息",
+      "line": 2,
+      "sha256": "9e8f7bb2a7c704b43722eee09c1afbce6f0cd85f85fc5848466cac9dabb700d0"
+    },
+    {
+      "heading": "兴趣与特技",
+      "line": 4,
+      "sha256": "35ad313fe90b3011192403a2691095a19c65f3c2b5b8d5f2eb2b445f7aa0877b"
+    },
+    {
+      "heading": "学校与家庭",
+      "line": 6,
+      "sha256": "c6b10d6a418fa207272dd88be25d50219170642e706ef3227a82c853d23d428b"
+    },
+    {
+      "heading": "家人",
+      "line": 8,
+      "sha256": "a312235b393b523198a53932317a5963cecb1cb4c4f40724c47ad539c2207dc9"
+    },
+    {
+      "heading": "成为偶像的经过",
+      "line": 10,
+      "sha256": "71319f41de79603c61958b6e0a9a65008e7f554ca050ec2c052558bf459f20a6"
+    },
+    {
+      "heading": "小时候",
+      "line": 12,
+      "sha256": "4c6297d24f86fe3b31f623fcd0ff4e475a09a011b13cec0792b7dfa37286c042"
+    },
+    {
+      "heading": "illumination STARS",
+      "line": 16,
+      "sha256": "fac2e9ec9b39615195cdb1180cad24868aa4036c8887d387d166fd026c95b3c4"
+    },
+    {
+      "heading": "上台前的口号",
+      "line": 18,
+      "sha256": "b30639c29a9414757c3f73a680a7549cfffcbe16378a78154521fc135e57518d"
+    },
+    {
+      "heading": "担任 center 的烦恼",
+      "line": 20,
+      "sha256": "968da90e636003f5a451578e783d9859257ebeb71cd6ac98c06d4bd06f63218f"
+    },
+    {
+      "heading": "三人的日常",
+      "line": 22,
+      "sha256": "5359c6f27ee92cf436e04aa91df8335364d82547e3b1edc4a5d7e0649f09a34b"
+    },
+    {
+      "heading": "プロデューサー",
+      "line": 26,
+      "sha256": "6325cc7f2f4bb3655031a60570d6e6506e5693a464b6fef0a39be440ad34a755"
+    },
+    {
+      "heading": "風野灯織",
+      "line": 28,
+      "sha256": "b8aca3bfaa3f636a5e61661314f055d9a3a5bce33ec0821a53dd463dd9a768b0"
+    },
+    {
+      "heading": "八宮めぐる",
+      "line": 30,
+      "sha256": "be302d06b941f7d6429e2199359bc1d7ecdb0b2a46224c182a16cd72a47fd8ff"
+    },
+    {
+      "heading": "七草はづき",
+      "line": 32,
+      "sha256": "8074d8cee9406bddf3e991e8a4ff3ace503fb0228e5e56de56700c30230f34d3"
+    },
+    {
+      "heading": "天井社長",
+      "line": 34,
+      "sha256": "c3f84780a09a6d80e134d60ef7d14ffb4e6053f007f0911515e917a56183b252"
+    },
+    {
+      "heading": "幽谷霧子・大崎甜花（チームピーちゃん）",
+      "line": 36,
+      "sha256": "0f6422b31b0b0a6b725ca0c885cf7124ee4f48bd8dd8d3489043007552bdfc33"
+    },
+    {
+      "heading": "浅倉透",
+      "line": 38,
+      "sha256": "5061e7bbf4fd34085d8decb38e9498c49038747e78362ab304a34c02570799d9"
+    },
+    {
+      "heading": "283プロ的其他偶像",
+      "line": 40,
+      "sha256": "cb22f5bf8918b36516b030100594f3ed25163a511dcf4b861df8211dd062b1fb"
+    },
+    {
+      "heading": "ピーちゃん",
+      "line": 44,
+      "sha256": "4adfdffc9a08e81c62580b13cf14b711e9ea1cde1bf8e29ed03a7e5d80831835"
+    },
+    {
+      "heading": "和ピーちゃん的日常",
+      "line": 46,
+      "sha256": "bf7a3bb7623784b0451fcf150044d6d2f036ceaeced81f6ff5ef82d3a1039546"
+    },
+    {
+      "heading": "喜欢鸟",
+      "line": 48,
+      "sha256": "24a003f6c723c67580692da74f0b5b20d97550d83d8ef98f14d965064d62fcd2"
+    },
+    {
+      "heading": "公园",
+      "line": 50,
+      "sha256": "d72e19a3b3f0e20e820623291386427194aad6013243b66ee7525116b2b19e22"
+    },
+    {
+      "heading": "猫头鹰",
+      "line": 52,
+      "sha256": "84019b219b14328b8de53599bd99d3331d54acd22e77379986ff880099cc29a3"
+    },
+    {
+      "heading": "鸟类节目",
+      "line": 54,
+      "sha256": "b98a9fcbfd9a2ade073bdd4babd94068592cbc0c2f6fcd20dd80eff8280c943e"
+    },
+    {
+      "heading": "散步与户外",
+      "line": 58,
+      "sha256": "62a07013df3cc47de316beb4a8dac1a754bc42832fced2693ea339eae634df22"
+    },
+    {
+      "heading": "山菜与料理",
+      "line": 60,
+      "sha256": "e5af64ae466f71f9a749a6be5f4ee4fd968dec87eab4b7ea64b75621e74fc79c"
+    },
+    {
+      "heading": "购物",
+      "line": 62,
+      "sha256": "5dff21f3d900626c88c5775de47fdc60301129bd462d32253719e0cc1eb8637d"
+    },
+    {
+      "heading": "唱歌",
+      "line": 64,
+      "sha256": "5630a0548f1ab6bca9671aca5d4c50daaea6993554bcbce83f5094d0308ec2f0"
+    },
+    {
+      "heading": "太阳的味道",
+      "line": 66,
+      "sha256": "24029da81aaf676e2394105640f8c78b74e28cb3c9e45dc2f311e8634f9a0c25"
+    },
+    {
+      "heading": "养花",
+      "line": 68,
+      "sha256": "1c8754c47a53c5fae28f4843b65e8b7af162de3a67d52cba9400b6d97bce947e"
+    },
+    {
+      "heading": "不喜欢的",
+      "line": 70,
+      "sha256": "e64db87ae297e704f331a5d746cf7c7dd263086f721944096e0e974f5b117b81"
+    }
+  ],
+  "canon_review": "Upstream citations retained; independent official-story verification not claimed."
+}

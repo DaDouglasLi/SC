@@ -1,0 +1,85 @@
+{
+  "pass": true,
+  "purpose": "Three explicit silent technical tests; no production audio or video approval.",
+  "cases": [
+    {
+      "case": ".local/roster-export-qa/mano-hinana",
+      "video_sha256": "e73a75bc47dcea3ab77992207b608037fbde3107cd439aad36db16c59a718a3f",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "60/1",
+            "nb_frames": "12"
+          }
+        ]
+      },
+      "diagnostics_mode": "rig-aware-read-only-v1",
+      "original_framebuffer": {
+        "width": 2272,
+        "height": 1280,
+        "logicalWidth": 1136,
+        "logicalHeight": 640,
+        "pixelRatio": 2,
+        "outputScale": "lanczos"
+      },
+      "decoded": true
+    },
+    {
+      "case": ".local/roster-export-qa/nichika-mikoto",
+      "video_sha256": "193a862c9539d77a72eb1595bf99745ffec223a4bfa202d3fd304b3785b74ad0",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "60/1",
+            "nb_frames": "12"
+          }
+        ]
+      },
+      "diagnostics_mode": "rig-aware-read-only-v1",
+      "original_framebuffer": {
+        "width": 2272,
+        "height": 1280,
+        "logicalWidth": 1136,
+        "logicalHeight": 640,
+        "pixelRatio": 2,
+        "outputScale": "lanczos"
+      },
+      "decoded": true
+    },
+    {
+      "case": ".local/roster-export-qa/hana-haruki",
+      "video_sha256": "88065aa1da4efe47a061301f0480f96478bc4e863124a6b0d7a579fad9b3c75d",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "60/1",
+            "nb_frames": "12"
+          }
+        ]
+      },
+      "diagnostics_mode": "rig-aware-read-only-v1",
+      "original_framebuffer": {
+        "width": 2272,
+        "height": 1280,
+        "logicalWidth": 1136,
+        "logicalHeight": 640,
+        "pixelRatio": 2,
+        "outputScale": "lanczos"
+      },
+      "decoded": true
+    }
+  ],
+  "tts_calls": 0
+}

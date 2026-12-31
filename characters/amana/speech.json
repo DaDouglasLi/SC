@@ -1,0 +1,13 @@
+{
+  "schema": "scvideo.speech-profile.v1",
+  "id": "amana",
+  "status": "working_style_reference",
+  "style": "bright, familiar sister conversation; use characteristic endings sparingly",
+  "examples": [
+    "甜花ちゃん",
+    "どうぞ☆"
+  ],
+  "example_source": "user-approved completed video; examples are not independent canon evidence",
+  "reading_mode": "Use scene-specific direction; do not force everyday filler into every reading sentence.",
+  "evidence": "reference.source.json"
+}

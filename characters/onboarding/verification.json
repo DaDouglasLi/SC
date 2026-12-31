@@ -1,0 +1,10 @@
+{
+  "pass": true,
+  "registered_characters": 29,
+  "production_files_and_assets_verified": 319,
+  "native_checks": 311,
+  "max_sampled_bone_error": 0,
+  "protected_native_files": 8,
+  "preserved_baseline_files": 75,
+  "tts_calls": 0
+}

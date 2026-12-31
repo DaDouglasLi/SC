@@ -1,0 +1,43 @@
+{
+  "provider": "fish_audio",
+  "reference_id": "5dd68541a9a04f50b9332572e0d266ff",
+  "page": "https://fish.audio/m/5dd68541a9a04f50b9332572e0d266ff",
+  "metadata_endpoint": "https://api.fish.audio/model/5dd68541a9a04f50b9332572e0d266ff",
+  "weights": {
+    "status": "not_downloaded",
+    "reason": "This public metadata response is not a downloadable checkpoint."
+  },
+  "training_audio": {
+    "status": "not_downloaded",
+    "reason": "Quality filenames/durations are metadata, not training file URLs."
+  },
+  "samples": [
+    {
+      "index": 0,
+      "title": "Default Sample",
+      "text": "窓を開けたら、鳥のさえずりが聞こえてきて、春の訪れを感じました。なんだか心が浮き立つような、とても良い気持ちです。今日も一日、頑張りましょう！",
+      "kind": "provider_public_preview_not_training_reference",
+      "synthesis_engine": "not_asserted_by_metadata",
+      "path": "characters/library/captures/20261102T031749186737Z/fish-audio/5dd68541a9a04f50b9332572e0d266ff/sample-01.mp3",
+      "sha256": "1d3f154707b811ba5895b45c4ab31ee82cae97526be55534cf2e8c7c982c5c1f",
+      "bytes": 249102,
+      "status": "downloaded"
+    }
+  ],
+  "status": "captured",
+  "state": "trained",
+  "visibility": "public",
+  "title": "Ikuta Haruki",
+  "provider_author": {
+    "_id": "aaf4566adf9a4d549f60fa0282e0cea4",
+    "nickname": "djeud3423j",
+    "avatar": ""
+  },
+  "licensed": false,
+  "dmca_taken_down": false,
+  "metadata": {
+    "path": "characters/library/captures/20261102T031749186737Z/fish-audio/5dd68541a9a04f50b9332572e0d266ff/metadata.json",
+    "sha256": "1dc888c8b63004e8eeb4095db36e4f36bdb3fd58c02f810008f89708c2c237ec",
+    "bytes": 2918
+  }
+}

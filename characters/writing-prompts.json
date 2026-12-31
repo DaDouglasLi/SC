@@ -1,0 +1,14 @@
+{
+  "schema": "scvideo.writing-prompts.v1",
+  "status": "writing intermediates; not directly executable production input",
+  "context_requirements": [
+    "Attributed character profile and speech style",
+    "Scene-state and knowledge boundaries",
+    "Relevant original short examples",
+    "Recently accepted lines and facts"
+  ],
+  "draft": "你在为一部日语配音、中文字幕的视觉小说写这一场景。\n先依据场景意图创作口语日语，再提供中文字幕。中文提纲描述剧情，\n不要求逐句翻译，也不要沿用中文句法组织日语。\n\n人物卡是持续约束；场景状态决定当前说给谁听、有谁旁听、知道什么。\n原作锚点用于观察说话方式，不要求挪用原句，更不许拼接成新台词。\n\n每行明确说话对象和意图。只说此刻有必要说的内容：\n- 不为观众重复双方都知道的事实。\n- 不把潜台词全部直说。\n- 不把所有角色都写成逻辑完整、礼貌解释的同一种声音。\n- 应答可以短、省略、转移话题或沉默，但要能从上下文理解。\n- 特征口癖按情境出现，不每句打卡。\n- 保留该角色自然会有的停顿和句尾，不为了“流畅”抹平个性。\n- 不知道的信息不能提前说出；撒谎要保留人物的目的。\n\n本轮只完成给定剧情节拍，不新增人物、反转、役职规则或下一章内容。\n输出 JSON，格式如下。所有行先标 draft，不允许自行改成 approved。\n不要插入 Fish 标签、Irodori emoji 或具体 Spine 动画名。\n\n{\n  \"lines\": [\n    {\n      \"id\": \"s001_l001\",\n      \"speaker\": \"固定角色ID\",\n      \"status\": \"draft\",\n      \"text_ja\": \"日语正文\",\n      \"text_zh\": \"中文字幕\",\n      \"direction\": {\n        \"addressed_to\": \"角色ID\",\n        \"audience\": [\"在场人物ID\"],\n        \"intent\": \"此句想让对方理解或误解什么\",\n        \"importance\": \"A/B/C\"\n      }\n    }\n  ],\n  \"state_after\": \"只列本场实际改变的已知事实与关系\"\n}\n",
+  "review": "只审核提供的这段对白，参照人物卡、原作锚点、在场关系及角色知识。\n不要重写所有句子。先指出实际问题，再给最小修订。\n\n逐项检查：\n1. 自称、称呼、敬语与现场关系是否一致。\n2. 日语语序和信息结构是否像直接用日语应答；是否过度补全主语、\n   连接词、名词化和“进行说明”的表达。不能将这些形式一概判错。\n3. 接话有没有回应上一句的语用意图，而非只回应字面主题。\n4. 省略或停顿是否属于角色习惯、是否在这个语境仍然能理解。\n5. 口癖是否过密、句尾是否雷同、角色是否被夸张成单一标签。\n6. 台词有没有不必要地解释潜台词、替观众总结、越过已知信息。\n7. 中文字幕是否准确传达语气与信息，是否加入日语没有的新事实。\n8. 读出来是否顺口；长句能否在不改变人物意图的情况下自然拆分。\n\n输出 issues 数组，每项：line_id、problem、evidence、severity、\nsuggested_ja、suggested_zh、meaning_changed。\nevidence 区分原作依据和你的语言判断。证据不足时说不确定。\n无具体问题的行不改，不为了显示工作而增加口癖。\n最后列出必须人工确认的问题，不输出“保证完全符合人设”。\n",
+  "voice_direction": "Keep approved Japanese words and subtitle separate. Suggest concise audible delivery, rare character fillers in reading, and coherent performance groups. No automatic speed-up or extra laughter clips; audition before selection.",
+  "source": "Consolidated from the archived docs/提示词与审核模板.md; outdated Irodori-specific backend guidance omitted."
+}

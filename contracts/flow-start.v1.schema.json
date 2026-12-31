@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object", "additionalProperties": false, "required": ["mode", "idempotency_key"],
+  "properties": {
+    "mode": {"enum": ["write", "existing"]},
+    "idempotency_key": {"type": "string", "pattern": "^[A-Za-z0-9_-]{1,80}$"}
+  }
+}

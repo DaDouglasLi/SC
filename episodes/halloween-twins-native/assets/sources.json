@@ -1,0 +1,61 @@
+{
+  "copyright": "Bandai Namco Entertainment Inc.",
+  "spine_permission": "User confirmed valid Spine Editor license in this conversation",
+  "files": [
+    {
+      "path": "assets/actors/amana/data.atlas",
+      "url": "https://cf-static.shinycolors.moe/spine/idols/stand/1030140010/data.atlas",
+      "source_kind": "community mirror of original game assets",
+      "sha256": "e556e5e39b8b00f68089e548c9923e45af76cd1f6966e55ddc71cef2a8b7666f"
+    },
+    {
+      "path": "assets/actors/amana/data.json",
+      "url": "https://cf-static.shinycolors.moe/spine/idols/stand/1030140010/data.json",
+      "source_kind": "community mirror of original game assets",
+      "sha256": "84dab9fb85d4e0b89e2713a9fca2818f7b51a8efa7304dea52cf3102b7fa56b4"
+    },
+    {
+      "path": "assets/actors/amana/data.png",
+      "url": "https://cf-static.shinycolors.moe/spine/idols/stand/1030140010/data.png",
+      "source_kind": "community mirror of original game assets",
+      "sha256": "5e4bce3244ee04de33e9488fe5453c3d7e3bc7ae7cf065491edae971a9dc25f9"
+    },
+    {
+      "path": "assets/actors/tenka/data.atlas",
+      "url": "https://cf-static.shinycolors.moe/spine/idols/stand/1030150010/data.atlas",
+      "source_kind": "community mirror of original game assets",
+      "sha256": "5df54cf7530d8e95fcd652dc23c5d488a30448aa687171bec82029c05c719d50"
+    },
+    {
+      "path": "assets/actors/tenka/data.json",
+      "url": "https://cf-static.shinycolors.moe/spine/idols/stand/1030150010/data.json",
+      "source_kind": "community mirror of original game assets",
+      "sha256": "087f13de3cf50807bd27d1d137e3448bbaaefacf1b9f8d6f2e70c73f8ab8ebc7"
+    },
+    {
+      "path": "assets/actors/tenka/data.png",
+      "url": "https://cf-static.shinycolors.moe/spine/idols/stand/1030150010/data.png",
+      "source_kind": "community mirror of original game assets",
+      "sha256": "f67124dab68eb68e9d2812c8c8d8876235df84b45e52fd179d82a9f58474f420"
+    },
+    {
+      "path": "assets/ui/text-frame-001.png",
+      "url": "https://cf-static.shinycolors.moe/images/event/text_frame/001.png",
+      "source_kind": "community mirror of original game UI; selected via ShinyScenarioViewer",
+      "sha256": "ad7099472832f3dadf4753718a1eb155d45e0bf5e318564c7929332004afdef8"
+    },
+    {
+      "path": "assets/283background.jpeg",
+      "local_source": "283background.jpeg",
+      "source_kind": "user-provided local background; displayed rotated -90 degrees",
+      "sha256": "09c30c5491138e4b917a1ea57892fd0ff43c8a7b145b06c08093cf4b5c7d4320"
+    },
+    {
+      "path": "assets/music/air-usaf.mp3",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Air_-_Air_Force_Strings_-_United_States_Air_Force_Band.mp3",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Air_-_Air_Force_Strings_-_United_States_Air_Force_Band.mp3",
+      "source_kind": "US Air Force Strings official performance recording; original 320kbps MP3 via Commons",
+      "sha256": "139e7a43fc39a5502b58a49b0002f96d37875be3794d2f6938ef59c1f35af1cd"
+    }
+  ]
+}

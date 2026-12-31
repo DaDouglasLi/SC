@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "job-request.v1",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "scvideo.job-request.v1"
+    },
+    "episode": {
+      "type": "string",
+      "minLength": 1
+    },
+    "operation": {
+      "enum": [
+        "compile",
+        "render",
+        "mux",
+        "verify",
+        "tts-group"
+      ]
+    },
+    "idempotency_key": {
+      "type": "string",
+      "pattern": "[A-Za-z0-9_-]{1,80}"
+    },
+    "options": {
+      "type": "object",
+      "properties": {
+        "group_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "candidates": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema",
+    "episode",
+    "operation",
+    "idempotency_key"
+  ],
+  "additionalProperties": false
+}

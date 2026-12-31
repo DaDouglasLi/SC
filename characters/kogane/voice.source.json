@@ -1,0 +1,43 @@
+{
+  "provider": "fish_audio",
+  "reference_id": "a11bfd046e924099a84f989fb4049e95",
+  "page": "https://fish.audio/m/a11bfd046e924099a84f989fb4049e95",
+  "metadata_endpoint": "https://api.fish.audio/model/a11bfd046e924099a84f989fb4049e95",
+  "weights": {
+    "status": "not_downloaded",
+    "reason": "This public metadata response is not a downloadable checkpoint."
+  },
+  "training_audio": {
+    "status": "not_downloaded",
+    "reason": "Quality filenames/durations are metadata, not training file URLs."
+  },
+  "samples": [
+    {
+      "index": 0,
+      "title": "Self-introduction",
+      "text": "んふふ〜、よかよか！改めて自己紹介するばい！うちは月岡恋鐘！長崎の佐世保から、アイドルになるために上京してきた、アンティーカのセンター兼リーダーたい！実家は定食屋の「月岡食堂」で、看板娘はうちやったとよ〜。ちゃんぽんも皿うどんも、ばりうまかけんね！うちにアイドルやらせたら右に出るもんはおらんばい！歌もダンスも、ぜーんぶまかせとってー！",
+      "kind": "provider_public_preview_not_training_reference",
+      "synthesis_engine": "not_asserted_by_metadata",
+      "path": "characters/library/captures/20261102T031749186737Z/fish-audio/a11bfd046e924099a84f989fb4049e95/sample-01.mp3",
+      "sha256": "2e287097e224311b40d99a898db32a3a0f7b2cb1a3acc0f57b45d1d7821fccd7",
+      "bytes": 523701,
+      "status": "downloaded"
+    }
+  ],
+  "status": "captured",
+  "state": "trained",
+  "visibility": "public",
+  "title": "Tsukioka Kogane",
+  "provider_author": {
+    "_id": "3a9f14905983485d83055917ed868a17",
+    "nickname": "Sallyn",
+    "avatar": "avatars/3a9f14905983485d83055917ed868a17.jpg"
+  },
+  "licensed": false,
+  "dmca_taken_down": false,
+  "metadata": {
+    "path": "characters/library/captures/20261102T031749186737Z/fish-audio/a11bfd046e924099a84f989fb4049e95/metadata.json",
+    "sha256": "fa4fff529e87cfef81b6b6dd69d9a44c44813a2b7d2523da137f1c552202fd01",
+    "bytes": 3500
+  }
+}

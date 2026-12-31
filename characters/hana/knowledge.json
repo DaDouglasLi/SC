@@ -1,0 +1,160 @@
+{
+  "schema": "scvideo.character-knowledge-index.v1",
+  "id": "hana",
+  "facts": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/hana.md",
+    "sha256": "0d81c40daf0eacf014a9cbfd0d378ad158f8dc73d28983d2a26b53cc9fc2d7c6",
+    "bytes": 27726,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/hana.md",
+    "upstream_path": "characters/facts/hana.md",
+    "git_blob_sha1": "7364686626c171e266df6fd0f4bcde9c4b7ca67c",
+    "kind": "upstream_reference"
+  },
+  "citations": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/hana.sources.md",
+    "sha256": "aa2ffb468d9ac16a9666cf018ea22605958f1564f2b09dd820394f9dab03cb8a",
+    "bytes": 40723,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/hana.sources.md",
+    "upstream_path": "characters/facts/hana.sources.md",
+    "git_blob_sha1": "fdfdabcdb68cca877d6d7e6a3cda920b862b5fe5",
+    "kind": "upstream_reference"
+  },
+  "topics": [
+    {
+      "heading": "基本信息",
+      "line": 2,
+      "sha256": "c792bc8ecb6612ea750d1963715b7e2b70899921ab9d72fbbf444428b71631ab"
+    },
+    {
+      "heading": "兴趣与特技",
+      "line": 4,
+      "sha256": "b0b3f62877f832e04fbaf83b25b2966ed7f2caaa5cc4d92db9d7dc64751d20f2"
+    },
+    {
+      "heading": "自称与说话方式",
+      "line": 6,
+      "sha256": "fa661dfe0715f7de19288438c9684ca75502ac793b28046a1ffcc0228192c1a0"
+    },
+    {
+      "heading": "家",
+      "line": 8,
+      "sha256": "523cc3a089983b1282bab78838e95e5470d308f7d85842399e9c5b87bb68c2ec"
+    },
+    {
+      "heading": "高中时代",
+      "line": 10,
+      "sha256": "e865f5e1b29b569277d9e05bd53e082577b7f0f96e9fe1ca5db5c4d98f254601"
+    },
+    {
+      "heading": "宿舍与搬家",
+      "line": 12,
+      "sha256": "84d96097462dd1746c0fca0c3840d78f79ce0d0a8fb5ba99475cda2dc3ec790c"
+    },
+    {
+      "heading": "CoMETIK",
+      "line": 16,
+      "sha256": "51451518a41e7e34bc373d10dbf3f765ee90ed147d3b6eda073a82933b1f45c3"
+    },
+    {
+      "heading": "组合成立（黒色彗星）",
+      "line": 18,
+      "sha256": "748aaf39b04a43163a443c95f11e6b50e0f95e4e554fe4793e320485307273c9"
+    },
+    {
+      "heading": "圣诞活动（ロード・トゥ・ハッピーホリデー！）",
+      "line": 20,
+      "sha256": "3e9ff663bd80871ec215e6d72838644e6ba64da0144d394bba355b35ff117f72"
+    },
+    {
+      "heading": "感謝祭",
+      "line": 22,
+      "sha256": "9030fdb4a1c243a65c799a4f29585638617fed7f7ece1662b1e407a82b84536a"
+    },
+    {
+      "heading": "『鈴木の部屋』和ルカ的缺席（THE（CoMETIK）EPISODE）",
+      "line": 24,
+      "sha256": "dde5912339a389c470249fc8a6fefdb623e7e36fb3b452ceb2dee824bc60a007"
+    },
+    {
+      "heading": "三人旅行（活动090）",
+      "line": 26,
+      "sha256": "89fb2c4be0d9422d63d84be422905b13d2c85a32212dd89f0ee14bce6317db10"
+    },
+    {
+      "heading": "制作人",
+      "line": 30,
+      "sha256": "09360ebee02bd3079af62ef2e15e1fac90c23ac3c83a7c61a6a937eb58958402"
+    },
+    {
+      "heading": "郁田はるき",
+      "line": 32,
+      "sha256": "3165fb0a19ab3f5be0e3ecc71e4459e8aaa6dd5d7ce4e4d35240dc109e246fc9"
+    },
+    {
+      "heading": "斑鳩ルカ",
+      "line": 34,
+      "sha256": "f191544da49b474758717669def5ccd77828e5fc13fd31b0280bdc359138076d"
+    },
+    {
+      "heading": "桑山千雪",
+      "line": 36,
+      "sha256": "0d117e9be19200b451355c74cbee6f5e01846a3d3256b05948701a097a298224"
+    },
+    {
+      "heading": "其他偶像",
+      "line": 38,
+      "sha256": "87d300123c3c7a08b65cc40cd6cb1c2c8e4e2d234f21465af5ec534e0bb547e1"
+    },
+    {
+      "heading": "央路浩矢",
+      "line": 40,
+      "sha256": "b1260765143418ce1261395884d7885b41dbd3c05c37bdda6c60c0a161710664"
+    },
+    {
+      "heading": "高中的朋友",
+      "line": 42,
+      "sha256": "4dadc7c587b59d8a55e1341d6344f97258af53278ae8bc77bb43de62bc1b10e7"
+    },
+    {
+      "heading": "S.T.E.P.",
+      "line": 46,
+      "sha256": "17af59ff20c916b3b2a822365d28c28e83598f56d2bcfadc7dd0d33bbe632d53"
+    },
+    {
+      "heading": "W.I.N.G.",
+      "line": 48,
+      "sha256": "46cdffa159c876242b49a5601c2f798cfd041aa91bd394200e1fed375231bcb1"
+    },
+    {
+      "heading": "G.R.A.D.",
+      "line": 50,
+      "sha256": "e0b8296b686197c30c45d7e9d837bf42d17a4b826b8dd498429b42a55c528fd3"
+    },
+    {
+      "heading": "Landing Point",
+      "line": 52,
+      "sha256": "600e18006ce634613530d40e9c954cdc4328e9ef5833b6765b3e0d632ab8626f"
+    },
+    {
+      "heading": "卡片里的工作与日常",
+      "line": 54,
+      "sha256": "bd9c80a2aab94fb1d68692af9d0aaf0bdebee965958351a87093d766abd8a032"
+    },
+    {
+      "heading": "吃的东西",
+      "line": 69,
+      "sha256": "45d20912280d6eb394ef2d9b771af02b7245bbcf0a7168a5fa0d627086928213"
+    },
+    {
+      "heading": "喜欢的东西",
+      "line": 71,
+      "sha256": "2324e6e9afd36ea2e31405f283cd064d6a989768f4118b1f4c21d3f6928bc48c"
+    },
+    {
+      "heading": "不擅长的东西",
+      "line": 73,
+      "sha256": "8f16d27d646706b7b18cbcdb9ee983de551febdf6b602db0df4a0e9054707f14"
+    }
+  ],
+  "canon_review": "Upstream citations retained; independent official-story verification not claimed."
+}

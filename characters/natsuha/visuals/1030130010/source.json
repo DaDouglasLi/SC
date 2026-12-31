@@ -1,0 +1,27 @@
+{
+  "outfit": "stand/1030130010",
+  "files": [
+    {
+      "path": "characters/natsuha/visuals/1030130010/data.json",
+      "sha256": "5f4706c68e14cca50cddca5edd12a00dcb4d83ad5923d07b8af524cbb73cb5e7",
+      "bytes": 876157,
+      "url": "https://cf-static.shinycolors.moe/spine/idols/stand/1030130010/data.json",
+      "source_kind": "community mirror of original game asset; not a re-export"
+    },
+    {
+      "path": "characters/natsuha/visuals/1030130010/data.atlas",
+      "sha256": "d4d6a532fcddf8d427345e49962ade91b38db6f73c018a6b702eab6948ae2311",
+      "bytes": 8003,
+      "url": "https://cf-static.shinycolors.moe/spine/idols/stand/1030130010/data.atlas",
+      "source_kind": "community mirror of original game asset; not a re-export"
+    },
+    {
+      "path": "characters/natsuha/visuals/1030130010/data.png",
+      "sha256": "37ab33eb490a162ce780a3ddd37d463f4c6c352b3d9fb498937af783cd6a0201",
+      "bytes": 122770,
+      "url": "https://cf-static.shinycolors.moe/spine/idols/stand/1030130010/data.png",
+      "source_kind": "community mirror of original game asset; not a re-export"
+    }
+  ],
+  "original_assets_unmodified": true
+}

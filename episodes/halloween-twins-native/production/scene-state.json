@@ -1,0 +1,19 @@
+{
+  "schema": "scvideo.scene-state.v1",
+  "present": [
+    "tenka",
+    "amana"
+  ],
+  "relationship": "twin sisters speaking to one another",
+  "goal": "Record a Halloween prank reading; Amana asks about the joke afterward.",
+  "knowledge": {
+    "tenka": [
+      "Recognizes the Member’s Restaurant passage; tries to conceal laughter and its source."
+    ],
+    "amana": [
+      "Is filming Tenka; does not understand why the reading is funny."
+    ]
+  },
+  "reading_style": "Lower-frequency hesitant fillers and a restrained laugh; approved script retains the locked quotation.",
+  "source": "user instructions and the approved completed video"
+}

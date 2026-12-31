@@ -1,0 +1,77 @@
+{
+  "video": "halloween-native-sharp.mp4",
+  "sha256": "79cbdef20f7f392f834bb85af9815ee1c533689d6db6b8fb9e83abd3f72a548a",
+  "duration_seconds": 97.55,
+  "frames": 5853,
+  "fps": "60",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "audio": "AAC stereo 48000Hz",
+  "video_duration_seconds": 97.55,
+  "audio_duration_seconds": 97.55,
+  "decoded_without_errors": true,
+  "decoded_audio_peak_dbfs": -0.9028525611391818,
+  "decoded_samples_over_full_scale": 0,
+  "all_19_selected_wav_hashes_preserved": true,
+  "all_selected_pcm_preserved_in_dialogue_stem": true,
+  "previous_B_video_unchanged": true,
+  "quote_body_preserved": true,
+  "tts_requests": 0,
+  "render_inputs_unchanged": true,
+  "timeline_sha256": "1edff49e5c1920a66741a19a2c962bd206623d239bd02d3895eece056c6e0712",
+  "backend": "official-live-enza/Pixi4.7/native-Spine-wrapper",
+  "logical_canvas": [
+    1136,
+    640
+  ],
+  "native_canvas": [
+    2272,
+    1280
+  ],
+  "native_capture": "lossless PNG; lanczos output scaling; H264 CRF18",
+  "qa_checks": 35,
+  "hip_native_reference_error": 0,
+  "rendering_limit": "Same engine/backend and native coordinates; output scaling, encoding and cross-device pixel equality are distinct.",
+  "human_voice_review": "Reused the B revision selections; no new voice approval inferred.",
+  "music": {
+    "cues": [
+      {
+        "id": "reading-air",
+        "title": "Air on the G String",
+        "path": "assets/music/air-usaf.mp3",
+        "start_line": "R01",
+        "end_line": "R08",
+        "end_anchor": "voice_end",
+        "source_offset_seconds": 0,
+        "gain_db": -15.64,
+        "fade_in_seconds": 0.08,
+        "fade_out_seconds": 0.6,
+        "start": 733,
+        "end": 3979,
+        "start_seconds": 12.216666666666667,
+        "end_seconds": 66.31666666666666,
+        "source_start_seconds": 0
+      }
+    ],
+    "dialogue_stem_unchanged": true,
+    "master_db": -1,
+    "music_peak_dbfs": -15.656299348410442,
+    "mix_peak_dbfs": -0.8787639596551121,
+    "clipped_samples": 0,
+    "mix_equals_scaled_dialogue_plus_music": true
+  },
+  "rec_indicator_removed": true,
+  "previous_native_video_unchanged": true,
+  "previous_music_video_unchanged": true,
+  "audio_stream_copy": {
+    "source_video": "episodes\\halloween-twins-native\\output\\halloween-native-bgm.mp4",
+    "source_video_sha256": "8bad7cf9ddaa954abac5c7109f39cf94d1c67d4fa66288484315bd35bf45ea65",
+    "output_video_sha256": "79cbdef20f7f392f834bb85af9815ee1c533689d6db6b8fb9e83abd3f72a548a",
+    "audio_adts_sha256": "9744e3ddcc912902809bf725b7d91111093ead4e2a097f1ff12cb96a82ee2d5c",
+    "encoded_audio_bytes_identical": true,
+    "audio_reencoded": false
+  },
+  "decoded_audio_identical_to_previous": true
+}

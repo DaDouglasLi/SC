@@ -1,0 +1,160 @@
+{
+  "schema": "scvideo.character-knowledge-index.v1",
+  "id": "chiyuki",
+  "facts": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/chiyuki.md",
+    "sha256": "ee4d99aa89d2e2de5268b89f07e787786645e16335b782710ec71a09414d1cd7",
+    "bytes": 23210,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/chiyuki.md",
+    "upstream_path": "characters/facts/chiyuki.md",
+    "git_blob_sha1": "5a543cfa1e51bc32804d0fed7484515bb9f2b261",
+    "kind": "upstream_reference"
+  },
+  "citations": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/chiyuki.sources.md",
+    "sha256": "9d850e6f8edfa3db1383046203abc131498d81ce9f01b4b2e4f903eeacf9ae2e",
+    "bytes": 38105,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/chiyuki.sources.md",
+    "upstream_path": "characters/facts/chiyuki.sources.md",
+    "git_blob_sha1": "427ac0b06fb1ebb98a6f896929782cf0f15365b4",
+    "kind": "upstream_reference"
+  },
+  "topics": [
+    {
+      "heading": "基本信息",
+      "line": 2,
+      "sha256": "71927aafc73bfcc3193e1e34df6e15a89d4ad21707068d5e3b29c4047378cf40"
+    },
+    {
+      "heading": "兴趣与特技",
+      "line": 4,
+      "sha256": "479512889b9f0a261ff0c0ca638f110a65a020106d3e60b4a51accf3ac08a45d"
+    },
+    {
+      "heading": "自称与说话方式",
+      "line": 6,
+      "sha256": "cc8d74d12c7b792a103d4f889e1103df104a28c567494b0ca4c3a21080d881ad"
+    },
+    {
+      "heading": "从杂货店到偶像",
+      "line": 8,
+      "sha256": "383ef809b942b6734f7979144ec0e6f78c0ff83c2814341c7c6633acfc414b5e"
+    },
+    {
+      "heading": "家人与老家",
+      "line": 10,
+      "sha256": "9b23317dc9af20dfe990edbcb6f43db14e1df4b982a501930873660c27028f21"
+    },
+    {
+      "heading": "住处与日常",
+      "line": 12,
+      "sha256": "083f9fd5262efc39df33d839e7b42f56f935d2c7fe414de0ad9e16a9123a027c"
+    },
+    {
+      "heading": "广播与连载",
+      "line": 14,
+      "sha256": "c93b5228efbb5ec18665cf5ae846e486ad9eb1595a273ae34afce5a0351dc9d5"
+    },
+    {
+      "heading": "ALSTROEMERIA",
+      "line": 18,
+      "sha256": "365ad090456c9f8ce0eac823575826d1f4c6e69f97e9adce0b67a10f984c0fa4"
+    },
+    {
+      "heading": "组合成立（よっつのものがたり）",
+      "line": 20,
+      "sha256": "9e3fa1f16875e870b31606a45b6d979876cedee1db2ac3922466cdc14cafacf9"
+    },
+    {
+      "heading": "『アプリコット』（薄桃色にこんがらがって）",
+      "line": 22,
+      "sha256": "6db1fc57f2a4c9957f633627776482433f1d8d6f1e480defb0690f5db328da35"
+    },
+    {
+      "heading": "落选之后（【ドゥワッチャラブ】）",
+      "line": 24,
+      "sha256": "ed7a31ea161bb13d0aa617ddf764ee8077376c7ba423acba8f209f927283066d"
+    },
+    {
+      "heading": "各自的工作（アンカーボルトソング）",
+      "line": 26,
+      "sha256": "ef4902bae01bb6db956eec967dd6c1b2f66df26cb8cc1a96fb9b1296a9a9a922"
+    },
+    {
+      "heading": "组合的日常与工作",
+      "line": 28,
+      "sha256": "6cced9b74068970916eca12fb38f1d1bb1a9d1ded19f03a6b142c44e43c48c72"
+    },
+    {
+      "heading": "制作人",
+      "line": 37,
+      "sha256": "dad5e8f1249568b5d8f6db04e6780186ea0a3bf8652b9e75369ecc93b0131191"
+    },
+    {
+      "heading": "大崎甘奈",
+      "line": 39,
+      "sha256": "1e20db1ae2de41b559d98a1a9b1aab02471dbdf634989e9fd36e356701f23ad4"
+    },
+    {
+      "heading": "大崎甜花",
+      "line": 41,
+      "sha256": "861ca2a17bad7bc1f3c924790183a4fc4f0f67232fb6ecd1be41af26e5559874"
+    },
+    {
+      "heading": "七草はづき",
+      "line": 43,
+      "sha256": "ee6b799618dd0540ccb484bfb5702e7cbf436d2dae2e928e547ce2a2b5dceae8"
+    },
+    {
+      "heading": "其他偶像",
+      "line": 45,
+      "sha256": "aaef074e10baaef4789bb1a020dd788076e8be20c09d2eb5f6f37f7e8540c980"
+    },
+    {
+      "heading": "被发掘（W.I.N.G.）",
+      "line": 49,
+      "sha256": "4ca525659e1110aaffe7ebba9f079a82277b9ed46331fbf821e4c609444b2cd6"
+    },
+    {
+      "heading": "被发掘的另一面（S.T.E.P.）",
+      "line": 51,
+      "sha256": "cb61dc892937104a0498a9da7c4c8e60b0113aeb532251ef95b07f32666ac5b0"
+    },
+    {
+      "heading": "感謝祭",
+      "line": 53,
+      "sha256": "9d99a8dcbe275a1f6072f0863e4f369bb7cbd934aa1c20f27adfc79103df6751"
+    },
+    {
+      "heading": "G.R.A.D.",
+      "line": 55,
+      "sha256": "987063d3267cc75444b33beda33605a85b6e0a9cab6ee5ef96a93bfef4f6fde4"
+    },
+    {
+      "heading": "个人工作",
+      "line": 57,
+      "sha256": "c58053918ff1b8d0d332e6737d9fd6f32d46af5245cb24405b94ed6bd93b84af"
+    },
+    {
+      "heading": "杂货与手工",
+      "line": 66,
+      "sha256": "0531ea6432ace194b7290bedc662261cedd5a2b5285c9ee3e789bc90856ca686"
+    },
+    {
+      "heading": "书、绘本、电影与音乐",
+      "line": 68,
+      "sha256": "6ccfcbc119b444b50cb8ac424687aaab98ea1ad4d0b9776e0acfcbea5f9acad4"
+    },
+    {
+      "heading": "吃的东西",
+      "line": 70,
+      "sha256": "da17033b19d355449af3e6306c29784a4783492721582b59589df0dade24032e"
+    },
+    {
+      "heading": "不擅长的东西",
+      "line": 72,
+      "sha256": "56d38bc3c0877fa3162b1954488981e30e4bf67d684823c40a20d191fd3cd346"
+    }
+  ],
+  "canon_review": "Upstream citations retained; independent official-story verification not claimed."
+}

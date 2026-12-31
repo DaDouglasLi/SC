@@ -1,0 +1,43 @@
+{
+  "provider": "fish_audio",
+  "reference_id": "9fa98a656a0d4242b6073fd955f5179b",
+  "page": "https://fish.audio/m/9fa98a656a0d4242b6073fd955f5179b",
+  "metadata_endpoint": "https://api.fish.audio/model/9fa98a656a0d4242b6073fd955f5179b",
+  "weights": {
+    "status": "not_downloaded",
+    "reason": "This public metadata response is not a downloadable checkpoint."
+  },
+  "training_audio": {
+    "status": "not_downloaded",
+    "reason": "Quality filenames/durations are metadata, not training file URLs."
+  },
+  "samples": [
+    {
+      "index": 0,
+      "title": "Default Sample",
+      "text": "はい、お疲れ様です。よろしくお願いします。今は特に何もなかったので、たまたま、何もしない、だらだら過ごすだけ。ええ、それでは、プライベートですから。",
+      "kind": "provider_public_preview_not_training_reference",
+      "synthesis_engine": "not_asserted_by_metadata",
+      "path": "characters/library/captures/20261102T031749186737Z/fish-audio/9fa98a656a0d4242b6073fd955f5179b/sample-01.mp3",
+      "sha256": "91fd69d137af48bdf7d6c4bce103cf727ba3722ef15ea112359d9ba3c65d8232",
+      "bytes": 229876,
+      "status": "downloaded"
+    }
+  ],
+  "status": "captured",
+  "state": "trained",
+  "visibility": "public",
+  "title": "Higuchi Madoka",
+  "provider_author": {
+    "_id": "aaf4566adf9a4d549f60fa0282e0cea4",
+    "nickname": "djeud3423j",
+    "avatar": ""
+  },
+  "licensed": false,
+  "dmca_taken_down": false,
+  "metadata": {
+    "path": "characters/library/captures/20261102T031749186737Z/fish-audio/9fa98a656a0d4242b6073fd955f5179b/metadata.json",
+    "sha256": "71a1d0eb95e26c9b6023c1aa8257d8e083e4085302e7ace304f6b6711f7a2ffc",
+    "bytes": 2976
+  }
+}

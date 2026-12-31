@@ -1,0 +1,11 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"Fixed workflow task request; no code or paths",
+  "type":"object","additionalProperties":false,"required":["operation","idempotency_key"],
+  "properties":{
+    "operation":{"enum":["compile","render","mux","preview","build","verify_draft","tts-group"]},
+    "idempotency_key":{"type":"string","pattern":"^[A-Za-z0-9_-]{1,80}$"},
+    "group_id":{"type":"string","pattern":"^[A-Za-z0-9_-]{1,60}$"},
+    "candidates":{"type":"integer","minimum":1,"maximum":4}
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "provider": "fish_audio",
+  "reference_id": "dd73b57d509b436b90ef9263d2e6c5d1",
+  "page": "https://fish.audio/m/dd73b57d509b436b90ef9263d2e6c5d1",
+  "metadata_endpoint": "https://api.fish.audio/model/dd73b57d509b436b90ef9263d2e6c5d1",
+  "weights": {
+    "status": "not_downloaded",
+    "reason": "This public metadata response is not a downloadable checkpoint."
+  },
+  "training_audio": {
+    "status": "not_downloaded",
+    "reason": "Quality filenames/durations are metadata, not training file URLs."
+  },
+  "samples": [
+    {
+      "index": 0,
+      "title": "Default Sample",
+      "text": "とても暖かく、心楽しい日々を過ごしております。これからも、皆様とご一緒できることを心より楽しみにしております。どうか、よろしくお願いいたします。",
+      "kind": "provider_public_preview_not_training_reference",
+      "synthesis_engine": "not_asserted_by_metadata",
+      "path": "characters/library/captures/20261102T031749186737Z/fish-audio/dd73b57d509b436b90ef9263d2e6c5d1/sample-01.mp3",
+      "sha256": "54ef276a1071a28d323011cdcc69c046a9c6140ded071d96e8212df4ac7163f4",
+      "bytes": 226114,
+      "status": "downloaded"
+    }
+  ],
+  "status": "captured",
+  "state": "trained",
+  "visibility": "public",
+  "title": "Morino Rinze",
+  "provider_author": {
+    "_id": "23ae023cf62a454198b29a2ddcf6c6ae",
+    "nickname": "jn8msr8dyi",
+    "avatar": ""
+  },
+  "licensed": false,
+  "dmca_taken_down": false,
+  "metadata": {
+    "path": "characters/library/captures/20261102T031749186737Z/fish-audio/dd73b57d509b436b90ef9263d2e6c5d1/metadata.json",
+    "sha256": "1e2b1028b1a6ad1ee32cc79f5a1f11b7a8f0a2dcce3bebe1f2789e7e7fec3fa0",
+    "bytes": 3111
+  }
+}

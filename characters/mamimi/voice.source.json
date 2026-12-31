@@ -1,0 +1,43 @@
+{
+  "provider": "fish_audio",
+  "reference_id": "1cbb1ba24d094810a6cada880dd8dec0",
+  "page": "https://fish.audio/m/1cbb1ba24d094810a6cada880dd8dec0",
+  "metadata_endpoint": "https://api.fish.audio/model/1cbb1ba24d094810a6cada880dd8dec0",
+  "weights": {
+    "status": "not_downloaded",
+    "reason": "This public metadata response is not a downloadable checkpoint."
+  },
+  "training_audio": {
+    "status": "not_downloaded",
+    "reason": "Quality filenames/durations are metadata, not training file URLs."
+  },
+  "samples": [
+    {
+      "index": 0,
+      "title": "Default Sample",
+      "text": "わぁ、これ、チョコレートケーキですか？並ばないと買えないやつですよね！素敵なプレゼント、本当にありがとうございます。嬉しいな、今すぐ食べちゃいたいです！",
+      "kind": "provider_public_preview_not_training_reference",
+      "synthesis_engine": "not_asserted_by_metadata",
+      "path": "characters/library/captures/20261102T031749186737Z/fish-audio/1cbb1ba24d094810a6cada880dd8dec0/sample-01.mp3",
+      "sha256": "c9cce5efafbd9cd9da8ea560ab841c181a8b47d8aea70e31a0f82fbe5ea04b88",
+      "bytes": 253700,
+      "status": "downloaded"
+    }
+  ],
+  "status": "captured",
+  "state": "trained",
+  "visibility": "public",
+  "title": "Tanaka Mamimi",
+  "provider_author": {
+    "_id": "ddc7c79687544afd8229a79b633f51b8",
+    "nickname": "lsuejj7726",
+    "avatar": ""
+  },
+  "licensed": false,
+  "dmca_taken_down": false,
+  "metadata": {
+    "path": "characters/library/captures/20261102T031749186737Z/fish-audio/1cbb1ba24d094810a6cada880dd8dec0/metadata.json",
+    "sha256": "fc2f625b5fee5d24f9f652b3e0b08f4772e1bcf2e6ad2568be67c6b9d7f7963c",
+    "bytes": 3044
+  }
+}

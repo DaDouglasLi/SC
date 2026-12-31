@@ -1,0 +1,195 @@
+{
+  "schema": "scvideo.character-knowledge-index.v1",
+  "id": "fuyuko",
+  "facts": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/fuyuko.md",
+    "sha256": "88c4a31b27b4d977091880568c28d60c7d9db581a565fa4b7bf4841f1e914b87",
+    "bytes": 31002,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/fuyuko.md",
+    "upstream_path": "characters/facts/fuyuko.md",
+    "git_blob_sha1": "79277cedc516e5513a30f8be8e61c57cd9eadcc3",
+    "kind": "upstream_reference"
+  },
+  "citations": {
+    "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/fuyuko.sources.md",
+    "sha256": "8c9220f06c05630485379fb6b8b4e0914549ac2b5ba33b18a26b1d6eb574b9ac",
+    "bytes": 39902,
+    "url": "https://raw.githubusercontent.com/Sallyn0225/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/facts/fuyuko.sources.md",
+    "upstream_path": "characters/facts/fuyuko.sources.md",
+    "git_blob_sha1": "6ca6f1b37c729e094e4a425df6ad2996b5dcd8a4",
+    "kind": "upstream_reference"
+  },
+  "topics": [
+    {
+      "heading": "基本信息",
+      "line": 2,
+      "sha256": "07da8abf646e55d020aac638f8b0f3abc0551d43bfbf49b52f87d74ce4be167d"
+    },
+    {
+      "heading": "兴趣与特技",
+      "line": 4,
+      "sha256": "5a25f7fde6f09348948b47693d606d5d313a254a0f4a311b67aa0f04ee35d4d2"
+    },
+    {
+      "heading": "自称与说话方式",
+      "line": 6,
+      "sha256": "813a278701d57796ea9500c2d07e0a5cab09b13ca034e4f654085744a81dee47"
+    },
+    {
+      "heading": "家人与家",
+      "line": 8,
+      "sha256": "0ef167b5abd8de1071916581cf86d236a0b745d1a23fae38534e3f4910a026f8"
+    },
+    {
+      "heading": "小时候与『ミラ♡ミラ』",
+      "line": 10,
+      "sha256": "571cbb8c182d795a3fb5ff36647f178000e7eaadbab826f6dca740c3e4a933f5"
+    },
+    {
+      "heading": "中学、高中与两个「ふゆ」",
+      "line": 12,
+      "sha256": "8b940c26d11e09ae770803319c4e2f55822d243cf70183fc42de3c066c1cfa56"
+    },
+    {
+      "heading": "被スカウト",
+      "line": 14,
+      "sha256": "b8fc8efd7e415e2ecd98c9e3ba1f9b0064c4b7160fbb88772686e27d57b984d2"
+    },
+    {
+      "heading": "Straylight",
+      "line": 18,
+      "sha256": "4a51be791be4fcd1cb028041a8ff731c68eb6494067434e4578ebe98972bab68"
+    },
+    {
+      "heading": "结成与海边的比赛（Straylight.run()）",
+      "line": 20,
+      "sha256": "2e2e3d9848f0816209cded9b61513d419973dd2d96ff8a1e957caff646a51b22"
+    },
+    {
+      "heading": "感謝祭とリーダー",
+      "line": 22,
+      "sha256": "77ff0763622861842278ec4eb4b5ce097889fb7ae107d0a0c0d73ede42980750"
+    },
+    {
+      "heading": "ゴールデンアイドルフェス（WorldEndBreakDown）",
+      "line": 24,
+      "sha256": "75b8ec1291711beaaf030028040b70a0e080b4468049c1a195922ec16db50964"
+    },
+    {
+      "heading": "「完璧」と本人（The Straylight）",
+      "line": 26,
+      "sha256": "b189b5bef1b75b64a7620096b40aa0eb384a4230aa48ba8a2ac2e7d4bf6c11bd"
+    },
+    {
+      "heading": "运动会（Run 4 ？？？）",
+      "line": 28,
+      "sha256": "c56188f392623ac89d2bb8780d1b2ff0ddd4728dcd70ac22ae56caedd2a14403"
+    },
+    {
+      "heading": "成员对决（VS．）",
+      "line": 30,
+      "sha256": "4dcabf020f174037b2af10179b1bdd5079f4500e0160e876106de482c1e63f77"
+    },
+    {
+      "heading": "あさひの迷い（Wintermute,dawn）",
+      "line": 32,
+      "sha256": "d9a89a160af0233b5be1102494326b2e8ce7341b3820d67cdd0ab3b9497826fe"
+    },
+    {
+      "heading": "早期と「やりたいこと」（En Route）",
+      "line": 34,
+      "sha256": "b4b5486fbea83fe8f7cc1204c0862abb3f6b5db17e8d319d6f02625c2ac317e4"
+    },
+    {
+      "heading": "愛依の「甘さ」（镜像·活动072）",
+      "line": 36,
+      "sha256": "238b00d316c74c30f5fe9ceb944dcb6f9ce94a115e9ff1054e431f67787c5abd"
+    },
+    {
+      "heading": "「似てる」新人（镜像·活动091）",
+      "line": 38,
+      "sha256": "f8f94b6a9211f6754c9ae6d7f4af97edfdfe1dee20865c7bd54121426d18590b"
+    },
+    {
+      "heading": "粉丝信（镜像·活动096）",
+      "line": 40,
+      "sha256": "9d6233dd48f9cc8ff7103505fd2278b06f11d1339d9e512afbc03495e2ebdae6"
+    },
+    {
+      "heading": "舞台剧《＜IF＞》（if(!Straylight)）",
+      "line": 42,
+      "sha256": "538e30c18b6f790f55ba17c3a0352bc450cbefec82f78ff5d71e79c3c74d3315"
+    },
+    {
+      "heading": "制作人",
+      "line": 46,
+      "sha256": "9fd7dd8da4bb5e761324334104066b2a573dd2d455d0cd764217c78687f828f0"
+    },
+    {
+      "heading": "芹沢あさひ",
+      "line": 48,
+      "sha256": "955b0b11a02ed55756a8cb9e86daa46bf447546386844c37e92b5dcb5c2c551c"
+    },
+    {
+      "heading": "和泉愛依",
+      "line": 50,
+      "sha256": "904c90d44bbc0e5abd6a45e4c1d4e96aea5dc9b72b526e02011a9565f99f9990"
+    },
+    {
+      "heading": "家人",
+      "line": 52,
+      "sha256": "2620bc6d85b7aaf7aef7ef095ac5b4a9a60c6f22e1f2fac04384bb332efab17c"
+    },
+    {
+      "heading": "其他偶像",
+      "line": 54,
+      "sha256": "50a83389770cdb270c203989526ccd395a0dff8ded459d49b475e6f2392f8c84"
+    },
+    {
+      "heading": "W.I.N.G.",
+      "line": 58,
+      "sha256": "e2a604c911948f0116f442bdf44423b33c03040a6904efacdb77788f8effaaf6"
+    },
+    {
+      "heading": "G.R.A.D.",
+      "line": 60,
+      "sha256": "075fe5cf86fd1af8533a2dc7c61a840890923f2a1bbd3acc61324ef67c2f66f1"
+    },
+    {
+      "heading": "Landing Point",
+      "line": 62,
+      "sha256": "44d6a56255a02ee1da7ffdb18b12ac629aa76826b31b91aea57ec563f91945e0"
+    },
+    {
+      "heading": "S.T.E.P.",
+      "line": 64,
+      "sha256": "75d6af187ea2c68b3a3e748fadb77d623e36fd454cbc14b8dcb7bf8c6cc0bcab"
+    },
+    {
+      "heading": "其他工作",
+      "line": 66,
+      "sha256": "cb5659de8e06e1291fb64ac89ce2fa15cd204139e4d0a8f29ceb5298544f4f1a"
+    },
+    {
+      "heading": "吃的东西",
+      "line": 70,
+      "sha256": "4b0bc8915baefa5b8b5bc128cee2bb3e79ed2eb7851182ec903c6ef6ad18221b"
+    },
+    {
+      "heading": "可爱的东西与动画",
+      "line": 72,
+      "sha256": "42e0ea4074ec4ae9b327d99fcff3a4fd48dd56923e02d99c6229fde63479645e"
+    },
+    {
+      "heading": "冬天与天气",
+      "line": 74,
+      "sha256": "90894cac1cb780287dabd3c8e78391c221dd18690c2a86e65d30b3a312046549"
+    },
+    {
+      "heading": "讨厌的东西与习惯",
+      "line": 76,
+      "sha256": "3f0c6e30e8cd436bdcce617e5e93c71236d3981217322bf0a588973789ad68ac"
+    }
+  ],
+  "canon_review": "Upstream citations retained; independent official-story verification not claimed."
+}

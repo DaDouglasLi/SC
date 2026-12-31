@@ -1,0 +1,340 @@
+{
+  "schema": "scvideo.project.v1",
+  "title": "甘奈・甜花 原生演出重制",
+  "script": "episode.draft.json",
+  "quote_file": "reading.original.ja.txt",
+  "voices": "voices.json",
+  "script_approved": true,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "target_frames": 3680,
+  "theme": {
+    "background": "assets/283background.jpeg",
+    "ui_frame": "assets/ui/text-frame-001.png",
+    "ui_layout_reference": "AsaHikari/ShinyScenarioViewer@66e8d7607eb4380762420bc64a593f7898d586c1 ScenarioPlayer.js",
+    "background_rotation_deg": -90,
+    "show_rec": false
+  },
+  "actors": {
+    "tenka": {
+      "poses": {
+        "calm": {
+          "body": "wait",
+          "face": "face_wait",
+          "mouth": "lip_wait",
+          "mouth_closed": "lip_wait_s"
+        },
+        "entrance": {
+          "body": "hello",
+          "face": "face_wait",
+          "mouth": "lip_wait",
+          "mouth_closed": "lip_wait_s"
+        },
+        "friendly": {
+          "body": "smile1",
+          "face": "face_smile",
+          "mouth": "lip_smile",
+          "mouth_closed": "lip_smile_s"
+        },
+        "attentive": {
+          "body": "wait1",
+          "face": "face_wait",
+          "mouth": "lip_wait",
+          "mouth_closed": "lip_wait_s"
+        },
+        "reading": {
+          "body": "wait",
+          "face": "face_serious",
+          "mouth": "lip_wait",
+          "mouth_closed": "lip_wait_s"
+        },
+        "nervous": {
+          "body": "wait1",
+          "face": "face_shy",
+          "mouth": "lip_shy",
+          "mouth_closed": "lip_shy_s"
+        },
+        "serious": {
+          "body": "wait",
+          "face": "face_serious",
+          "mouth": "lip_wait",
+          "mouth_closed": "lip_wait_s"
+        },
+        "guilty": {
+          "body": "shy1",
+          "face": "face_shy",
+          "mouth": "lip_shy",
+          "mouth_closed": "lip_shy_s"
+        },
+        "suppressed_smile": {
+          "body": "shy1",
+          "face": "face_serious",
+          "mouth": "lip_wait",
+          "mouth_closed": "lip_wait_s"
+        },
+        "restrained_smile": {
+          "body": "shy1",
+          "face": "face_shy",
+          "mouth": "lip_smile",
+          "mouth_closed": "lip_smile_s"
+        },
+        "regain_composure": {
+          "body": "shy1",
+          "face": "face_serious",
+          "mouth": "lip_wait",
+          "mouth_closed": "lip_wait_s"
+        },
+        "trying_to_finish": {
+          "body": "shy1",
+          "face": "face_serious",
+          "mouth": "lip_wait",
+          "mouth_closed": "lip_wait_s"
+        },
+        "closed_smile": {
+          "body": "shy1",
+          "face": "face_close",
+          "mouth": "lip_smile",
+          "mouth_closed": "lip_smile_s"
+        },
+        "holding_laugh": {
+          "body": "shy2",
+          "face": "face_smile",
+          "mouth": "lip_smile",
+          "mouth_closed": "lip_smile_s"
+        },
+        "laughing": {
+          "body": "shy2",
+          "face": "face_smile",
+          "mouth": "lip_smile",
+          "mouth_closed": "lip_smile_s"
+        },
+        "guilty_averted_gaze": {
+          "body": "shy1",
+          "face": "face_shy",
+          "mouth": "lip_shy",
+          "eye": "eye_right",
+          "mouth_closed": "lip_shy_s"
+        },
+        "changing_subject": {
+          "body": "think",
+          "face": "face_shy",
+          "mouth": "lip_shy",
+          "mouth_closed": "lip_shy_s"
+        },
+        "shy_smile": {
+          "body": "smile1",
+          "face": "face_smile",
+          "mouth": "lip_smile",
+          "mouth_closed": "lip_smile_s"
+        }
+      },
+      "name": "甜花",
+      "color": "#bd86c2",
+      "asset_dir": "assets/actors/tenka",
+      "stage_x": 380,
+      "stage_y": 430,
+      "stage_scale": 0.7,
+      "initial_pose": "calm",
+      "initial_body": "entrance"
+    },
+    "amana": {
+      "poses": {
+        "calm": {
+          "body": "wait",
+          "face": "face_wait",
+          "mouth": "lip_smile2",
+          "mouth_closed": "lip_smile2_s"
+        },
+        "friendly": {
+          "body": "smile1",
+          "face": "face_smile",
+          "mouth": "lip_smile",
+          "mouth_closed": "lip_smile_s"
+        },
+        "attentive": {
+          "body": "wait1",
+          "face": "face_wait",
+          "mouth": "lip_smile2",
+          "mouth_closed": "lip_smile2_s"
+        },
+        "recording": {
+          "body": "wait1",
+          "face": "face_wait",
+          "mouth": "lip_smile2",
+          "mouth_closed": "lip_smile2_s"
+        },
+        "slightly_confused": {
+          "body": "surp1",
+          "face": "face_trouble",
+          "mouth": "lip_trouble",
+          "mouth_closed": "lip_surp_s"
+        },
+        "confused": {
+          "body": "surp1",
+          "face": "face_trouble",
+          "mouth": "lip_trouble",
+          "mouth_closed": "lip_surp_s"
+        },
+        "curious": {
+          "body": "surp1",
+          "face": "face_trouble",
+          "mouth": "lip_trouble",
+          "mouth_closed": "lip_surp_s"
+        },
+        "thoughtful": {
+          "body": "wait3",
+          "face": "face_trouble",
+          "mouth": "lip_trouble",
+          "mouth_closed": "lip_surp_s"
+        },
+        "playfully_persistent": {
+          "body": "smile2",
+          "face": "face_smile2",
+          "mouth": "lip_smile2",
+          "mouth_closed": "lip_smile2_s"
+        },
+        "gently_persistent": {
+          "body": "smile2",
+          "face": "face_smile",
+          "mouth": "lip_smile",
+          "mouth_closed": "lip_smile_s"
+        },
+        "playfully_puzzled": {
+          "body": "wait2",
+          "face": "face_trouble",
+          "mouth": "lip_trouble",
+          "mouth_closed": "lip_surp_s"
+        },
+        "mock_pout": {
+          "body": "wait4",
+          "face": "face_anger",
+          "mouth": "lip_anger",
+          "mouth_closed": "lip_anger_s"
+        }
+      },
+      "name": "甘奈",
+      "color": "#df86a6",
+      "asset_dir": "assets/actors/amana",
+      "stage_x": 760,
+      "stage_y": 430,
+      "stage_scale": 0.7,
+      "initial_pose": "calm",
+      "initial_body": "calm"
+    }
+  },
+  "events": [
+    {
+      "id": "tenka-entrance",
+      "type": "position",
+      "line": "A01",
+      "offset_frames": -408,
+      "actor": "tenka",
+      "from_x": -760,
+      "shift_x": 0,
+      "transition_frames": 108,
+      "easing": "linear"
+    },
+    {
+      "id": "tenka-hello",
+      "type": "pose",
+      "line": "A01",
+      "offset_frames": -408,
+      "duration_frames": 408,
+      "actor": "tenka",
+      "pose": "calm",
+      "body_pose": "entrance"
+    },
+    {
+      "id": "tenka-agrees",
+      "type": "gesture",
+      "line": "T01",
+      "offset_frames": 8,
+      "duration_frames": 120,
+      "actor": "tenka",
+      "animation": "yes"
+    },
+    {
+      "id": "first-leak",
+      "type": "pose",
+      "line": "R04",
+      "offset_frames": 232,
+      "duration_frames": 64,
+      "actor": "tenka",
+      "pose": "closed_smile",
+      "body_pose": "guilty"
+    },
+    {
+      "id": "amana-notices",
+      "type": "pose",
+      "line": "R04",
+      "offset_frames": 242,
+      "duration_frames": 76,
+      "actor": "amana",
+      "pose": "slightly_confused",
+      "body_pose": "curious"
+    },
+    {
+      "id": "last-giggle",
+      "type": "pose",
+      "line": "T_read_end",
+      "offset_frames": 8,
+      "duration_frames": 72,
+      "actor": "tenka",
+      "pose": "laughing",
+      "body_pose": "holding_laugh"
+    },
+    {
+      "id": "tenka-denies",
+      "type": "gesture",
+      "line": "T02",
+      "offset_frames": 12,
+      "duration_frames": 180,
+      "actor": "tenka",
+      "animation": "no"
+    },
+    {
+      "id": "amana-closer",
+      "type": "position",
+      "line": "A03",
+      "actor": "amana",
+      "from_x": 0,
+      "shift_x": -14.2,
+      "transition_frames": 40
+    },
+    {
+      "id": "amana-pouts",
+      "type": "gesture",
+      "line": "A05",
+      "offset_frames": 8,
+      "duration_frames": 180,
+      "actor": "amana",
+      "animation": "no"
+    }
+  ],
+  "script_approval_source": "User selected B and authorized low-frequency interjections; exact original reading body retained",
+  "duration_mode": "natural",
+  "variant_of": "episodes/halloween-twins-drama3-b",
+  "render_backend": "enza-native",
+  "preroll_frames": 408,
+  "output_name": "halloween-native-sharp",
+  "music": [
+    {
+      "id": "reading-air",
+      "title": "Air on the G String",
+      "path": "assets/music/air-usaf.mp3",
+      "start_line": "R01",
+      "end_line": "R08",
+      "end_anchor": "voice_end",
+      "source_offset_seconds": 0,
+      "gain_db": -15.64,
+      "fade_in_seconds": 0.08,
+      "fade_out_seconds": 0.6
+    }
+  ],
+  "audio_master_db": -1,
+  "render_options": {
+    "pixel_ratio": 2,
+    "output_filter": "lanczos"
+  }
+}

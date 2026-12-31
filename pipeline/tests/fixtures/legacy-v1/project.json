@@ -1,0 +1,924 @@
+{
+  "schema": "scvideo.project.v1",
+  "title": "万圣节企划 · 粉丝投稿朗读彩排",
+  "script": "episode.draft.json",
+  "quote_file": "reading.original.ja.txt",
+  "voices": "voices.json",
+  "script_approved": true,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "target_frames": 1800,
+  "theme": {
+    "background": "assets/283background.jpeg",
+    "ui_frame": "assets/ui/text-frame-001.png",
+    "ui_layout_reference": "AsaHikari/ShinyScenarioViewer@66e8d7607eb4380762420bc64a593f7898d586c1 ScenarioPlayer.js",
+    "background_rotation_deg": -90
+  },
+  "actors": {
+    "tenka": {
+      "view_height": 0.94,
+      "y": 10,
+      "poses": {
+        "neutral": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_wait",
+            "blank"
+          ],
+          "mouth": [
+            "lip_wait",
+            "lip_smile",
+            "lip_wait1",
+            "lip_wait2"
+          ],
+          "eye": [
+            "eye_front"
+          ]
+        },
+        "friendly": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_smile",
+            "face_wait"
+          ],
+          "mouth": [
+            "lip_smile",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2"
+          ]
+        },
+        "calm": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_wait"
+          ],
+          "mouth": [
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2",
+            "lip_smile"
+          ]
+        },
+        "nervous": {
+          "body": [
+            "shy1",
+            "wait"
+          ],
+          "face": [
+            "face_shy",
+            "face_wait"
+          ],
+          "mouth": [
+            "lip_shy",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2",
+            "lip_smile"
+          ]
+        },
+        "serious": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_serious",
+            "face_wait"
+          ],
+          "mouth": [
+            "lip_serious",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2",
+            "lip_smile"
+          ]
+        },
+        "attentive": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_wait"
+          ],
+          "mouth": [
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2",
+            "lip_smile"
+          ]
+        },
+        "suppressed_smile": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_serious"
+          ],
+          "mouth": [
+            "lip_smile",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2"
+          ]
+        },
+        "slightly_confused": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_trouble",
+            "face_serious",
+            "face_surp"
+          ],
+          "mouth": [
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2",
+            "lip_smile"
+          ]
+        },
+        "confused": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_trouble",
+            "face_surp",
+            "face_serious"
+          ],
+          "mouth": [
+            "lip_surp",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2",
+            "lip_smile"
+          ]
+        },
+        "regain_composure": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_serious",
+            "face_wait"
+          ],
+          "mouth": [
+            "lip_serious",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2",
+            "lip_smile"
+          ]
+        },
+        "restrained_smile": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_shy"
+          ],
+          "mouth": [
+            "lip_smile",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2"
+          ]
+        },
+        "trying_to_finish": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_serious",
+            "face_wait"
+          ],
+          "mouth": [
+            "lip_serious",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2",
+            "lip_smile"
+          ]
+        },
+        "laugh_after_finish": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_smile",
+            "face_wait"
+          ],
+          "mouth": [
+            "lip_smile",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2"
+          ]
+        },
+        "curious": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_trouble",
+            "face_surp",
+            "face_serious"
+          ],
+          "mouth": [
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2",
+            "lip_smile"
+          ]
+        },
+        "guilty": {
+          "body": [
+            "shy1",
+            "wait"
+          ],
+          "face": [
+            "face_shy",
+            "face_wait"
+          ],
+          "mouth": [
+            "lip_shy",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2",
+            "lip_smile"
+          ]
+        },
+        "guilty_averted_gaze": {
+          "body": [
+            "shy1",
+            "wait"
+          ],
+          "face": [
+            "face_shy",
+            "face_wait"
+          ],
+          "mouth": [
+            "lip_shy",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2",
+            "lip_smile"
+          ],
+          "eye": [
+            "eye_right"
+          ]
+        },
+        "playfully_persistent": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_smile2",
+            "face_smile"
+          ],
+          "mouth": [
+            "lip_smile",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2"
+          ]
+        },
+        "changing_subject": {
+          "body": [
+            "think",
+            "wait"
+          ],
+          "face": [
+            "face_shy",
+            "face_wait"
+          ],
+          "mouth": [
+            "lip_shy",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2",
+            "lip_smile"
+          ],
+          "eye": [
+            "eye_right"
+          ]
+        },
+        "gently_persistent": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_smile",
+            "face_wait"
+          ],
+          "mouth": [
+            "lip_smile",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2"
+          ]
+        },
+        "shy_smile": {
+          "body": [
+            "smile1",
+            "wait"
+          ],
+          "face": [
+            "face_smile",
+            "face_shy"
+          ],
+          "mouth": [
+            "lip_smile",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2"
+          ]
+        },
+        "playfully_puzzled": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_trouble",
+            "face_surp"
+          ],
+          "mouth": [
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2",
+            "lip_smile"
+          ]
+        },
+        "mock_pout": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_anger",
+            "face_trouble"
+          ],
+          "mouth": [
+            "lip_anger",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2",
+            "lip_smile"
+          ]
+        },
+        "closed_smile": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_close",
+            "face_smile"
+          ],
+          "mouth": [
+            "lip_smile_s",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2",
+            "lip_smile"
+          ]
+        },
+        "laughing": {
+          "body": [
+            "shy1"
+          ],
+          "face": [
+            "face_smile"
+          ],
+          "mouth": [
+            "lip_smile"
+          ],
+          "eye": [
+            "eye_front"
+          ]
+        },
+        "holding_laugh": {
+          "body": [
+            "shy2"
+          ],
+          "face": [
+            "face_smile"
+          ],
+          "mouth": [
+            "lip_smile"
+          ],
+          "eye": [
+            "eye_front"
+          ]
+        }
+      },
+      "name": "甜花",
+      "color": "#bd86c2",
+      "x": 640,
+      "asset_dir": "assets/actors/tenka",
+      "idle_motion": {
+        "enabled": true,
+        "period_seconds": 4.2,
+        "phase": 0.12,
+        "amplitude_px": 3.0,
+        "hip_bone": "hip",
+        "torso_bone": "body_2",
+        "inhale_fraction": 0.4
+      },
+      "transitions": {
+        "body_seconds": 0.45,
+        "face_seconds": 0.18,
+        "gaze_seconds": 0.12,
+        "lip_seconds": 0.04,
+        "settled_bodies": [
+          "shy1",
+          "think",
+          "surp1"
+        ],
+        "relay_pairs": {}
+      },
+      "lip_sync": {
+        "mode": "authored"
+      }
+    },
+    "amana": {
+      "view_height": 0.94,
+      "y": 10,
+      "poses": {
+        "neutral": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_wait",
+            "blank"
+          ],
+          "mouth": [
+            "lip_wait",
+            "lip_smile",
+            "lip_wait1",
+            "lip_wait2"
+          ],
+          "eye": [
+            "eye_front"
+          ]
+        },
+        "friendly": {
+          "body": [
+            "smile1",
+            "wait"
+          ],
+          "face": [
+            "face_smile",
+            "face_wait"
+          ],
+          "mouth": [
+            "lip_smile",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2"
+          ]
+        },
+        "calm": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_wait"
+          ],
+          "mouth": [
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2",
+            "lip_smile"
+          ]
+        },
+        "nervous": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_shy",
+            "face_wait"
+          ],
+          "mouth": [
+            "lip_shy",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2",
+            "lip_smile"
+          ]
+        },
+        "serious": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_serious",
+            "face_wait"
+          ],
+          "mouth": [
+            "lip_serious",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2",
+            "lip_smile"
+          ]
+        },
+        "attentive": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_wait"
+          ],
+          "mouth": [
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2",
+            "lip_smile"
+          ]
+        },
+        "suppressed_smile": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_smile",
+            "face_wait"
+          ],
+          "mouth": [
+            "lip_smile",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2"
+          ]
+        },
+        "slightly_confused": {
+          "body": [
+            "surp1",
+            "wait"
+          ],
+          "face": [
+            "face_trouble",
+            "face_serious",
+            "face_surp"
+          ],
+          "mouth": [
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2",
+            "lip_smile"
+          ],
+          "eye": [
+            "eye_left"
+          ]
+        },
+        "confused": {
+          "body": [
+            "surp1",
+            "wait"
+          ],
+          "face": [
+            "face_trouble",
+            "face_surp",
+            "face_serious"
+          ],
+          "mouth": [
+            "lip_surp",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2",
+            "lip_smile"
+          ],
+          "eye": [
+            "eye_left"
+          ]
+        },
+        "regain_composure": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_serious",
+            "face_wait"
+          ],
+          "mouth": [
+            "lip_serious",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2",
+            "lip_smile"
+          ]
+        },
+        "restrained_smile": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_smile",
+            "face_wait"
+          ],
+          "mouth": [
+            "lip_smile",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2"
+          ]
+        },
+        "trying_to_finish": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_serious",
+            "face_wait"
+          ],
+          "mouth": [
+            "lip_serious",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2",
+            "lip_smile"
+          ]
+        },
+        "laugh_after_finish": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_smile",
+            "face_wait"
+          ],
+          "mouth": [
+            "lip_smile",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2"
+          ]
+        },
+        "curious": {
+          "body": [
+            "surp1",
+            "wait"
+          ],
+          "face": [
+            "face_trouble",
+            "face_surp",
+            "face_serious"
+          ],
+          "mouth": [
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2",
+            "lip_smile"
+          ],
+          "eye": [
+            "eye_left"
+          ]
+        },
+        "guilty": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_shy",
+            "face_wait"
+          ],
+          "mouth": [
+            "lip_shy",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2",
+            "lip_smile"
+          ]
+        },
+        "guilty_averted_gaze": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_shy",
+            "face_wait"
+          ],
+          "mouth": [
+            "lip_shy",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2",
+            "lip_smile"
+          ],
+          "eye": [
+            "eye_right"
+          ]
+        },
+        "playfully_persistent": {
+          "body": [
+            "smile1",
+            "wait"
+          ],
+          "face": [
+            "face_smile2",
+            "face_smile"
+          ],
+          "mouth": [
+            "lip_smile",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2"
+          ]
+        },
+        "changing_subject": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_shy",
+            "face_wait"
+          ],
+          "mouth": [
+            "lip_shy",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2",
+            "lip_smile"
+          ],
+          "eye": [
+            "eye_right"
+          ]
+        },
+        "gently_persistent": {
+          "body": [
+            "smile1",
+            "wait"
+          ],
+          "face": [
+            "face_smile",
+            "face_wait"
+          ],
+          "mouth": [
+            "lip_smile",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2"
+          ]
+        },
+        "shy_smile": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_smile",
+            "face_shy"
+          ],
+          "mouth": [
+            "lip_smile",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2"
+          ]
+        },
+        "playfully_puzzled": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_trouble",
+            "face_surp"
+          ],
+          "mouth": [
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2",
+            "lip_smile"
+          ]
+        },
+        "mock_pout": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_anger",
+            "face_trouble"
+          ],
+          "mouth": [
+            "lip_anger",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2",
+            "lip_smile"
+          ]
+        },
+        "closed_smile": {
+          "body": [
+            "wait"
+          ],
+          "face": [
+            "face_close",
+            "face_smile"
+          ],
+          "mouth": [
+            "lip_smile_s",
+            "lip_wait",
+            "lip_wait1",
+            "lip_wait2",
+            "lip_smile"
+          ]
+        }
+      },
+      "name": "甘奈",
+      "color": "#df86a6",
+      "x": 1280,
+      "asset_dir": "assets/actors/amana",
+      "idle_motion": {
+        "enabled": true,
+        "period_seconds": 3.8,
+        "phase": 0.58,
+        "amplitude_px": 2.5,
+        "hip_bone": "hip",
+        "torso_bone": "body",
+        "inhale_fraction": 0.4
+      },
+      "transitions": {
+        "body_seconds": 0.45,
+        "face_seconds": 0.18,
+        "gaze_seconds": 0.12,
+        "lip_seconds": 0.04,
+        "settled_bodies": [
+          "shy1",
+          "think",
+          "surp1"
+        ],
+        "relay_pairs": {}
+      },
+      "lip_sync": {
+        "mode": "authored"
+      }
+    }
+  },
+  "events": [
+    {
+      "id": "rec-off",
+      "type": "rec",
+      "line": "A02",
+      "value": false
+    },
+    {
+      "id": "amana-closer",
+      "type": "position",
+      "line": "A03",
+      "actor": "amana",
+      "shift_x": -24,
+      "transition_frames": 20
+    },
+    {
+      "id": "first-leak",
+      "type": "pose",
+      "line": "R04",
+      "offset_frames": 126,
+      "duration_frames": 30,
+      "actor": "tenka",
+      "pose": "closed_smile",
+      "motion": {
+        "kind": "laugh",
+        "attack_seconds": 0.12,
+        "release_seconds": 0.2
+      }
+    },
+    {
+      "id": "reading-break",
+      "type": "pose",
+      "line": "R06",
+      "offset_frames": 88,
+      "duration_frames": 40,
+      "actor": "tenka",
+      "pose": "laughing",
+      "motion": {
+        "kind": "laugh",
+        "attack_seconds": 0.16,
+        "release_seconds": 0.25
+      }
+    },
+    {
+      "id": "last-leak",
+      "type": "pose",
+      "line": "R08",
+      "offset_frames": 142,
+      "duration_frames": 39,
+      "actor": "tenka",
+      "pose": "laughing",
+      "motion": {
+        "kind": "laugh",
+        "attack_seconds": 0.12,
+        "release_seconds": 0.25
+      }
+    }
+  ],
+  "script_approval_source": "User instructed to continue with accepted voice samples and create new demo",
+  "duration_mode": "natural"
+}
