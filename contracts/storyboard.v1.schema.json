@@ -1,0 +1,233 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Editable storyboard; compiled durations stay out of this document",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "id", "cast", "scenes", "groups"],
+  "properties": {
+    "schema": {"const": "scvideo.storyboard.v1"},
+    "id": {"type": "string", "pattern": "^[A-Za-z0-9_-]{1,80}$"},
+    "title": {"type": "string", "minLength": 1, "maxLength": 200},
+    "cast": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 8,
+      "uniqueItems": true,
+      "items": {"type": "string", "pattern": "^[a-z0-9_-]+$"}
+    },
+    "locked_quotes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "text"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[A-Za-z0-9_-]{1,60}$"},
+          "text": {"type": "string", "minLength": 1, "maxLength": 12000},
+          "line_ids": {
+            "type": "array",
+            "items": {"type": "string", "pattern": "^[A-Za-z0-9_-]{1,60}$"}
+          }
+        }
+      }
+    },
+    "scenes": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "background", "present", "lines"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[A-Za-z0-9_-]{1,60}$"},
+          "background": {"type": "string", "pattern": "^[A-Za-z0-9_-]{1,80}$"},
+          "present": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {"type": "string", "pattern": "^[a-z0-9_-]+$"}
+          },
+          "visible": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {"type": "string", "pattern": "^[a-z0-9_-]+$"}
+          },
+          "knowledge": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "array",
+              "items": {"type": "string", "maxLength": 4000}
+            }
+          },
+          "goal": {"type": "string", "maxLength": 4000},
+          "lines": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 200,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["id", "speaker", "text_ja", "text_zh"],
+              "properties": {
+                "id": {"type": "string", "pattern": "^[A-Za-z0-9_-]{1,60}$"},
+                "speaker": {"type": "string", "pattern": "^[a-z0-9_-]+$"},
+                "addressed_to": {"type": "string", "pattern": "^[a-z0-9_-]+$"},
+                "present": {
+                  "type": "array",
+                  "uniqueItems": true,
+                  "items": {"type": "string", "pattern": "^[a-z0-9_-]+$"}
+                },
+                "visible": {
+                  "type": "array",
+                  "uniqueItems": true,
+                  "items": {"type": "string", "pattern": "^[a-z0-9_-]+$"}
+                },
+                "voice_source": {"type": "string", "pattern": "^[a-z0-9_-]+$"},
+                "kind": {"enum": ["dialogue", "original_dialogue", "verbatim_reading"]},
+                "text_ja": {"type": "string", "minLength": 1, "maxLength": 3000},
+                "tts_text_ja": {"type": "string", "minLength": 1, "maxLength": 3000},
+                "text_zh": {"type": "string", "minLength": 1, "maxLength": 3000},
+                "performance_group": {"type": "string", "pattern": "^[A-Za-z0-9_-]{1,60}$"},
+                "delivery": {"type": "string", "maxLength": 1000},
+                "locks": {
+                  "type": "array",
+                  "uniqueItems": true,
+                  "items": {"enum": ["text_ja", "tts_text_ja", "text_zh", "speaker", "kind"]}
+                },
+                "audio": {"type": "string", "pattern": "^[A-Za-z0-9_-]{1,80}$"},
+                "pre_ms": {"type": "number", "minimum": 0, "maximum": 3000},
+                "post_ms": {"type": "number", "minimum": 0, "maximum": 3000},
+                "direction": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "addressed_to": {"type": "string"},
+                    "audience": {"type": "array", "items": {"type": "string"}},
+                    "importance": {"enum": ["A", "B", "C"]},
+                    "face_semantic": {"type": "string"},
+                    "listener": {"type": "object", "additionalProperties": {"type": "string"}},
+                    "notes": {"type": "string", "maxLength": 2000},
+                    "body_pose": {"type": "string"},
+                    "listener_body": {"type": "object", "additionalProperties": {"type": "string"}},
+                    "intent": {"type": "string", "maxLength": 1000}
+                  }
+                }
+              }
+            }
+          },
+          "events": {
+            "type": "array",
+            "maxItems": 200,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["id", "type", "anchor"],
+              "properties": {
+                "id": {"type": "string", "pattern": "^[A-Za-z0-9_-]{1,60}$"},
+                "type": {
+                  "enum": [
+                    "pose",
+                    "gesture",
+                    "position",
+                    "slot_image",
+                    "fullscreen_still",
+                    "background"
+                  ]
+                },
+                "anchor": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["line", "at"],
+                  "properties": {
+                    "line": {"type": "string", "pattern": "^[A-Za-z0-9_-]{1,60}$"},
+                    "at": {"enum": ["start", "voice_end", "end"]},
+                    "offset_frames": {"type": "integer"}
+                  }
+                },
+                "until": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "line": {"type": "string", "pattern": "^[A-Za-z0-9_-]{1,60}$"},
+                    "at": {"enum": ["start", "voice_end", "end"]},
+                    "event": {"type": "string", "pattern": "^[A-Za-z0-9_-]{1,60}$"},
+                    "offset_frames": {"type": "integer"}
+                  }
+                },
+                "actor": {"type": "string", "pattern": "^[a-z0-9_-]+$"},
+                "asset": {"type": "string", "pattern": "^[A-Za-z0-9_-]{1,80}$"},
+                "slot": {"enum": ["left", "right", "center"]},
+                "pose": {"type": "string"},
+                "body_pose": {"type": "string"},
+                "animation": {"type": "string"},
+                "duration_frames": {"type": "integer", "minimum": 0},
+                "from_x": {"type": "number"},
+                "shift_x": {"type": "number"},
+                "transition_frames": {"type": "integer", "minimum": 0},
+                "easing": {"enum": ["linear", "smooth"]}
+              }
+            }
+          }
+        }
+      }
+    },
+    "groups": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 200,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "line_ids"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[A-Za-z0-9_-]{1,60}$"},
+          "line_ids": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {"type": "string", "pattern": "^[A-Za-z0-9_-]{1,60}$"}
+          }
+        }
+      }
+    },
+    "music": {
+      "type": "array",
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "asset", "start", "end", "gain_db"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[A-Za-z0-9_-]{1,60}$"},
+          "title": {"type": "string", "maxLength": 200},
+          "asset": {"type": "string", "pattern": "^[A-Za-z0-9_-]{1,80}$"},
+          "start": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["line", "at"],
+            "properties": {
+              "line": {"type": "string", "pattern": "^[A-Za-z0-9_-]{1,60}$"},
+              "at": {"enum": ["start", "voice_end", "end"]},
+              "offset_frames": {"type": "integer"}
+            }
+          },
+          "end": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["line", "at"],
+            "properties": {
+              "line": {"type": "string", "pattern": "^[A-Za-z0-9_-]{1,60}$"},
+              "at": {"enum": ["start", "voice_end", "end"]},
+              "offset_frames": {"type": "integer"}
+            }
+          },
+          "gain_db": {"type": "number", "minimum": -80, "maximum": 0},
+          "fade_in_seconds": {"type": "number", "minimum": 0},
+          "fade_out_seconds": {"type": "number", "minimum": 0},
+          "source_offset_seconds": {"type": "number", "minimum": 0}
+        }
+      }
+    }
+  }
+}

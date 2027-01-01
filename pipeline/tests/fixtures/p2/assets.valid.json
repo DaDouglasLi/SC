@@ -1,0 +1,47 @@
+{
+  "schema": "scvideo.assets.v1",
+  "assets": [
+    {
+      "id": "room_day",
+      "type": "background",
+      "path": "media/room_day.png",
+      "sha256": "f3bd84e26ae2604bcc564b85ae493b26d6726442d361709322892ef07d7c2ffd",
+      "source": "p2 synthetic fixture",
+      "bytes": 69,
+      "width": 1,
+      "height": 1,
+      "owner": "sc-p2-fixture"
+    },
+    {
+      "id": "hall_night",
+      "type": "background",
+      "path": "media/hall_night.png",
+      "sha256": "a6adb3ce4e758ebc8dc06228e95bb3ef753311a6d5ccf6252f11fdba42457e5f",
+      "source": "p2 synthetic fixture",
+      "bytes": 69,
+      "width": 1,
+      "height": 1,
+      "owner": "sc-p2-fixture"
+    },
+    {
+      "id": "ticket",
+      "type": "image",
+      "path": "media/ticket.png",
+      "sha256": "4c129bbba8ca7c0f1fe6cd1af4aac4886b5f2956206544fe3c3681e25d9a06a0",
+      "source": "p2 synthetic fixture",
+      "bytes": 69,
+      "width": 1,
+      "height": 1,
+      "owner": "sc-p2-fixture"
+    },
+    {
+      "id": "locked_quote",
+      "type": "quote",
+      "path": "media/locked_quote.txt",
+      "sha256": "c3b8552be08784e4ed077caa937ce37c79f052ad88fd2ac0d94055b729c61696",
+      "source": "p2 synthetic fixture",
+      "bytes": 22,
+      "owner": "sc-p2-fixture"
+    }
+  ]
+}

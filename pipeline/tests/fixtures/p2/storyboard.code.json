@@ -1,0 +1,22 @@
+{
+  "schema": "scvideo.storyboard.v1",
+  "id": "p2_code",
+  "cast": ["amana", "tenka"],
+  "command": "echo unsafe",
+  "scenes": [
+    {
+      "id": "s01",
+      "background": "room_day",
+      "present": ["amana", "tenka"],
+      "lines": [
+        {
+          "id": "A01",
+          "speaker": "amana",
+          "text_ja": "見る。",
+          "text_zh": "看。"
+        }
+      ]
+    }
+  ],
+  "groups": [{"id": "A01", "line_ids": ["A01"]}]
+}

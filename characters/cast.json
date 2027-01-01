@@ -1,0 +1,691 @@
+{
+  "schema": "scvideo.character-cast.v1",
+  "production_registry": "characters/registry.json",
+  "notes": [
+    "制作人、天井努和通用 NPC 可以进入写作上下文，不自动获得配音或立绘资格。",
+    "29 位生产角色的原生演出能力仍以 registry.json 与 production-status.json 为准。",
+    "称呼按说话人到对象分别查询。公开表缺项不等于禁止使用。"
+  ],
+  "characters": {
+    "amana": {
+      "id": "amana",
+      "display_name": "大崎甘奈",
+      "kind": "idol",
+      "production_registry": true,
+      "writing": {
+        "status": "available",
+        "path": "characters/amana/writing.json"
+      },
+      "visual": {
+        "status": "native_spine",
+        "capabilities": "characters/amana/visuals/1030140010.json",
+        "stage_template": "characters/amana/visuals/1030140010.preset.json"
+      },
+      "voice": {
+        "status": "registered_reference",
+        "path": "characters/amana/voice.json"
+      },
+      "profile": "characters/amana/profile.json",
+      "speech": "characters/amana/speech.json"
+    },
+    "tenka": {
+      "id": "tenka",
+      "display_name": "大崎甜花",
+      "kind": "idol",
+      "production_registry": true,
+      "writing": {
+        "status": "available",
+        "path": "characters/tenka/writing.json"
+      },
+      "visual": {
+        "status": "native_spine",
+        "capabilities": "characters/tenka/visuals/1030150010.json",
+        "stage_template": "characters/tenka/visuals/1030150010.preset.json"
+      },
+      "voice": {
+        "status": "registered_reference",
+        "path": "characters/tenka/voice.json"
+      },
+      "profile": "characters/tenka/profile.json",
+      "speech": "characters/tenka/speech.json"
+    },
+    "mano": {
+      "id": "mano",
+      "display_name": "櫻木真乃",
+      "kind": "idol",
+      "production_registry": true,
+      "writing": {
+        "status": "available",
+        "path": "characters/mano/writing.json"
+      },
+      "visual": {
+        "status": "native_spine",
+        "capabilities": "characters/mano/visuals/1030010010.json",
+        "stage_template": "characters/mano/visuals/1030010010.preset.json"
+      },
+      "voice": {
+        "status": "registered_reference",
+        "path": "characters/mano/voice.json"
+      },
+      "profile": "characters/mano/profile.json",
+      "speech": "characters/mano/speech.json"
+    },
+    "hiori": {
+      "id": "hiori",
+      "display_name": "風野灯織",
+      "kind": "idol",
+      "production_registry": true,
+      "writing": {
+        "status": "available",
+        "path": "characters/hiori/writing.json"
+      },
+      "visual": {
+        "status": "native_spine",
+        "capabilities": "characters/hiori/visuals/1030020010.json",
+        "stage_template": "characters/hiori/visuals/1030020010.preset.json"
+      },
+      "voice": {
+        "status": "registered_reference",
+        "path": "characters/hiori/voice.json"
+      },
+      "profile": "characters/hiori/profile.json",
+      "speech": "characters/hiori/speech.json"
+    },
+    "meguru": {
+      "id": "meguru",
+      "display_name": "八宮めぐる",
+      "kind": "idol",
+      "production_registry": true,
+      "writing": {
+        "status": "available",
+        "path": "characters/meguru/writing.json"
+      },
+      "visual": {
+        "status": "native_spine",
+        "capabilities": "characters/meguru/visuals/1030030010.json",
+        "stage_template": "characters/meguru/visuals/1030030010.preset.json"
+      },
+      "voice": {
+        "status": "registered_reference",
+        "path": "characters/meguru/voice.json"
+      },
+      "profile": "characters/meguru/profile.json",
+      "speech": "characters/meguru/speech.json"
+    },
+    "kogane": {
+      "id": "kogane",
+      "display_name": "月岡恋鐘",
+      "kind": "idol",
+      "production_registry": true,
+      "writing": {
+        "status": "available",
+        "path": "characters/kogane/writing.json"
+      },
+      "visual": {
+        "status": "native_spine",
+        "capabilities": "characters/kogane/visuals/1030040010.json",
+        "stage_template": "characters/kogane/visuals/1030040010.preset.json"
+      },
+      "voice": {
+        "status": "registered_reference",
+        "path": "characters/kogane/voice.json"
+      },
+      "profile": "characters/kogane/profile.json",
+      "speech": "characters/kogane/speech.json"
+    },
+    "mamimi": {
+      "id": "mamimi",
+      "display_name": "田中摩美々",
+      "kind": "idol",
+      "production_registry": true,
+      "writing": {
+        "status": "available",
+        "path": "characters/mamimi/writing.json"
+      },
+      "visual": {
+        "status": "native_spine",
+        "capabilities": "characters/mamimi/visuals/1030050010.json",
+        "stage_template": "characters/mamimi/visuals/1030050010.preset.json"
+      },
+      "voice": {
+        "status": "registered_reference",
+        "path": "characters/mamimi/voice.json"
+      },
+      "profile": "characters/mamimi/profile.json",
+      "speech": "characters/mamimi/speech.json"
+    },
+    "sakuya": {
+      "id": "sakuya",
+      "display_name": "白瀬咲耶",
+      "kind": "idol",
+      "production_registry": true,
+      "writing": {
+        "status": "available",
+        "path": "characters/sakuya/writing.json"
+      },
+      "visual": {
+        "status": "native_spine",
+        "capabilities": "characters/sakuya/visuals/1030060010.json",
+        "stage_template": "characters/sakuya/visuals/1030060010.preset.json"
+      },
+      "voice": {
+        "status": "registered_reference",
+        "path": "characters/sakuya/voice.json"
+      },
+      "profile": "characters/sakuya/profile.json",
+      "speech": "characters/sakuya/speech.json"
+    },
+    "yuika": {
+      "id": "yuika",
+      "display_name": "三峰結華",
+      "kind": "idol",
+      "production_registry": true,
+      "writing": {
+        "status": "available",
+        "path": "characters/yuika/writing.json"
+      },
+      "visual": {
+        "status": "native_spine",
+        "capabilities": "characters/yuika/visuals/1030070010.json",
+        "stage_template": "characters/yuika/visuals/1030070010.preset.json"
+      },
+      "voice": {
+        "status": "registered_reference",
+        "path": "characters/yuika/voice.json"
+      },
+      "profile": "characters/yuika/profile.json",
+      "speech": "characters/yuika/speech.json"
+    },
+    "kiriko": {
+      "id": "kiriko",
+      "display_name": "幽谷霧子",
+      "kind": "idol",
+      "production_registry": true,
+      "writing": {
+        "status": "available",
+        "path": "characters/kiriko/writing.json"
+      },
+      "visual": {
+        "status": "native_spine",
+        "capabilities": "characters/kiriko/visuals/1030080010.json",
+        "stage_template": "characters/kiriko/visuals/1030080010.preset.json"
+      },
+      "voice": {
+        "status": "registered_reference",
+        "path": "characters/kiriko/voice.json"
+      },
+      "profile": "characters/kiriko/profile.json",
+      "speech": "characters/kiriko/speech.json"
+    },
+    "toru": {
+      "id": "toru",
+      "display_name": "浅倉透",
+      "kind": "idol",
+      "production_registry": true,
+      "writing": {
+        "status": "available",
+        "path": "characters/toru/writing.json"
+      },
+      "visual": {
+        "status": "native_spine",
+        "capabilities": "characters/toru/visuals/1030200010.json",
+        "stage_template": "characters/toru/visuals/1030200010.preset.json"
+      },
+      "voice": {
+        "status": "registered_reference",
+        "path": "characters/toru/voice.json"
+      },
+      "profile": "characters/toru/profile.json",
+      "speech": "characters/toru/speech.json"
+    },
+    "madoka": {
+      "id": "madoka",
+      "display_name": "樋口円香",
+      "kind": "idol",
+      "production_registry": true,
+      "writing": {
+        "status": "available",
+        "path": "characters/madoka/writing.json"
+      },
+      "visual": {
+        "status": "native_spine",
+        "capabilities": "characters/madoka/visuals/1940210010.json",
+        "stage_template": "characters/madoka/visuals/1940210010.preset.json"
+      },
+      "voice": {
+        "status": "registered_reference",
+        "path": "characters/madoka/voice.json"
+      },
+      "profile": "characters/madoka/profile.json",
+      "speech": "characters/madoka/speech.json"
+    },
+    "koito": {
+      "id": "koito",
+      "display_name": "福丸小糸",
+      "kind": "idol",
+      "production_registry": true,
+      "writing": {
+        "status": "available",
+        "path": "characters/koito/writing.json"
+      },
+      "visual": {
+        "status": "native_spine",
+        "capabilities": "characters/koito/visuals/1030220010.json",
+        "stage_template": "characters/koito/visuals/1030220010.preset.json"
+      },
+      "voice": {
+        "status": "registered_reference",
+        "path": "characters/koito/voice.json"
+      },
+      "profile": "characters/koito/profile.json",
+      "speech": "characters/koito/speech.json"
+    },
+    "hinana": {
+      "id": "hinana",
+      "display_name": "市川雛菜",
+      "kind": "idol",
+      "production_registry": true,
+      "writing": {
+        "status": "available",
+        "path": "characters/hinana/writing.json"
+      },
+      "visual": {
+        "status": "native_spine",
+        "capabilities": "characters/hinana/visuals/1030230010.json",
+        "stage_template": "characters/hinana/visuals/1030230010.preset.json"
+      },
+      "voice": {
+        "status": "registered_reference",
+        "path": "characters/hinana/voice.json"
+      },
+      "profile": "characters/hinana/profile.json",
+      "speech": "characters/hinana/speech.json"
+    },
+    "nichika": {
+      "id": "nichika",
+      "display_name": "七草にちか",
+      "kind": "idol",
+      "production_registry": true,
+      "writing": {
+        "status": "available",
+        "path": "characters/nichika/writing.json"
+      },
+      "visual": {
+        "status": "native_spine",
+        "capabilities": "characters/nichika/visuals/1030240010.json",
+        "stage_template": "characters/nichika/visuals/1030240010.preset.json"
+      },
+      "voice": {
+        "status": "registered_reference",
+        "path": "characters/nichika/voice.json"
+      },
+      "profile": "characters/nichika/profile.json",
+      "speech": "characters/nichika/speech.json"
+    },
+    "mikoto": {
+      "id": "mikoto",
+      "display_name": "緋田美琴",
+      "kind": "idol",
+      "production_registry": true,
+      "writing": {
+        "status": "available",
+        "path": "characters/mikoto/writing.json"
+      },
+      "visual": {
+        "status": "native_spine",
+        "capabilities": "characters/mikoto/visuals/1030250010.json",
+        "stage_template": "characters/mikoto/visuals/1030250010.preset.json"
+      },
+      "voice": {
+        "status": "registered_reference",
+        "path": "characters/mikoto/voice.json"
+      },
+      "profile": "characters/mikoto/profile.json",
+      "speech": "characters/mikoto/speech.json"
+    },
+    "asahi": {
+      "id": "asahi",
+      "display_name": "芹沢あさひ",
+      "kind": "idol",
+      "production_registry": true,
+      "writing": {
+        "status": "available",
+        "path": "characters/asahi/writing.json"
+      },
+      "visual": {
+        "status": "native_spine",
+        "capabilities": "characters/asahi/visuals/1030170010.json",
+        "stage_template": "characters/asahi/visuals/1030170010.preset.json"
+      },
+      "voice": {
+        "status": "registered_reference",
+        "path": "characters/asahi/voice.json"
+      },
+      "profile": "characters/asahi/profile.json",
+      "speech": "characters/asahi/speech.json"
+    },
+    "fuyuko": {
+      "id": "fuyuko",
+      "display_name": "黛冬優子",
+      "kind": "idol",
+      "production_registry": true,
+      "writing": {
+        "status": "available",
+        "path": "characters/fuyuko/writing.json"
+      },
+      "visual": {
+        "status": "native_spine",
+        "capabilities": "characters/fuyuko/visuals/1030180010.json",
+        "stage_template": "characters/fuyuko/visuals/1030180010.preset.json"
+      },
+      "voice": {
+        "status": "registered_reference",
+        "path": "characters/fuyuko/voice.json"
+      },
+      "profile": "characters/fuyuko/profile.json",
+      "speech": "characters/fuyuko/speech.json"
+    },
+    "mei": {
+      "id": "mei",
+      "display_name": "和泉愛依",
+      "kind": "idol",
+      "production_registry": true,
+      "writing": {
+        "status": "available",
+        "path": "characters/mei/writing.json"
+      },
+      "visual": {
+        "status": "native_spine",
+        "capabilities": "characters/mei/visuals/1030190010.json",
+        "stage_template": "characters/mei/visuals/1030190010.preset.json"
+      },
+      "voice": {
+        "status": "registered_reference",
+        "path": "characters/mei/voice.json"
+      },
+      "profile": "characters/mei/profile.json",
+      "speech": "characters/mei/speech.json"
+    },
+    "kaho": {
+      "id": "kaho",
+      "display_name": "小宮果穂",
+      "kind": "idol",
+      "production_registry": true,
+      "writing": {
+        "status": "available",
+        "path": "characters/kaho/writing.json"
+      },
+      "visual": {
+        "status": "native_spine",
+        "capabilities": "characters/kaho/visuals/1030090010.json",
+        "stage_template": "characters/kaho/visuals/1030090010.preset.json"
+      },
+      "voice": {
+        "status": "registered_reference",
+        "path": "characters/kaho/voice.json"
+      },
+      "profile": "characters/kaho/profile.json",
+      "speech": "characters/kaho/speech.json"
+    },
+    "chiyoko": {
+      "id": "chiyoko",
+      "display_name": "園田智代子",
+      "kind": "idol",
+      "production_registry": true,
+      "writing": {
+        "status": "available",
+        "path": "characters/chiyoko/writing.json"
+      },
+      "visual": {
+        "status": "native_spine",
+        "capabilities": "characters/chiyoko/visuals/1030100010.json",
+        "stage_template": "characters/chiyoko/visuals/1030100010.preset.json"
+      },
+      "voice": {
+        "status": "registered_reference",
+        "path": "characters/chiyoko/voice.json"
+      },
+      "profile": "characters/chiyoko/profile.json",
+      "speech": "characters/chiyoko/speech.json"
+    },
+    "juri": {
+      "id": "juri",
+      "display_name": "西城樹里",
+      "kind": "idol",
+      "production_registry": true,
+      "writing": {
+        "status": "available",
+        "path": "characters/juri/writing.json"
+      },
+      "visual": {
+        "status": "native_spine",
+        "capabilities": "characters/juri/visuals/1030110010.json",
+        "stage_template": "characters/juri/visuals/1030110010.preset.json"
+      },
+      "voice": {
+        "status": "registered_reference",
+        "path": "characters/juri/voice.json"
+      },
+      "profile": "characters/juri/profile.json",
+      "speech": "characters/juri/speech.json"
+    },
+    "rinze": {
+      "id": "rinze",
+      "display_name": "杜野凛世",
+      "kind": "idol",
+      "production_registry": true,
+      "writing": {
+        "status": "available",
+        "path": "characters/rinze/writing.json"
+      },
+      "visual": {
+        "status": "native_spine",
+        "capabilities": "characters/rinze/visuals/1030120010.json",
+        "stage_template": "characters/rinze/visuals/1030120010.preset.json"
+      },
+      "voice": {
+        "status": "registered_reference",
+        "path": "characters/rinze/voice.json"
+      },
+      "profile": "characters/rinze/profile.json",
+      "speech": "characters/rinze/speech.json"
+    },
+    "natsuha": {
+      "id": "natsuha",
+      "display_name": "有栖川夏葉",
+      "kind": "idol",
+      "production_registry": true,
+      "writing": {
+        "status": "available",
+        "path": "characters/natsuha/writing.json"
+      },
+      "visual": {
+        "status": "native_spine",
+        "capabilities": "characters/natsuha/visuals/1030130010.json",
+        "stage_template": "characters/natsuha/visuals/1030130010.preset.json"
+      },
+      "voice": {
+        "status": "registered_reference",
+        "path": "characters/natsuha/voice.json"
+      },
+      "profile": "characters/natsuha/profile.json",
+      "speech": "characters/natsuha/speech.json"
+    },
+    "chiyuki": {
+      "id": "chiyuki",
+      "display_name": "桑山千雪",
+      "kind": "idol",
+      "production_registry": true,
+      "writing": {
+        "status": "available",
+        "path": "characters/chiyuki/writing.json"
+      },
+      "visual": {
+        "status": "native_spine",
+        "capabilities": "characters/chiyuki/visuals/1030160010.json",
+        "stage_template": "characters/chiyuki/visuals/1030160010.preset.json"
+      },
+      "voice": {
+        "status": "registered_reference",
+        "path": "characters/chiyuki/voice.json"
+      },
+      "profile": "characters/chiyuki/profile.json",
+      "speech": "characters/chiyuki/speech.json"
+    },
+    "luca": {
+      "id": "luca",
+      "display_name": "斑鳩ルカ",
+      "kind": "idol",
+      "production_registry": true,
+      "writing": {
+        "status": "available",
+        "path": "characters/luca/writing.json"
+      },
+      "visual": {
+        "status": "native_spine",
+        "capabilities": "characters/luca/visuals/1030260010.json",
+        "stage_template": "characters/luca/visuals/1030260010.preset.json"
+      },
+      "voice": {
+        "status": "registered_reference",
+        "path": "characters/luca/voice.json"
+      },
+      "profile": "characters/luca/profile.json",
+      "speech": "characters/luca/speech.json"
+    },
+    "hana": {
+      "id": "hana",
+      "display_name": "鈴木羽那",
+      "kind": "idol",
+      "production_registry": true,
+      "writing": {
+        "status": "available",
+        "path": "characters/hana/writing.json"
+      },
+      "visual": {
+        "status": "native_spine",
+        "capabilities": "characters/hana/visuals/1030270010.json",
+        "stage_template": "characters/hana/visuals/1030270010.preset.json"
+      },
+      "voice": {
+        "status": "registered_reference",
+        "path": "characters/hana/voice.json"
+      },
+      "profile": "characters/hana/profile.json",
+      "speech": "characters/hana/speech.json"
+    },
+    "haruki": {
+      "id": "haruki",
+      "display_name": "郁田はるき",
+      "kind": "idol",
+      "production_registry": true,
+      "writing": {
+        "status": "available",
+        "path": "characters/haruki/writing.json"
+      },
+      "visual": {
+        "status": "native_spine",
+        "capabilities": "characters/haruki/visuals/1030280010.json",
+        "stage_template": "characters/haruki/visuals/1030280010.preset.json"
+      },
+      "voice": {
+        "status": "registered_reference",
+        "path": "characters/haruki/voice.json"
+      },
+      "profile": "characters/haruki/profile.json",
+      "speech": "characters/haruki/speech.json"
+    },
+    "hazuki": {
+      "id": "hazuki",
+      "display_name": "七草はづき",
+      "kind": "staff",
+      "production_registry": true,
+      "writing": {
+        "status": "available",
+        "path": "characters/hazuki/writing.json"
+      },
+      "visual": {
+        "status": "native_spine",
+        "capabilities": "characters/hazuki/visuals/2040910010.json",
+        "stage_template": "characters/hazuki/visuals/2040910010.preset.json"
+      },
+      "voice": {
+        "status": "registered_reference",
+        "path": "characters/hazuki/voice.json"
+      },
+      "profile": "characters/hazuki/profile.json",
+      "speech": "characters/hazuki/speech.json"
+    },
+    "producer": {
+      "id": "producer",
+      "display_name": "制作人",
+      "kind": "producer",
+      "production_registry": false,
+      "writing": {
+        "status": "missing_dedicated_sheet",
+        "path": null,
+        "gap": "eidolon-sc 固定资料库没有独立制作人人物卡。不得编造固定同人性格。"
+      },
+      "visual": {
+        "status": "none",
+        "capabilities": null
+      },
+      "voice": {
+        "status": "none",
+        "path": null
+      },
+      "profile": null,
+      "speech": null
+    },
+    "president": {
+      "id": "president",
+      "display_name": "天井努",
+      "kind": "staff",
+      "production_registry": false,
+      "writing": {
+        "status": "staff_index_only",
+        "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/world.json",
+        "gap": "仅有共享设定中的姓名、读音和社长职务。没有独立人物卡、立绘或音色。"
+      },
+      "visual": {
+        "status": "none",
+        "capabilities": null
+      },
+      "voice": {
+        "status": "none",
+        "path": null
+      },
+      "profile": null,
+      "speech": null,
+      "source": {
+        "path": "characters/library/sources/eidolon-sc/50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16/characters/world.json",
+        "fields": [
+          "office.staff.name",
+          "office.staff.reading",
+          "office.staff.position"
+        ]
+      }
+    },
+    "npc": {
+      "id": "npc",
+      "display_name": "通用NPC",
+      "kind": "generic_npc",
+      "production_registry": false,
+      "writing": {
+        "status": "scene_defined",
+        "path": null,
+        "gap": "通用 NPC 没有固定人物卡。身份、称呼和知情范围必须由本场大纲给出。"
+      },
+      "visual": {
+        "status": "image_or_offscreen",
+        "capabilities": null
+      },
+      "voice": {
+        "status": "none",
+        "path": null
+      },
+      "profile": null,
+      "speech": null
+    }
+  }
+}

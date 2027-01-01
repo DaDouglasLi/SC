@@ -1,0 +1,31 @@
+{
+  "schema": "scvideo.storyboard.v1",
+  "id": "p2_bone",
+  "cast": ["amana", "tenka"],
+  "scenes": [
+    {
+      "id": "s01",
+      "background": "room_day",
+      "present": ["amana", "tenka"],
+      "lines": [
+        {
+          "id": "A01",
+          "speaker": "amana",
+          "text_ja": "見る。",
+          "text_zh": "看。"
+        }
+      ],
+      "events": [
+        {
+          "id": "e01",
+          "type": "pose",
+          "anchor": {"line": "A01", "at": "start"},
+          "actor": "amana",
+          "pose": "calm",
+          "bones": {"head": 12}
+        }
+      ]
+    }
+  ],
+  "groups": [{"id": "A01", "line_ids": ["A01"]}]
+}

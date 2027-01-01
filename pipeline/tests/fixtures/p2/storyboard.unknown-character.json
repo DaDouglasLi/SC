@@ -1,0 +1,21 @@
+{
+  "schema": "scvideo.storyboard.v1",
+  "id": "p2_unknown_character",
+  "cast": ["amana", "nobody"],
+  "scenes": [
+    {
+      "id": "s01",
+      "background": "room_day",
+      "present": ["amana", "nobody"],
+      "lines": [
+        {
+          "id": "A01",
+          "speaker": "nobody",
+          "text_ja": "だれ？",
+          "text_zh": "谁？"
+        }
+      ]
+    }
+  ],
+  "groups": [{"id": "A01", "line_ids": ["A01"]}]
+}

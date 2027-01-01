@@ -7,6 +7,7 @@ from pathlib import Path
 
 from .store import *
 from ..characters import writing_context, materialize_actor
+from ..cast import load_cast, scene_context, capability_gaps
 from ..project import load_project
 from ..contracts import validate_native
 from ..workflow import snapshot_episode
@@ -21,12 +22,20 @@ def catalog():
         characters[cid]={'name':c['name'],'poses':list(preset['poses']),
                          'gestures':[n for n in ('yes','no') if n in cap['animations']],
                          'new_voice_review':c['new_voice_performance_review']}
-    return {'characters':characters,'templates':['blank','halloween-final'],
+    cast={}
+    for cid,entry in load_cast().items():
+        cast[cid]={'name':entry['display_name'],'kind':entry['kind'],
+                   'production_registry':entry['production_registry'],
+                   'writing':entry['writing']['status'],'visual':entry['visual']['status'],
+                   'voice':entry['voice']['status'],
+                   'capability_gaps':capability_gaps([cid])}
+    return {'characters':characters,'cast':cast,'templates':['blank','halloween-final'],
             'reference_scene':read_json(TEMPLATE/'production/scene-state.json'),
             'reference_quote':(TEMPLATE/'reading.original.ja.txt').read_text(encoding='utf8').strip(),
             'backgrounds':['283-office'],'music':['air-usaf'],
             'capabilities':{'multiple_backgrounds':False,'fullscreen_still':False,'portrait_image_replacement':False,
-                            'music_source_offset':False,'partial_native_render':False}}
+                            'music_source_offset':False,'partial_native_render':False,
+                            'writing_only_cast':True}}
 
 
 def create_run(request,parent=None):
@@ -40,7 +49,12 @@ def create_run(request,parent=None):
     if not isinstance(request['brief'],str) or not 1<=len(request['brief'])<=12000:raise ValueError('Brief required')
     ids=request['characters']
     if not isinstance(ids,list) or not 1<=len(ids)<=4:raise ValueError('Select 1–4 explicit characters')
-    writing_context(ids,request['scene'])
+    cast=load_cast()
+    unknown=[cid for cid in ids if cid not in cast]
+    if unknown:raise ValueError('Unknown character ID: '+','.join(unknown))
+    scene_context(ids,request['scene'])
+    production_ids=[cid for cid in ids if cast[cid]['production_registry']]
+    gaps=capability_gaps(ids)
     quotes=request.get('locked_quotes',[])
     if not isinstance(quotes,list) or any(not isinstance(q,str) or not q or len(q)>12000 for q in quotes):raise ValueError('Invalid locked quotations')
     kind=request.get('template','blank')
@@ -57,6 +71,7 @@ def create_run(request,parent=None):
         source=episode(parent) if parent else TEMPLATE if kind=='halloween-final' else None
         if source:
             source_cfg=read_json(source/'project.json')
+            if gaps:raise ValueError('Template production requires registered voice and native visual for every character')
             if set(source_cfg['actors'])!=set(ids):raise ValueError('Template cast differs; start a blank project for a new cast')
             if source==TEMPLATE:
                 final=read_json(source/'FINAL.json')
@@ -79,8 +94,8 @@ def create_run(request,parent=None):
             cfg.pop('quote_file',None);cfg.pop('script_approval_source',None)
             for name in ('assets/283background.jpeg','assets/ui/text-frame-001.png'):
                 dest=scoped(name,folder);dest.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(TEMPLATE/name,dest)
-            for i,cid in enumerate(ids):
-                cfg['actors'][cid]=materialize_actor(cid,folder,stage_x=568 if len(ids)==1 else 250+636*i/max(1,len(ids)-1))
+            for i,cid in enumerate(production_ids):
+                cfg['actors'][cid]=materialize_actor(cid,folder,stage_x=568 if len(production_ids)==1 else 250+636*i/max(1,len(production_ids)-1))
                 cfg['actors'][cid]['color']='#a080b0'
             atomic(folder/'selections.json',{});atomic(folder/'overrides.json',{});atomic(folder/'performance.json',{})
             atomic(folder/'production/performance-groups.json',{'schema':'scvideo.performance-groups.v1','groups':[]})
@@ -88,7 +103,7 @@ def create_run(request,parent=None):
         voices=read_json(folder/'voices.json') if (folder/'voices.json').exists() else {
             'schema':'scvideo.voices.v1','provider':'fish_audio','model':'drama-3','temperature':.7,'top_p':.7,'cache_revision':1,
             'actors':{cid:{'reference_id':read_json(ROOT/'characters'/cid/'voice.json')['reference_id'],
-                           'status':'registered_unreviewed_for_new_performance','source':'registered attributed voice'} for cid in ids}}
+                           'status':'registered_unreviewed_for_new_performance','source':'registered attributed voice'} for cid in production_ids}}
         voices['paid_usage']={'enabled':False,'authorization':'No new paid synthesis authorized','max_usd':0,
                               'conservative_usd_per_million_bytes':50}
         atomic(folder/'voices.json',voices);atomic(folder/'project.json',cfg)
@@ -97,7 +112,8 @@ def create_run(request,parent=None):
              'characters':ids,'brief':request['brief'],'locked_quotes':quotes,'episode':folder.relative_to(ROOT).as_posix(),
              'created_at':stamp(),'updated_at':stamp(),'version':1,'status':'draft' if has_draft else 'needs_script',
              'has_draft':has_draft,'source_import':source_import,'script_review':None,'voice_plan_review':None,
-             'ai_review':None,'parent':parent['id'] if parent else None,'budget_usd':0}
+             'ai_review':None,'parent':parent['id'] if parent else None,'budget_usd':0,
+             'capability_gaps':gaps,'production_ready':not gaps}
         run['inherited_voice_reviews']=copy.deepcopy(parent.get('inherited_voice_reviews',{})) if parent else {}
         if source_import:
             run['source_approval']={'scope':'unchanged script and selected voices in an approved completed-video reference',
@@ -113,9 +129,10 @@ def create_run(request,parent=None):
 
 def context(run_id):
     run=load_run(run_id);scene=read_json(episode(run)/'production/scene-state.json')
-    result=writing_context(run['characters'],scene)
+    result=scene_context(run['characters'],scene)
     result.update(brief=run['brief'],locked_quotes=run['locked_quotes'],version=run['version'],
-                  writing_prompts=read_json(ROOT/'characters/writing-prompts.json'),capabilities=catalog()['capabilities'])
+                  writing_prompts=read_json(ROOT/'characters/writing-prompts.json'),capabilities=catalog()['capabilities'],
+                  capability_gaps=run.get('capability_gaps',capability_gaps(run['characters'])))
     return result
 
 
@@ -147,6 +164,8 @@ def save_draft(run_id,request):
             if not isinstance(lid,str) or not re.fullmatch('[A-Za-z0-9_-]{1,60}',lid) or lid in line_ids:raise ValueError('Invalid/duplicate line ID')
             line_ids.append(lid)
             if line['speaker'] not in run['characters']:raise ValueError('Unknown speaker')
+            if line['speaker'] not in cfg['actors']:
+                raise ValueError(line['speaker']+' has no verified native visual; writing-only characters cannot enter production staging')
             for field in ('text_ja','text_zh'):
                 if not isinstance(line[field],str) or not 1<=len(line[field])<=3000:raise ValueError('Invalid dialogue text')
             if any(mark in line['text_ja'] for mark in ('[',']','<','>')):raise ValueError('Voice tags belong in cues, not spoken dialogue')

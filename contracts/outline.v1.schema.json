@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "User outline intake; original text is preserved",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "source", "cast", "beats", "ending"],
+  "properties": {
+    "schema": {"const": "scvideo.outline.v1"},
+    "source": {"type": "string", "minLength": 1, "maxLength": 20000},
+    "source_reference": {"type": "string", "minLength": 1, "maxLength": 500},
+    "cast": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 8,
+      "uniqueItems": true,
+      "items": {"type": "string", "pattern": "^[a-z0-9_-]+$"}
+    },
+    "beats": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 40,
+      "items": {"type": "string", "minLength": 1, "maxLength": 2000}
+    },
+    "ending": {"type": "string", "minLength": 1, "maxLength": 4000},
+    "locked_quotes": {
+      "type": "array",
+      "items": {"type": "string", "minLength": 1, "maxLength": 12000}
+    },
+    "scenes": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "goal"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[A-Za-z0-9_-]{1,60}$"},
+          "goal": {"type": "string", "minLength": 1, "maxLength": 4000},
+          "present": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {"type": "string", "pattern": "^[a-z0-9_-]+$"}
+          },
+          "knowledge": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "array",
+              "items": {"type": "string", "maxLength": 4000}
+            }
+          }
+        }
+      }
+    },
+    "script": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["lines"],
+      "properties": {
+        "lines": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 200,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "speaker", "text_ja", "text_zh"],
+            "properties": {
+              "id": {"type": "string", "pattern": "^[A-Za-z0-9_-]{1,60}$"},
+              "speaker": {"type": "string", "pattern": "^[a-z0-9_-]+$"},
+              "kind": {"enum": ["dialogue", "original_dialogue", "verbatim_reading"]},
+              "text_ja": {"type": "string", "minLength": 1, "maxLength": 3000},
+              "text_zh": {"type": "string", "minLength": 1, "maxLength": 3000}
+            }
+          }
+        }
+      }
+    }
+  }
+}

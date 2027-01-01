@@ -1,0 +1,38 @@
+{
+  "schema": "scvideo.storyboard.v1",
+  "id": "p2_cycle",
+  "cast": ["amana", "tenka"],
+  "scenes": [
+    {
+      "id": "s01",
+      "background": "room_day",
+      "present": ["amana", "tenka"],
+      "lines": [
+        {
+          "id": "A01",
+          "speaker": "amana",
+          "text_ja": "見る。",
+          "text_zh": "看。"
+        }
+      ],
+      "events": [
+        {
+          "id": "e01",
+          "type": "slot_image",
+          "anchor": {"line": "A01", "at": "start"},
+          "until": {"event": "e02"},
+          "asset": "ticket",
+          "slot": "right"
+        },
+        {
+          "id": "e02",
+          "type": "fullscreen_still",
+          "anchor": {"line": "A01", "at": "end"},
+          "until": {"event": "e01"},
+          "asset": "ticket"
+        }
+      ]
+    }
+  ],
+  "groups": [{"id": "A01", "line_ids": ["A01"]}]
+}

@@ -42,6 +42,10 @@ def enqueue(run_id,request,*,manual_only=False):
     if not isinstance(request['idempotency_key'],str) or not re.fullmatch('[A-Za-z0-9_-]{1,80}',request['idempotency_key']):raise ValueError('Invalid idempotency key')
     with editing(run_id) as run:
         source_ready(run)
+        gaps=run.get('capability_gaps')
+        if gaps:
+            raise ValueError('Production is blocked by capability gaps: '+', '.join(
+                f"{item['character']}.{item['capability']}={item['status']}" for item in gaps))
         if op in ('render','build') and run.get('orchestration'):
             review=run.get('staging_review')
             if not review or review['decision']!='approved' or review['subject']!=fingerprint(run):

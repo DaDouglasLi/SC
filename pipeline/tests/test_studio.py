@@ -215,6 +215,34 @@ class StudioTests(unittest.TestCase):
         for p in (run_dir(self.run['id'])/'llm').rglob('*.json'):
             self.assertNotIn('test-private-key',p.read_text(encoding='utf8'))
 
+    def test_writing_only_cast_is_accepted_and_production_reports_gaps(self):
+        catalog=self.client.get('/v1/catalog',headers=self.workflow).json()
+        self.assertIn('producer',catalog['cast'])
+        self.assertIn('president',catalog['cast'])
+        self.assertIn('npc',catalog['cast'])
+        self.assertEqual(catalog['cast']['amana']['voice'],'registered_reference')
+        self.assertTrue(catalog['cast']['npc']['capability_gaps'])
+        request={'schema':'scvideo.studio-run.v1','idempotency_key':'writing_only_'+secrets.token_hex(8),
+                 'title':'Writing-only fixture','characters':['amana','npc'],
+                 'brief':'A clerk scene for writing context only.','scene':{
+                     'present':['amana','npc'],'relationship':'idol speaking to a clerk','goal':'Ask for a receipt',
+                     'knowledge':{'amana':[],'npc':['works at the counter']}}}
+        created=self.client.post('/v1/runs',json=request,headers=self.workflow)
+        self.assertEqual(created.status_code,200,created.text)
+        run=created.json();self.ids.append(run['id'])
+        self.assertFalse(run['production_ready'])
+        self.assertTrue(any(item['character']=='npc' and item['capability']=='voice' for item in run['capability_gaps']))
+        context=self.client.get('/v1/runs/'+run['id']+'/context',headers=self.workflow)
+        self.assertEqual(context.status_code,200,context.text)
+        body=context.json()
+        self.assertEqual(body['characters']['npc']['visual']['status'],'image_or_offscreen')
+        self.assertTrue(any(item['speaker']=='amana' and item['target']=='npc' for item in body['addresses']))
+        draft=self.client.post('/v1/runs/'+run['id']+'/draft',headers=self.workflow,json={
+            'base_version':run['version'],
+            'document':{'lines':[{'id':'N1','speaker':'npc','text_ja':'はい。','text_zh':'好的。'}]}})
+        self.assertEqual(draft.status_code,409)
+        self.assertIn('writing-only',draft.json()['error'])
+
     def test_model_unknown_result_blocks_new_attempt_without_fallback(self):
         from pipeline.scvideo.studio.llm import invoke
         with patch('pipeline.scvideo.studio.llm.provider_key',return_value='test-private-key'),patch('pipeline.scvideo.studio.llm.urllib.request.urlopen',side_effect=urllib.error.URLError('lost response')) as transport:

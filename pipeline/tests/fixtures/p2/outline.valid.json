@@ -1,0 +1,33 @@
+{
+  "schema": "scvideo.outline.v1",
+  "source": "甲和乙先在房间。乙朗读锁定引文「测试引文一句。」甲追问出处。随后两人到走廊，乙把票交给甲。结局是甲发现日期不对。",
+  "source_reference": "pipeline/tests/fixtures/p2/outline.valid.json",
+  "cast": ["amana", "tenka"],
+  "beats": [
+    "乙在房间朗读锁定引文",
+    "甲追问引文出处",
+    "两人到走廊，乙把票交给甲"
+  ],
+  "ending": "甲发现票上日期不对",
+  "locked_quotes": ["测试引文一句。"],
+  "scenes": [
+    {
+      "id": "s01",
+      "goal": "完成朗读并让甲起疑",
+      "present": ["amana", "tenka"],
+      "knowledge": {
+        "amana": ["乙在朗读"],
+        "tenka": ["引文来源需要保密"]
+      }
+    },
+    {
+      "id": "s02",
+      "goal": "交出票并露出日期问题",
+      "present": ["amana", "tenka"],
+      "knowledge": {
+        "amana": [],
+        "tenka": ["票上日期是昨天"]
+      }
+    }
+  ]
+}

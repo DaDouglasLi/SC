@@ -138,6 +138,11 @@ def main():
     p=sub.add_parser('job-submit');p.add_argument('request',help='Request JSON inside sc')
     p=sub.add_parser('job-run');p.add_argument('id');p.add_argument('--retry',action='store_true')
     p=sub.add_parser('job-status');p.add_argument('id')
+    p=sub.add_parser('outline-check');p.add_argument('request',help='Outline JSON inside sc')
+    p=sub.add_parser('storyboard-check');p.add_argument('snapshot',help='Offline storyboard snapshot inside sc')
+    p=sub.add_parser('plan-storyboard');p.add_argument('snapshot',help='Offline storyboard snapshot inside sc')
+    p=sub.add_parser('convert-legacy');p.add_argument('project');p.add_argument('--out',required=True)
+    p=sub.add_parser('compile-storyboard');p.add_argument('snapshot');p.add_argument('--out',required=True)
     for name in ('validate','assets','fetch-assets','prepare-audio','compile','render','tts-plan','tts','tts-performance','select','mix','mux','probe'):
         p=sub.add_parser(name);p.add_argument('project',help='Episode directory inside sc')
         if name=='compile':p.add_argument('--mode',choices=['storyboard','demo','production'],default='storyboard')
@@ -169,6 +174,23 @@ def main():
         elif args.command=='job-status':
             from .workflow import job_path
             result=read_json(job_path(args.id)/'job.json')
+        elif args.command=='outline-check':
+            from .storyboard import accept_outline
+            result=accept_outline(read_json(scoped(args.request)))
+        elif args.command=='storyboard-check':
+            from .storyboard import check_snapshot
+            result=check_snapshot(args.snapshot)
+        elif args.command=='plan-storyboard':
+            from .storyboard import load_snapshot,plan_backend,validate_assets,accept_outline
+            folder,outline,storyboard,assets=load_snapshot(args.snapshot)
+            accept_outline(outline);validate_assets(assets,folder)
+            result=plan_backend(storyboard,assets)
+        elif args.command=='convert-legacy':
+            from .storyboard import convert_legacy
+            result=convert_legacy(args.project,args.out)
+        elif args.command=='compile-storyboard':
+            from .storyboard import compile_storyboard
+            result=compile_storyboard(args.snapshot,args.out)
         elif args.command=='validate':
             folder,cfg,episode,lines=load_project(args.project)
             result={'project':str(folder),'lines':len(lines),'actors':list(cfg['actors']),'script_approved':cfg.get('script_approved',False)}

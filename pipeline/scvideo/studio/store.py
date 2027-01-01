@@ -101,9 +101,11 @@ def input_refs(run):
     paths.extend(p for p in (folder/'assets').rglob('*') if p.is_file())
     selections=read_json(folder/'selections.json')
     paths.extend(scoped(s['path'],folder) for s in selections.values())
+    paths.append(ROOT/'characters/cast.json')
     for cid in run['characters']:
         for name in ('profile.json','speech.json','voice.json','writing.json','knowledge.json'):
-            paths.append(ROOT/'characters'/cid/name)
+            path=ROOT/'characters'/cid/name
+            if path.exists():paths.append(path)
     paths.append(ROOT/'contracts/native-policy.v1.json')
     return [file_ref(p) for p in sorted(set(paths))]
 
@@ -122,8 +124,10 @@ def script_subject(run):
     return digest({'script':file_ref(folder/'episode.draft.json'),
                    'scene':file_ref(folder/'production/scene-state.json'),
                    'brief':run['brief'],'characters':run['characters'],
-                   'profiles':[file_ref(ROOT/'characters'/cid/name)
-                               for cid in run['characters'] for name in ('profile.json','speech.json','writing.json')]})
+                   'profiles':[file_ref(path) for cid in run['characters']
+                               for name in ('profile.json','speech.json','writing.json')
+                               for path in [ROOT/'characters'/cid/name] if path.exists()],
+                   'cast':file_ref(ROOT/'characters/cast.json')})
 
 
 def voice_subject(run):

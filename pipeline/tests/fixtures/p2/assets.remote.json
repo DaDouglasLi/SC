@@ -1,0 +1,13 @@
+{
+  "schema": "scvideo.assets.v1",
+  "assets": [
+    {
+      "id": "ticket",
+      "type": "image",
+      "path": "https://example.invalid/ticket.png",
+      "sha256": "4c129bbba8ca7c0f1fe6cd1af4aac4886b5f2956206544fe3c3681e25d9a06a0",
+      "source": "remote",
+      "bytes": 69
+    }
+  ]
+}

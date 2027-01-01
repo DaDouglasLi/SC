@@ -1,0 +1,26 @@
+{
+  "schema": "scvideo.outline.v1",
+  "source": "用户给出完整台词。乙说：测试引文一句。甲说：这是什么文章？",
+  "cast": ["amana", "tenka"],
+  "beats": ["乙朗读锁定引文", "甲追问"],
+  "ending": "乙不回答",
+  "locked_quotes": ["测试引文一句。"],
+  "script": {
+    "lines": [
+      {
+        "id": "R01",
+        "speaker": "tenka",
+        "kind": "verbatim_reading",
+        "text_ja": "测试引文一句。",
+        "text_zh": "测试引文一句。"
+      },
+      {
+        "id": "A01",
+        "speaker": "amana",
+        "kind": "original_dialogue",
+        "text_ja": "これは何の文章？",
+        "text_zh": "这是什么文章？"
+      }
+    ]
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "schema": "scvideo.storyboard.v1",
+  "id": "p2_two_scene_sample",
+  "title": "P2 two-scene fixture",
+  "cast": ["amana", "tenka"],
+  "locked_quotes": [
+    {
+      "id": "quote_reading",
+      "text": "测试引文一句。",
+      "line_ids": ["R01"]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "background": "room_day",
+      "present": ["amana", "tenka"],
+      "visible": ["amana", "tenka"],
+      "goal": "完成朗读并让甲起疑",
+      "knowledge": {
+        "amana": ["乙在朗读"],
+        "tenka": ["引文来源需要保密"]
+      },
+      "lines": [
+        {
+          "id": "R01",
+          "speaker": "tenka",
+          "addressed_to": "amana",
+          "present": ["amana", "tenka"],
+          "visible": ["amana", "tenka"],
+          "voice_source": "tenka",
+          "kind": "verbatim_reading",
+          "text_ja": "测试引文一句。",
+          "text_zh": "测试引文一句。",
+          "performance_group": "g_read",
+          "delivery": "按锁定引文朗读",
+          "locks": ["text_ja", "kind"]
+        },
+        {
+          "id": "R02",
+          "speaker": "tenka",
+          "addressed_to": "amana",
+          "present": ["amana", "tenka"],
+          "visible": ["amana", "tenka"],
+          "voice_source": "tenka",
+          "kind": "verbatim_reading",
+          "text_ja": "续句仍属同一表演组。",
+          "text_zh": "续句仍属同一表演组。",
+          "performance_group": "g_read",
+          "delivery": "连续朗读，不另起表演"
+        },
+        {
+          "id": "A01",
+          "speaker": "amana",
+          "addressed_to": "tenka",
+          "present": ["amana", "tenka"],
+          "visible": ["amana", "tenka"],
+          "voice_source": "amana",
+          "kind": "original_dialogue",
+          "text_ja": "これは何の文章？",
+          "text_zh": "这是什么文章？",
+          "performance_group": "A01",
+          "delivery": "追问出处"
+        }
+      ],
+      "events": [
+        {
+          "id": "show_ticket",
+          "type": "slot_image",
+          "anchor": {"line": "A01", "at": "start", "offset_frames": 0},
+          "until": {"line": "A01", "at": "end"},
+          "asset": "ticket",
+          "slot": "right"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "background": "hall_night",
+      "present": ["amana", "tenka"],
+      "visible": ["amana", "tenka"],
+      "goal": "交出票并露出日期问题",
+      "knowledge": {
+        "amana": [],
+        "tenka": ["票上日期是昨天"]
+      },
+      "lines": [
+        {
+          "id": "T02",
+          "speaker": "tenka",
+          "addressed_to": "amana",
+          "present": ["amana", "tenka"],
+          "visible": ["amana", "tenka"],
+          "voice_source": "tenka",
+          "kind": "original_dialogue",
+          "text_ja": "はい、切符。",
+          "text_zh": "给，票。",
+          "performance_group": "T02"
+        }
+      ],
+      "events": []
+    }
+  ],
+  "groups": [
+    {"id": "g_read", "line_ids": ["R01", "R02"]},
+    {"id": "A01", "line_ids": ["A01"]},
+    {"id": "T02", "line_ids": ["T02"]}
+  ]
+}

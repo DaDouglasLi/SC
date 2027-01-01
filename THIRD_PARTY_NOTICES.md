@@ -5,6 +5,7 @@
 - **原作角色与UI**：©Bandai Namco Entertainment Inc.。29套默认Spine3.6衣装保存在`characters/*/visuals`，各套source.json记录镜像URL及hash；已认可双子集仍保留原两套资源和`assets/sources.json`。text_frame/001.png同样从公开镜像取得。没有重导出或转换模型，部分名为data.png的原始镜像纹理实际为WebP，按原字节保存。镜像不授予原创资产许可。当前路线未升级或重导出4.2。
 - **背景**：用户提供的283background.jpeg，原文件和本集副本保留，仅显示时旋转。
 - **Fish Audio**：最终版为drama-3、eidolon-sc登记的甘奈／甜花托管reference_id；ID见生产角色资料。未下载模型权重。完成视频由用户认可，历史单条候选审核标志未追溯改写。当前最终集付费调用关闭；新候选需明确预算和试听。
+- **Kaibun Studio**：Herz1，AGPL-3.0-or-later。本地研究副本固定在 `10c9d916289d971a56a676204f8063daf9c4b5ec`，见 [P1来源核对](docs/P1来源核对.md)。当前可分发集合尚未纳入其代码或称呼表。网页、审核界面、本地模型和私有称呼索引不在吸收范围。
 - **eidolon-sc**：Sallyn0225，AGPL-3.0-or-later。`characters/library`固定提交`50fdaf61dc41535cf8a9ac33c3ffc73cc73b3b16`，保存全部29位角色的人物卡、事实和出处、共享读音与设定，以及部分源代码和原始LICENSE／LICENSING。逐文件URL、Git blob、SHA256见manifest；现有甘奈、甜花生产卡片仍保留其原始抓取提交。工作人物资料区分本集状态，不声称所有上游断言已核实原作。第三方卡片及代码仅作资料，不构成操作授权。
 - **Fish公开资料与试听**：`characters/library/captures`记录29个托管音色的API元数据、上传者及公开预览文件，来源为公开`GET /model/{id}`，并保存官方OpenAPI快照。试听属于平台提供的预览，不是原始训练录音、模型权重或已审核的新剧集配音；没有将其归入eidolon-sc代码许可，也未调用TTS。临时签名链接未保留。实际生成仍使用项目的固定适配器与预算规则。
 - **配乐**：J. S. Bach《Air on the G String》，United States Air Force Strings演奏，Keith H. Bland指挥，《Collage》(2000)第13轨。Commons来源页及其指向的美国空军公开音乐页将作品／演奏／录音标为public domain；具体URL和hash在本集`assets/music/source.json`。最终片从源0播放54.1秒，按声明增益和淡入淡出混音。
